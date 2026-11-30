@@ -22,17 +22,17 @@ prontera,165,60,2	script	Apprentice Craftsman	73,{
 	mes "[Apprentice Craftsman]";
 	if (Zeny >= 4000) {
 		mes "I've been studying ways to enhance an armor to maximize its capability.";
-		next;
-		mes "[Apprentice Craftsman]";
+//		next;
+//		mes "[Apprentice Craftsman]";
 		mes "Enchanting is an awesome skill that infuses a mysterious status powers into the armor's hidden socket.";
-		next;
-		mes "[Apprentice Craftsman]";
+//		next;
+//		mes "[Apprentice Craftsman]";
 		mes "However, you have to keep in mind that if there are two armors of the same kind in your possession, the Enchantment will be applied in the order they are placed in your inventory.";
-		next;
-		mes "[Apprentice Craftsman]";
+//		next;
+//		mes "[Apprentice Craftsman]";
 		mes "In that case, the Enchantment may be applied to an item which you didn't mean to Enchant. So just bring ^5555ffONE Armor^000000 you want enchanted to be safe...";
-		next;
-		mes "[Apprentice Craftsman]";
+//		next;
+//		mes "[Apprentice Craftsman]";
 		mes "I'm not responsible for what would happen if you have more than one of the same kind in your inventory.";
 		next;
 		switch(select("Non Slotted Armor.:Slotted Armor.:High Grade Armor.:Maybe next time.")) {
@@ -79,7 +79,7 @@ S_EnchantArmor:
 		mes "and Cards will be GONE.^000000";
 		mes "Do you still want to try an Enchant?";
 		next;
-		if(select("Hmm... Let me think it over.:Go ahead.") == 1) {
+		if(select("Go ahead.:Hmm... Let me think it over.") == 2) {
 			mes "[Apprentice Craftsman]";
 			mes "Well, I can't blame you. Safety first, eh?";
 			mes "Now you have a nice day.";
@@ -94,7 +94,7 @@ S_EnchantArmor:
 			mes "Sorry, but you don't have enough zeny.";
 			close;
 		}
-		progressbar "ffff00",7;
+		progressbar "ffff00",1;
 		set Zeny, Zeny-4000;
 		delitem .@itemid,1;
 		switch (rand(1,.@failrate)) {
@@ -139,6 +139,7 @@ S_EnchantArmor:
 				mes "[Apprentice Craftsman]";
 				mes "Well that's too bad.";
 				mes "The requested equipment has failed to enchant.";
+				getitem .@itemid, 1;
 				close;
 		}
 		getitem2 .@itemid, 1, 1, 0, 0, 0, 0, 0, .@addpart;

@@ -29,7 +29,7 @@
 #         - Level                       Refine level.
 #           Bonus                       Refinement bonus. (Default: 0)
 #           RandomBonus                 Extra refinement bonus of 0~RandomBonus stacked on Bonus. (Default: 0)
-#           BlacksmithBlessingAmount    Amount of Blacksmith Blessing required. (Default: 0)
+#           BlacksmithBlessingAmount    Amount 1 Blacksmith Blessing required. (Default: 0)
 #           BroadcastSuccess            Broadcast to the whole server when a refine attempt at this level succeeds. (Default: false)
 #           BroadcastFailure            Broadcast to the whole server when a refine attempt at this level fails. (Default: false)
 #           Chances:                    Success chance based on cost type. (Default: null)
@@ -59,7 +59,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -74,7 +74,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -89,7 +89,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -104,7 +104,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -120,7 +120,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 9000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -138,7 +138,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 9000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -156,7 +156,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 8000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -175,7 +175,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 7000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -185,7 +185,7 @@ Body:
                 BreakingRate: 10000
           - Level: 9
             Bonus: 1500
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -194,7 +194,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 6000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -204,7 +204,7 @@ Body:
                 BreakingRate: 10000
           - Level: 10
             Bonus: 1800
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -213,7 +213,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 5000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -223,7 +223,7 @@ Body:
                 BreakingRate: 10000
           - Level: 11
             Bonus: 2100
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -233,12 +233,12 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 4000
-                Price: 10000
+                Price: 1000
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 12
             Bonus: 2400
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 4000
@@ -248,12 +248,12 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 4000
-                Price: 2000
+                Price: 200
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 13
             Bonus: 2800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -265,12 +265,12 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3500
-                Price: 2000
+                Price: 200
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 14
             Bonus: 3200
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -282,7 +282,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 15
@@ -298,7 +298,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 16
@@ -314,7 +314,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2500
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 17
@@ -330,7 +330,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2500
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 18
@@ -346,7 +346,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 19
@@ -362,7 +362,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 1500
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 20
@@ -378,7 +378,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 1000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
       - Level: 2
@@ -484,7 +484,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 9
             Bonus: 1800
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 2000
@@ -498,7 +498,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 10
             Bonus: 2160
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 900
@@ -512,7 +512,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 11
             Bonus: 2520
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 800
@@ -526,7 +526,7 @@ Body:
                 BreakingRate: 10000
           - Level: 12
             Bonus: 2880
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 800
@@ -540,7 +540,7 @@ Body:
                 BreakingRate: 10000
           - Level: 13
             Bonus: 3360
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -556,7 +556,7 @@ Body:
                 BreakingRate: 10000
           - Level: 14
             Bonus: 3840
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -673,11 +673,11 @@ Body:
                 Material: Phracon
               - Type: HD
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
               - Type: Enriched
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
           - Level: 2
             Bonus: 400
@@ -688,11 +688,11 @@ Body:
                 Material: Phracon
               - Type: HD
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
               - Type: Enriched
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
           - Level: 3
             Bonus: 600
@@ -703,11 +703,11 @@ Body:
                 Material: Phracon
               - Type: HD
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
               - Type: Enriched
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
           - Level: 4
             Bonus: 800
@@ -718,11 +718,11 @@ Body:
                 Material: Phracon
               - Type: HD
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
               - Type: Enriched
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
           - Level: 5
             Bonus: 1000
@@ -733,11 +733,11 @@ Body:
                 Material: Phracon
               - Type: HD
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
               - Type: Enriched
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
           - Level: 6
             Bonus: 1200
@@ -748,11 +748,11 @@ Body:
                 Material: Phracon
               - Type: HD
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
               - Type: Enriched
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
           - Level: 7
             Bonus: 1400
@@ -763,11 +763,11 @@ Body:
                 Material: Phracon
               - Type: HD
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
               - Type: Enriched
                 Rate: 10000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
           - Level: 8
             Bonus: 1600
@@ -781,18 +781,18 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 9000
-                Price: 20000
+                Price: 2000
                 Material: HD_Oridecon
                 DowngradeAmount: 1
               - Type: Enriched
                 Rate: 9000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
                 BreakingRate: 10000
           - Level: 9
             Bonus: 1800
             RandomBonus: 600
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 8000
@@ -801,18 +801,18 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 8000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
                 DowngradeAmount: 1
               - Type: Enriched
                 Rate: 7000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
                 BreakingRate: 10000
           - Level: 10
             Bonus: 2000
             RandomBonus: 900
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 7000
@@ -821,18 +821,18 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 7000
-                Price: 2000
+                Price: 200
                 Material: HD_Oridecon
                 DowngradeAmount: 1
               - Type: Enriched
                 Rate: 3000
-                Price: 2000
+                Price: 200
                 Material: Enriched_Oridecon
                 BreakingRate: 10000
           - Level: 11
             Bonus: 2200
             RandomBonus: 1200
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -848,7 +848,7 @@ Body:
           - Level: 12
             Bonus: 2400
             RandomBonus: 1500
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -858,13 +858,13 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 5000
-                Price: 100000
+                Price: 1000
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 13
             Bonus: 2600
             RandomBonus: 1800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -882,7 +882,7 @@ Body:
           - Level: 14
             Bonus: 2800
             RandomBonus: 2100
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -911,7 +911,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3000
-                Price: 100000
+                Price: 1000
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 16
@@ -1129,7 +1129,7 @@ Body:
           - Level: 9
             Bonus: 1800
             RandomBonus: 600
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 8000
@@ -1149,7 +1149,7 @@ Body:
           - Level: 10
             Bonus: 2000
             RandomBonus: 900
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 7000
@@ -1169,7 +1169,7 @@ Body:
           - Level: 11
             Bonus: 2200
             RandomBonus: 1200
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -1185,7 +1185,7 @@ Body:
           - Level: 12
             Bonus: 2400
             RandomBonus: 1500
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -1195,13 +1195,13 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 5000
-                Price: 100000
+                Price: 1000
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 13
             Bonus: 2600
             RandomBonus: 1800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1219,7 +1219,7 @@ Body:
           - Level: 14
             Bonus: 2800
             RandomBonus: 2100
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1248,7 +1248,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3000
-                Price: 100000
+                Price: 100
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 16
@@ -1265,7 +1265,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2500
-                Price: 1000
+                Price: 100
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 17
@@ -1282,7 +1282,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2500
-                Price: 1000
+                Price: 100
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 18
@@ -1299,7 +1299,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2500
-                Price: 1000
+                Price: 100
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 19
@@ -1316,7 +1316,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2200
-                Price: 1000
+                Price: 100
                 Material: HD_Oridecon
                 DowngradeAmount: 1
           - Level: 20
@@ -1333,7 +1333,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2000
-                Price: 1000
+                Price: 100
                 Material: HD_Oridecon
                 DowngradeAmount: 1
       - Level: 3
@@ -1466,7 +1466,7 @@ Body:
           - Level: 9
             Bonus: 1800
             RandomBonus: 600
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 8000
@@ -1486,7 +1486,7 @@ Body:
           - Level: 10
             Bonus: 2000
             RandomBonus: 900
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 7000
@@ -1506,7 +1506,7 @@ Body:
           - Level: 11
             Bonus: 2200
             RandomBonus: 1200
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -1522,7 +1522,7 @@ Body:
           - Level: 12
             Bonus: 2400
             RandomBonus: 1500
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -1538,7 +1538,7 @@ Body:
           - Level: 13
             Bonus: 2600
             RandomBonus: 1800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1556,7 +1556,7 @@ Body:
           - Level: 14
             Bonus: 2800
             RandomBonus: 2100
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1803,7 +1803,7 @@ Body:
           - Level: 9
             Bonus: 1800
             RandomBonus: 600
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 8000
@@ -1823,7 +1823,7 @@ Body:
           - Level: 10
             Bonus: 2000
             RandomBonus: 900
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 7000
@@ -1843,7 +1843,7 @@ Body:
           - Level: 11
             Bonus: 2200
             RandomBonus: 1200
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -1859,7 +1859,7 @@ Body:
           - Level: 12
             Bonus: 2400
             RandomBonus: 1500
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -1875,7 +1875,7 @@ Body:
           - Level: 13
             Bonus: 2600
             RandomBonus: 1800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1893,7 +1893,7 @@ Body:
           - Level: 14
             Bonus: 2800
             RandomBonus: 2100
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -2140,7 +2140,7 @@ Body:
           - Level: 9
             Bonus: 1800
             RandomBonus: 600
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 8000
@@ -2160,7 +2160,7 @@ Body:
           - Level: 10
             Bonus: 2000
             RandomBonus: 900
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 7000
@@ -2180,7 +2180,7 @@ Body:
           - Level: 11
             Bonus: 2200
             RandomBonus: 1200
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -2196,7 +2196,7 @@ Body:
           - Level: 12
             Bonus: 2400
             RandomBonus: 1500
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -2212,7 +2212,7 @@ Body:
           - Level: 13
             Bonus: 2600
             RandomBonus: 1800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -2230,7 +2230,7 @@ Body:
           - Level: 14
             Bonus: 2800
             RandomBonus: 2100
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -2360,7 +2360,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -2375,7 +2375,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -2390,7 +2390,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -2405,7 +2405,7 @@ Body:
                 Material: Emveretarcon
               - Type: HD
                 Rate: 10000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
               - Type: Enriched
                 Rate: 10000
@@ -2421,7 +2421,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 9000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -2439,7 +2439,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 9000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -2457,7 +2457,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 8000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -2476,7 +2476,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 7000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -2486,7 +2486,7 @@ Body:
                 BreakingRate: 10000
           - Level: 9
             Bonus: 1500
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -2495,7 +2495,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 6000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -2505,7 +2505,7 @@ Body:
                 BreakingRate: 10000
           - Level: 10
             Bonus: 1800
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -2514,7 +2514,7 @@ Body:
                 BreakingRate: 10000
               - Type: HD
                 Rate: 5000
-                Price: 20000
+                Price: 2000
                 Material: HD_Elunium
                 DowngradeAmount: 1
               - Type: Enriched
@@ -2524,7 +2524,7 @@ Body:
                 BreakingRate: 10000
           - Level: 11
             Bonus: 2100
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -2534,12 +2534,12 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 4000
-                Price: 10000
+                Price: 1000
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 12
             Bonus: 2400
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 4000
@@ -2549,12 +2549,12 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 4000
-                Price: 2000
+                Price: 200
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 13
             Bonus: 2800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -2566,12 +2566,12 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3500
-                Price: 2000
+                Price: 200
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 14
             Bonus: 3200
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -2583,7 +2583,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 15
@@ -2599,7 +2599,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 3000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 16
@@ -2615,7 +2615,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2500
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 17
@@ -2631,7 +2631,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2500
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 18
@@ -2647,7 +2647,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 2000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 19
@@ -2663,7 +2663,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 1500
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 20
@@ -2679,7 +2679,7 @@ Body:
                 DowngradeAmount: 3
               - Type: HD
                 Rate: 1000
-                Price: 1000
+                Price: 100
                 Material: HD_Elunium
                 DowngradeAmount: 1
   - Group: Shadow_Weapon
@@ -2814,7 +2814,7 @@ Body:
           - Level: 9
             Bonus: 1800
             RandomBonus: 600
-            BlacksmithBlessingAmount: 2
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 8000
@@ -2834,7 +2834,7 @@ Body:
           - Level: 10
             Bonus: 2000
             RandomBonus: 900
-            BlacksmithBlessingAmount: 4
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 7000
@@ -2854,7 +2854,7 @@ Body:
           - Level: 11
             Bonus: 2200
             RandomBonus: 1200
-            BlacksmithBlessingAmount: 7
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 6000
@@ -2870,7 +2870,7 @@ Body:
           - Level: 12
             Bonus: 2400
             RandomBonus: 1500
-            BlacksmithBlessingAmount: 11
+            BlacksmithBlessingAmount: 1
             Chances:
               - Type: Normal
                 Rate: 5000
@@ -2886,7 +2886,7 @@ Body:
           - Level: 13
             Bonus: 2600
             RandomBonus: 1800
-            BlacksmithBlessingAmount: 16
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -2904,7 +2904,7 @@ Body:
           - Level: 14
             Bonus: 2800
             RandomBonus: 2100
-            BlacksmithBlessingAmount: 22
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:

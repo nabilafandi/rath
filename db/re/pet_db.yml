@@ -59,7 +59,7 @@ Body:
     TameItem: Unripe_Apple
     EggItem: Poring_Egg
     EquipItem: Backpack
-    FoodItem: Apple_Juice
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
@@ -85,7 +85,7 @@ Body:
     TameItem: Orange_Juice
     EggItem: Drops_Egg
     EquipItem: Backpack
-    FoodItem: Yellow_Herb
+    FoodItem: Pet_Food
     Fullness: 4
     IntimacyFed: 40
     CaptureRate: 1500
@@ -125,7 +125,7 @@ Body:
     TameItem: Bitter_Herb
     EggItem: Poporing_Egg
     EquipItem: Backpack
-    FoodItem: Green_Herb
+    FoodItem: Pet_Food
     Fullness: 5
     IntimacyFed: 30
     CaptureRate: 1000
@@ -144,7 +144,7 @@ Body:
     TameItem: Rainbow_Carrot
     EggItem: Lunatic_Egg
     EquipItem: Silk_Ribbon
-    FoodItem: Carrot_Juice
+    FoodItem: Pet_Food
     Fullness: 4
     IntimacyFed: 40
     CaptureRate: 1500
@@ -175,7 +175,7 @@ Body:
     TameItem: Earthworm_The_Dude
     EggItem: Picky_Egg
     EquipItem: Tiny_Egg_Shell
-    FoodItem: Red_Herb
+    FoodItem: Pet_Food
     Fullness: 4
     IntimacyFed: 40
     CaptureRate: 2000
@@ -213,7 +213,7 @@ Body:
     TameItem: Lusty_Iron
     EggItem: Steel_Chonchon_Egg
     EquipItem: Monster_Oxygen_Mask
-    FoodItem: Iron_Ore
+    FoodItem: Pet_Food
     Fullness: 5
     IntimacyFed: 20
     CaptureRate: 1000
@@ -230,7 +230,7 @@ Body:
     TameItem: Monster_Juice
     EggItem: Hunter_Fly_Egg
     EquipItem: Monster_Oxygen_Mask
-    FoodItem: Red_Gemstone
+    FoodItem: Pet_Food
     Fullness: 5
     IntimacyFed: 10
     CaptureRate: 500
@@ -428,7 +428,7 @@ Body:
     TameItem: Tropical_Banana
     EggItem: Yoyo_Egg
     EquipItem: Monkey_Circlet
-    FoodItem: Banana_Juice
+    FoodItem: Pet_Food
     Fullness: 5
     IntimacyFed: 20
     CaptureRate: 1000
@@ -614,7 +614,7 @@ Body:
     TameItem: Contracts_In_Shadow
     EggItem: Deviruchi_Egg
     EquipItem: Pacifier
-    FoodItem: Shoot
+    FoodItem: Pet_Food
     Fullness: 2
     IntimacyFed: 10
     CaptureRate: 500
@@ -647,7 +647,7 @@ Body:
     TameItem: Book_Of_Devil
     EggItem: Bapho_Jr._Egg
     EquipItem: Skull_Helm
-    FoodItem: Honey
+    FoodItem: Pet_Food
     Fullness: 2
     IntimacyFed: 10
     CaptureRate: 200
@@ -709,7 +709,7 @@ Body:
   - Mob: ZHERLTHSH
     TameItem: Prohibition_Red_Candle
     EggItem: Zherlthsh_Egg
-    FoodItem: Immortal_Heart
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 10
     CaptureRate: 300
@@ -732,7 +732,7 @@ Body:
   - Mob: ALICE
     TameItem: Sway_Apron
     EggItem: Alice_Egg
-    FoodItem: White_Potion
+    FoodItem: Pet_Food
     Fullness: 2
     IntimacyFed: 20
     CaptureRate: 800
@@ -764,7 +764,7 @@ Body:
   - Mob: EVENT_RICECAKE
     TameItem: Mysterious_Rice_Powder
     EggItem: Rice_Cake_Egg
-    FoodItem: Green_Herb
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
@@ -780,7 +780,7 @@ Body:
   - Mob: GOBLINE_XMAS
     TameItem: Sweet_Candy_Striper
     EggItem: Santa_Goblin_Egg
-    FoodItem: Scell
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
@@ -799,7 +799,7 @@ Body:
   - Mob: CHUNG_E
     TameItem: Tantanmen
     EggItem: Chung_E_Egg
-    FoodItem: Bun_
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
@@ -820,7 +820,7 @@ Body:
   - Mob: CHUNG_E_
     TameItem: Tantanmen
     EggItem: Chung_E_Egg
-    FoodItem: Bun_
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
@@ -840,7 +840,7 @@ Body:
       }
   - Mob: ECLIPSE_P
     EggItem: Spring_Rabbit_Egg
-    FoodItem: Bok_Choy
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
@@ -848,7 +848,7 @@ Body:
   - Mob: GOBLIN_1
     TameItem: Knife_Goblin_Ring
     EggItem: Knife_Goblin_Egg
-    FoodItem: Green_Apple
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 800
@@ -856,7 +856,7 @@ Body:
   - Mob: GOBLIN_2
     TameItem: Flail_Goblin_Ring
     EggItem: Flail_Goblin_Egg
-    FoodItem: Green_Apple
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 800
@@ -864,7 +864,7 @@ Body:
   - Mob: GOBLIN_4
     TameItem: Hammer_Goblin_Ring
     EggItem: Hammer_Goblin_Egg
-    FoodItem: Green_Apple
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 800
@@ -872,7 +872,7 @@ Body:
   - Mob: DELETER_
     TameItem: Holy_Marble
     EggItem: Red_Deleter_Egg
-    FoodItem: Whole_Barbecue
+    FoodItem: Pet_Food
     Fullness: 4
     IntimacyFed: 20
     CaptureRate: 800
@@ -880,7 +880,7 @@ Body:
   - Mob: DIABOLIC
     TameItem: Red_Burning_Stone
     EggItem: Diabolic_Egg
-    FoodItem: Meat_Veg_Skewer
+    FoodItem: Pet_Food
     Fullness: 2
     IntimacyFed: 10
     CaptureRate: 800
@@ -888,7 +888,7 @@ Body:
   - Mob: WANDER_MAN
     TameItem: Skull_Of_Vagabond
     EggItem: Wanderer_Egg
-    FoodItem: Spirit_Liquor
+    FoodItem: Pet_Food
     Fullness: 2
     IntimacyFed: 20
     CaptureRate: 800
@@ -915,7 +915,7 @@ Body:
             Amount: 1
   - Mob: P_CHUNG_E
     EggItem: New_Year_Doll_Egg
-    FoodItem: Mojji
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 30
     CaptureRate: 800
@@ -924,7 +924,7 @@ Body:
     TameItem: Magical_Lithography
     EggItem: Golem_Egg
     EquipItem: Windup_Spring
-    FoodItem: Mystic_Stone
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 20
     CaptureRate: 500
@@ -953,7 +953,7 @@ Body:
     TameItem: Delicious_Shaved_Ice
     EggItem: Marionette_Egg
     EquipItem: Star_Hairband
-    FoodItem: Small_Snow_Flower
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 500
@@ -970,7 +970,7 @@ Body:
     TameItem: Splendid_Mirror
     EggItem: Medusa_Egg
     EquipItem: Queen's_Coronet
-    FoodItem: Apple_Pudding
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 200
@@ -990,7 +990,7 @@ Body:
     TameItem: Fit_Pipe
     EggItem: Whisper_Egg
     EquipItem: Spirit_Chain_
-    FoodItem: Damp_Darkness
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 20
     CaptureRate: 500
@@ -1008,7 +1008,7 @@ Body:
     TameItem: Staff_Of_Leader
     EggItem: Goblin_Leader_Egg
     EquipItem: Nice_Badge
-    FoodItem: Big_Cell
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 10
     CaptureRate: 50
@@ -1028,7 +1028,7 @@ Body:
     TameItem: Boy's_Naivety
     EggItem: Succubus_Egg
     EquipItem: Black_Butterfly_Mask
-    FoodItem: Vital_Flower_
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 200
@@ -1047,7 +1047,7 @@ Body:
     TameItem: Gril's_Naivety
     EggItem: Incubus_Egg
     EquipItem: Ball_Mask
-    FoodItem: Vital_Flower
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 50
@@ -1065,7 +1065,7 @@ Body:
     TameItem: Hell_Contract
     EggItem: Nightmare_Terror_Egg
     EquipItem: Hell_Horn
-    FoodItem: Fresh_Plant
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 200
@@ -1094,7 +1094,7 @@ Body:
     TameItem: Kuloren
     EggItem: Shinobi_Egg
     EquipItem: Wine_On_Sleeve
-    FoodItem: Grilled_Rice_Cake
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 20
     CaptureRate: 500
@@ -1112,7 +1112,7 @@ Body:
     TameItem: Gril_Doll
     EggItem: Miyabi_Ningyo_Egg
     EquipItem: Summer_Fan
-    FoodItem: Well_Ripened_Berry
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 15
     CaptureRate: 200
@@ -1132,7 +1132,7 @@ Body:
     TameItem: Charming_Lotus
     EggItem: Wicked_Nymph_Egg
     EquipItem: Jade_Trinket
-    FoodItem: Morning_Dew
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 15
     CaptureRate: 500
@@ -1163,7 +1163,7 @@ Body:
     TameItem: Oilpalm_Coconut
     EggItem: Stone_Shooter_Egg
     EquipItem: Apro_Hair
-    FoodItem: Plant_Neutrient
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 20
     CaptureRate: 500
@@ -1181,7 +1181,7 @@ Body:
     TameItem: Luxury_Whisky_Bottle
     EggItem: Dullahan_Egg
     EquipItem: Death_Coil
-    FoodItem: Sunset_On_The_Rock
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 200
@@ -1199,7 +1199,7 @@ Body:
     TameItem: Very_Red_Juice
     EggItem: Loli_Ruri_Egg
     EquipItem: Fashionable_Glasses
-    FoodItem: Pumpkin_Pie_
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 15
     CaptureRate: 200
@@ -1230,7 +1230,7 @@ Body:
     TameItem: Fan_Of_Wind
     EggItem: Civil_Servant_Egg
     EquipItem: Golden_Earing
-    FoodItem: Flavored_Alcohol
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 500
@@ -1248,7 +1248,7 @@ Body:
     TameItem: Very_Soft_Plant
     EggItem: Leaf_Cat_Egg
     EquipItem: Green_Lucky_Bag
-    FoodItem: Fish_With_Blue_Back
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 20
     CaptureRate: 200
@@ -1279,7 +1279,7 @@ Body:
     TameItem: Shiny_Wing_Gown
     EggItem: Bacsojin_Egg
     EquipItem: Round_Hair_Ornament
-    FoodItem: Traditional_Cookie
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 10
     CaptureRate: 2000
@@ -1288,7 +1288,7 @@ Body:
     TameItem: Flaming_Ice
     EggItem: Imp_Egg
     EquipItem: Horn_Protector
-    FoodItem: Flame_Gemstone
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 200
@@ -1328,13 +1328,13 @@ Body:
     SpecialPerformance: false
   - Mob: J_TAINI
     EggItem: Egg_Of_Tiny
-    FoodItem: Apple
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 0
   - Mob: XMAS_LUNATIC
     EggItem: Snow_Rabbit_Egg
-    FoodItem: Candy
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 10
     CaptureRate: 0
@@ -1348,7 +1348,7 @@ Body:
   - Mob: TIKBALANG
     TameItem: Tikbalang_Belt
     EggItem: Tikbalang_Pet
-    FoodItem: Monster's_Feed
+    FoodItem: Pet_Food's_Feed
     Fullness: 8
     IntimacyFed: 10
     CaptureRate: 1000
@@ -1382,14 +1382,14 @@ Body:
     TameItem: Juicy_Fruit
     EggItem: Marin_Egg
     EquipItem: Tw_Backpack
-    FoodItem: Fruit_Sundae
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
   - Mob: LITTLE_PORING
     TameItem: Unripe_Apple2
     EggItem: Novice_Poring_Egg
-    FoodItem: Apple_Juice
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 1000
     IntimacyOverfed: 0
@@ -1408,7 +1408,7 @@ Body:
   - Mob: NINE_TAIL
     TameItem: Sap_Jelly
     EggItem: Nine_Tail_Egg
-    FoodItem: Suspicious_Bottle
+    FoodItem: Pet_Food
     Fullness: 4
     IntimacyFed: 50
     CaptureRate: 2000
@@ -1437,7 +1437,7 @@ Body:
   - Mob: GREMLIN
     TameItem: Airship_Part
     EggItem: Gremlin_Egg
-    FoodItem: Cheap_Lubricant
+    FoodItem: Pet_Food
     Fullness: 4
     IntimacyFed: 50
     CaptureRate: 2000
@@ -1466,7 +1466,7 @@ Body:
   - Mob: MUMMY
     TameItem: Elixir_Bandage
     EggItem: Mummy_Egg
-    FoodItem: Mementos
+    FoodItem: Pet_Food
     Fullness: 7
     IntimacyFed: 50
     CaptureRate: 2000
@@ -1493,7 +1493,7 @@ Body:
   - Mob: TEDDY_BEAR
     TameItem: Little_Dall_Needle
     EggItem: Teddy_Bear_Egg
-    FoodItem: Wad_Of_Cotton
+    FoodItem: Pet_Food
     Fullness: 3
     IntimacyFed: 50
     CaptureRate: 2000
@@ -1638,7 +1638,7 @@ Body:
       }
   - Mob: MOONLIGHT
     EggItem: Moonlight_Egg
-    FoodItem: High_Class_Pet_food
+    FoodItem: Pet_Food
     Fullness: 1
     HungryDelay: 120
     IntimacyFed: 15
@@ -2106,7 +2106,7 @@ Body:
       }
   - Mob: SWEETS_DROPS
     EggItem: Sweets_Drops_Egg
-    FoodItem: Candy
+    FoodItem: Pet_Food
     Fullness: 2
     HungryDelay: 120
     IntimacyFed: 15
@@ -2269,7 +2269,7 @@ Body:
       }
 #  - Mob: BACSOJIN2
 #    EggItem: Bacsojin_Egg2
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 7
 #    IntimacyFed: 10
 #    CaptureRate: 0
@@ -2296,7 +2296,7 @@ Body:
 #
 #  - Mob: ORK_HERO2
 #    EggItem: Ork_Hero_EGG
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2
 #    HungryDelay: 120
 #    IntimacyFed: 15
@@ -2323,7 +2323,7 @@ Body:
 #
 #  - Mob: PHREEONI2
 #    EggItem: Phreeoni_Egg
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2352,7 +2352,7 @@ Body:
   - Mob: EP17_2_CHILD_ADMIN1
     EggItem: Ep17_2_C_Admin1_Egg
     EquipItem: Ep_17_2_C_Admin1_Acc
-    FoodItem: Cloud_Cotton
+    FoodItem: Pet_Food
     Fullness: 2
     IntimacyFed: 20
     CaptureRate: 1000
@@ -2395,7 +2395,7 @@ Body:
       }
 #  - Mob: BLUE_UNICORN
 #    EggItem: Blue_Unicorn_Egg
-#    FoodItem: Blue_Herb
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2404,7 +2404,7 @@ Body:
 #  - Mob: SCATLETON
 #    EggItem: Scatletoncarrier
 #    EquipItem: Red_Chorker_Bell
-#    FoodItem: Delicious_Fish
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2428,7 +2428,7 @@ Body:
   - Mob: WILOW
     #TameItem: Dew_Of_Old_Tree
     EggItem: Wilow_Egg
-    FoodItem: Tree_Of_Archer_1
+    FoodItem: Pet_Food
     Fullness: 2   # unknown
     HungryDelay: 120   # unknown
     IntimacyFed: 15   # unknown
@@ -2446,7 +2446,7 @@ Body:
   - Mob: ROWEEN
     #TameItem: Foul_Rotten_Meat
     EggItem: Roween_Egg
-    FoodItem: Rotten_Meat
+    FoodItem: Pet_Food
     Fullness: 2   # unknown
     HungryDelay: 120   # unknown
     IntimacyFed: 15   # unknown
@@ -2464,7 +2464,7 @@ Body:
 #  - Mob: SKELION
 #    EggItem: Roost_Of_Skelion
 #    EquipItem: Dark_Mane
-#    FoodItem: Yummy_Meat
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2479,7 +2479,7 @@ Body:
 #
 #  - Mob: GLOOMUNDERNIGHT2
 #    EggItem: Gloom_Under_Egg
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2510,7 +2510,7 @@ Body:
 #    TameItem: E_Glittering_Doll_B
 #    EggItem: E_Duckling_Egg
 #    EquipItem: C_Twinkle_Star_Button
-#    FoodItem: Wad_Of_Cotton
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2528,7 +2528,7 @@ Body:
 #
 #  - Mob: KIEL_D_01_2
 #    EggItem: Kiel_Egg
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2561,7 +2561,7 @@ Body:
   - Mob: DARK_PRIEST
     TameItem: Darkness_Bible
     EggItem: Dark_Priest_Egg
-    FoodItem: Evil_Water
+    FoodItem: Pet_Food
     Fullness: 2   # unknown
     HungryDelay: 120   # unknown
     IntimacyFed: 15   # unknown
@@ -2783,7 +2783,7 @@ Body:
 #
 #  - Mob: BAPHOMET2
 #    EggItem: Baphomet_Egg
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2816,7 +2816,7 @@ Body:
   - Mob: FARMILIAR
     TameItem: Fruits_Set_Trap
     EggItem: Farmiliar_Egg
-    FoodItem: Mixed_Fruits_Juice
+    FoodItem: Pet_Food
     Fullness: 2   # unknown
     HungryDelay: 120   # unknown
     IntimacyFed: 15   # unknown
@@ -2940,7 +2940,7 @@ Body:
 #            Amount: 30
 #  - Mob: EDDGA3
 #    EggItem: Eddga_Egg2
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -2967,7 +2967,7 @@ Body:
 #
 #  - Mob: LARVA_VIOLET
 #    EggItem: Larva_Violet_Egg
-#    FoodItem: Green_Herb
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3083,7 +3083,7 @@ Body:
 #
 #  - Mob: DARK_LORD2
 #    EggItem: Dark_Lord_Egg
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3150,7 +3150,7 @@ Body:
 #
   - Mob: HORNET
     EggItem: aegis_9155
-    FoodItem: Apple_Pudding
+    FoodItem: Pet_Food
     Fullness: 2   # unknown
     HungryDelay: 120   # unknown
     IntimacyFed: 15   # unknown
@@ -3260,7 +3260,7 @@ Body:
 #            Amount: 30
 #  - Mob: MISTRESS3
 #    EggItem: aegis_9193
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3303,7 +3303,7 @@ Body:
 #
 #  - Mob: WOODIE
 #    EggItem: Woodie_Egg
-#    FoodItem: Jade_Leaf
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3319,7 +3319,7 @@ Body:
 #
 #  - Mob: ELEPHANT
 #    EggItem: Elephant_Egg
-#    FoodItem: Banana_Can
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3336,7 +3336,7 @@ Body:
 #
 #  - Mob: GORILLA
 #    EggItem: Gorilla_Egg
-#    FoodItem: Spicy_Rice_Cake
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3353,7 +3353,7 @@ Body:
 #
 #  - Mob: LION
 #    EggItem: Lion_Egg
-#    FoodItem: Hotdog
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3370,7 +3370,7 @@ Body:
 #
 #  - Mob: RHINO
 #    EggItem: Rhino_Egg
-#    FoodItem: Big_Wheel_Cracker
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3552,7 +3552,7 @@ Body:
 #    TameItem: aegis_103219
 #    EggItem: aegis_9169
 #    EquipItem: TODO
-#    FoodItem: TODO
+#    FoodItem: Pet_Food
 #    Fullness: 3   # unknown
 #    IntimacyFed: 50   # unknown
 #    CaptureRate: 2000   # unknown
@@ -3591,7 +3591,7 @@ Body:
 #    TameItem: aegis_103218
 #    EggItem: aegis_9170
 #    EquipItem: TODO
-#    FoodItem: TODO
+#    FoodItem: Pet_Food
 #    Fullness: 3   # unknown
 #    IntimacyFed: 50   # unknown
 #    CaptureRate: 2000   # unknown
@@ -3615,7 +3615,7 @@ Body:
 #
 #  - Mob: TIMEHOLDER3
 #    EggItem: aegis_9171
-#    FoodItem: High_Class_Pet_food
+#    FoodItem: Pet_Food
 #    Fullness: 2   # unknown
 #    HungryDelay: 120   # unknown
 #    IntimacyFed: 15   # unknown
@@ -3642,7 +3642,7 @@ Body:
 #
   - Mob: SKEGGIOLD
     EggItem: Skeggiold_Egg
-    FoodItem: Morning_Dew
+    FoodItem: Pet_Food
     Fullness: 2   # unknown
     HungryDelay: 120   # unknown
     IntimacyFed: 15   # unknown
@@ -3673,7 +3673,7 @@ Body:
 
   - Mob: CLOCK
     EggItem: aegis_9190
-    FoodItem: Mystic_Stone
+    FoodItem: Pet_Food
     Fullness: 2   # unknown
     HungryDelay: 120   # unknown
     IntimacyFed: 15   # unknown

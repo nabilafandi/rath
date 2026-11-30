@@ -4027,7 +4027,9 @@ Body:
     Type: Weapon
     SubType: Dagger
     Weight: 1
-    Attack: 45
+    Attack: 63
+    Slots: 4
+    Refineable: true
     Range: 1
     Jobs:
       Novice: true
@@ -4036,14 +4038,6 @@ Body:
       Right_Hand: true
     WeaponLevel: 1
     EquipLevelMin: 1
-    Trade:
-      NoDrop: true
-      NoTrade: true
-      NoCart: true
-      NoStorage: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
   - Id: 1244
     AegisName: Holy_Dagger
     Name: Holy Dagger
@@ -26129,6 +26123,7 @@ Body:
     Type: Armor
     Buy: 20
     Weight: 100
+    Slots: 1
     Locations:
       Head_Low: true
     ArmorLevel: 1
@@ -26385,6 +26380,7 @@ Body:
     AegisName: Sahkkat
     Name: Sakkat
     Type: Armor
+    Slots: 1
     Buy: 20
     Weight: 300
     Defense: 4
@@ -26394,7 +26390,7 @@ Body:
     Refineable: true
     View: 67
     Script: |
-      bonus bAgi,1;
+      bonus bAgi,3;
   - Id: 2281
     AegisName: Phantom_Of_Opera
     Name: Opera Masque
@@ -26460,6 +26456,7 @@ Body:
     Buy: 20
     Weight: 200
     Defense: 1
+    Slots: 1
     Jobs:
       All: true
       Novice: false

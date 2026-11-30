@@ -76,11 +76,12 @@ Body:
             Item: Enriched_Elunium
             Amount: 1
       - Index: 4
-        Item: Carnium
-        Zeny: 50000
+        Item: HD_Oridecon
+        Zeny: 200
         RequiredItems:
           - Index: 0
-            Item: Purified_Bradium
+            Item: Enriched_Elunium
+            Amount: 1
   - Name: barter_refine_2
     Items:
       - Index: 0

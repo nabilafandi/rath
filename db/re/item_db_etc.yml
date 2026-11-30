@@ -3018,12 +3018,13 @@ Body:
     Weight: 10
     Locations:
       Right_Hand: true
+      Armor: true
     Flags:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus bAgi,1;
-      bonus bFlee,1;
+      bonus bAgi,3;
+      bonus bFlee,3;
   - Id: 4027
     AegisName: Kukre_Card
     Name: Kukre Card

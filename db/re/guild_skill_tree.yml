@@ -104,32 +104,12 @@ Body:
 
   - Id: GD_EMERGENCYCALL
     MaxLevel: 1
-    Required:
-    - Id: GD_APPROVAL
-      Level: 1
-    - Id: GD_GUARDRESEARCH
-      Level: 1
-    - Id: GD_EXTENSION
-      Level: 5
-    - Id: GD_BATTLEORDER
-      Level: 1
-    - Id: GD_REGENERATION
-      Level: 1
 
   - Id: GD_DEVELOPMENT
     MaxLevel: 1
 
   - Id: GD_GUILD_STORAGE
     MaxLevel: 5
-    Required:
-    - Id: GD_EMERGENCYCALL
-      Level: 1
-    - Id: GD_EXTENSION
-      Level: 10
-    - Id: GD_SOULCOLD
-      Level: 1
-    - Id: GD_HAWKEYES
-      Level: 1
 
   - Id: GD_CHARGESHOUT_FLAG
     MaxLevel: 1

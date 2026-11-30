@@ -12809,6 +12809,15 @@ Body:
       }
   - Combos:
       - Combo:
+          - S_Blitz_Shoes    # 24231
+          - S_Mega_Blitz_Shield    # 24767
+    Script: |
+      bonus bFlee,5;
+      if (getequiprefinerycnt(EQI_SHADOW_SHOES)+getequiprefinerycnt(EQI_SHADOW_SHIELD) >= 15) {
+         bonus bAspd,1;
+      }
+  - Combos:
+      - Combo:
           - S_Titan_Earring    # 24234
           - S_Titan_Pendant    # 24235
     Script: |
@@ -12991,6 +13000,17 @@ Body:
       - Combo:
           - S_Blitz_Weapon    # 24343
           - S_Blitz_Armor    # 24344
+    Script: |
+      .@r = getequiprefinerycnt(EQI_SHADOW_WEAPON) + getequiprefinerycnt(EQI_SHADOW_ARMOR);
+      bonus bMdef,.@r;
+      if (.@r >= 15) {
+         bonus bAspd,1;
+         bonus bDelayrate,-1;
+      }
+  - Combos:
+      - Combo:
+          - S_Blitz_Armor    # 24343
+          - S_Mega_Blitz_Shield    # 24767
     Script: |
       .@r = getequiprefinerycnt(EQI_SHADOW_WEAPON) + getequiprefinerycnt(EQI_SHADOW_ARMOR);
       bonus bMdef,.@r;

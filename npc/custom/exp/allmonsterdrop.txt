@@ -28,7 +28,7 @@ OnNPCKillEvent:
 
 -	script	Hdori	-1,{
 OnNPCKillEvent:
-	if (rand(100) < 10)
+	if (rand(100) < 15)
 		getitem 6241,1;
 	end;
 }
@@ -92,7 +92,7 @@ OnInit:
 end;
 OnNPCKillEvent:
 	if( compare( "|"+.listmonster$+"|","|"+killedrid+"|" ) ){
-		if(rand(100)>95){
+		if(rand(100)>90){
 			getitem 12921,1; 
 			end;
 		}

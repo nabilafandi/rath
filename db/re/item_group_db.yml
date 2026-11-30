@@ -43332,6 +43332,12 @@ Body:
           - Index: 161
             Item: S_Divine_Shield
             Rate: 15
+          - Index: 162
+            Item: Phreeoni_wing
+            Rate: 19
+          - Index: 163
+            Item: BattleSurcoat_BR
+            Rate: 19
   - Group: HELM_OF_FAITH_BOX
     SubGroups:
       - SubGroup: 6
