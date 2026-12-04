@@ -3835,6 +3835,7 @@ Body:
     Weight: 10
     Locations:
       Right_Hand: true
+      Both_Accessory: true
     Flags:
       BuyingStore: true
       DropEffect: CLIENT

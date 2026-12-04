@@ -9768,29 +9768,17 @@ Body:
   - Id: 12920
     AegisName: Enriched_Elunium_Box
     Name: Enriched Elunium Box
-    Type: Cash
+    Type: Usable
     Buy: 20
     Weight: 10
-    Trade:
-      NoDrop: true
-      NoSell: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
     Script: |
       getitem 7619,10;
   - Id: 12921
     AegisName: Enriched_Oridecon_Box
     Name: Enriched Oridecon Box
-    Type: Cash
+    Type: Usable
     Buy: 20
     Weight: 10
-    Trade:
-      NoDrop: true
-      NoSell: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
     Script: |
       getitem 7620,10;
   - Id: 12922

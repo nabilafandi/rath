@@ -36309,13 +36309,7 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    Trade:
-      NoDrop: true
-      NoTrade: true
-      NoCart: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
+    Slots: 1
     Script: |
       bonus bInt,2;
       bonus bMatkRate,3;

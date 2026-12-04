@@ -164,11 +164,11 @@ Body:
       - Target: DR_LUNATIC
         ItemRequirements:
           - Item: Great_Leaf
-            Amount: 100
+            Amount: 1
           - Item: Clover
-            Amount: 250
+            Amount: 1
           - Item: Four_Leaf_Clover
-            Amount: 30
+            Amount: 1
           - Item: Leaf_Lunatic_Card
             Amount: 1
   - Mob: PICKY
@@ -1348,7 +1348,7 @@ Body:
   - Mob: TIKBALANG
     TameItem: Tikbalang_Belt
     EggItem: Tikbalang_Pet
-    FoodItem: Pet_Food's_Feed
+    FoodItem: Pet_Food
     Fullness: 8
     IntimacyFed: 10
     CaptureRate: 1000

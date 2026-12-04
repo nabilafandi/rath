@@ -23646,6 +23646,7 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
+    Slots: 1
     Trade:
       NoDrop: true
       NoTrade: true

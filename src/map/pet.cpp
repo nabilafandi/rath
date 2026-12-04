@@ -640,7 +640,7 @@ void pet_set_intimate(pet_data *pd, int32 value)
 {
 	nullpo_retv(pd);
 
-	pd->pet.intimate = cap_value(value, PET_INTIMATE_NONE, PET_INTIMATE_MAX);
+	pd->pet.intimate = cap_value(value, PET_INTIMATE_AWKWARD, PET_INTIMATE_MAX);
 
 	map_session_data *sd = pd->master;
 
