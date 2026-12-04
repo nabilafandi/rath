@@ -5,6 +5,7 @@
 
 #include <cstdlib>
 #include <cstring>
+#include <vector>
 
 #include <common/db.hpp>
 #include <common/ers.hpp>  // ers_destroy
@@ -3177,6 +3178,67 @@ int32 unit_calc_pos(block_list *bl, int32 tx, int32 ty, uint8 dir)
 	return 0;
 }
 
+static bool unit_mercenary_skilluse( s_mercenary_data& md, block_list& target, t_tick tick ){
+	if( md.db == nullptr || md.master == nullptr || md.ud.skilltimer != INVALID_TIMER || DIFF_TICK( md.ud.canact_tick, tick ) > 0 )
+		return false;
+
+	std::vector<std::pair<uint16, uint16>> skills;
+
+	for( const auto& skill : md.db->skill ){
+		if( skill_get_inf( skill.first ) != INF_PASSIVE_SKILL && !( skill_get_inf( skill.first ) & INF_TRAP_SKILL ) )
+			skills.emplace_back( skill.first, skill.second );
+	}
+
+	if( skills.empty() )
+		return false;
+
+	size_t start = rnd() % skills.size();
+
+	for( size_t i = 0; i < skills.size(); i++ ){
+		const auto& skill = skills[( start + i ) % skills.size()];
+		uint16 skill_id = skill.first;
+		uint16 skill_lv = skill.second;
+		int32 inf = skill_get_inf( skill_id );
+		int32 sp_cost = skill_get_sp( skill_id, skill_lv );
+
+		if( util::umap_exists( md.scd, skill_id ) || ( sp_cost > 0 && md.battle_status.sp < static_cast<uint32>( sp_cost ) ) )
+			continue;
+
+		block_list* skill_target;
+
+		if( inf & INF_GROUND_SKILL ){
+			skill_target = ( inf & INF_SUPPORT_SKILL ) ? md.master : &target;
+		}else if( inf & INF_SELF_SKILL ){
+			skill_target = &md;
+		}else if( inf & INF_SUPPORT_SKILL ){
+			skill_target = md.master;
+		}else if( inf & INF_ATTACK_SKILL ){
+			skill_target = &target;
+		}else{
+			continue;
+		}
+
+		if( skill_target != &md && ( skill_target->prev == nullptr || skill_target->m != md.m ||
+			status_isdead( *skill_target ) || !battle_check_range( &md, skill_target, skill_get_range( skill_id, skill_lv ) ) ) )
+			continue;
+
+		sc_type skill_sc = skill_get_sc( skill_id );
+		status_change* target_sc = status_get_sc( skill_target );
+
+		if( skill_sc != SC_NONE && target_sc != nullptr && target_sc->getSCE( skill_sc ) )
+			continue;
+
+		if( inf & INF_GROUND_SKILL ){
+			if( unit_skilluse_pos( &md, skill_target->x, skill_target->y, skill_id, skill_lv ) )
+				return true;
+		}else if( unit_skilluse_id( &md, skill_target->id, skill_id, skill_lv ) ){
+			return true;
+		}
+	}
+
+	return false;
+}
+
 /**
  * Function timer to continuously attack
  * @param src: Object to continuously attack
@@ -3190,6 +3252,7 @@ static int32 unit_attack_timer_sub(block_list* src, int32 tid, t_tick tick)
 	struct unit_data *ud;
 	map_session_data *sd = nullptr;
 	mob_data *md = nullptr;
+	s_mercenary_data *mer = nullptr;
 	int32 range;
 
 	if( (ud = unit_bl2ud(src)) == nullptr )
@@ -3202,6 +3265,7 @@ static int32 unit_attack_timer_sub(block_list* src, int32 tid, t_tick tick)
 
 	sd = BL_CAST(BL_PC, src);
 	md = BL_CAST(BL_MOB, src);
+	mer = BL_CAST(BL_MER, src);
 
 	// Make sure attacktimer is removed before doing anything else
 	ud->attacktimer = INVALID_TIMER;
@@ -3301,6 +3365,9 @@ static int32 unit_attack_timer_sub(block_list* src, int32 tid, t_tick tick)
 				map_foreachinshootrange(mob_linksearch, src, battle_config.assist_range, BL_MOB, md->mob_id, target->id, tick);
 			}
 		}
+
+		if( mer != nullptr && rnd_chance( 5, 100 ) && unit_mercenary_skilluse( *mer, *target, tick ) )
+			return 1;
 
 		if (src->type == BL_PET && pet_attackskill((TBL_PET*)src, target->id)) {
 			return 1;

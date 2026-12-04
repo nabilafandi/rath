@@ -32,7 +32,7 @@
 #   AttackDelay             Attack speed. (Default: 4000)
 #   AttackMotion            Attack animation speed. (Default: 2000)
 #   DamageMotion            Damage animation speed. (Default: 0)
-#   Skills:                 List of mercenary skills. (Optional)
+#   Skills:                 List of mercenary skills. Active skills may be used automatically in combat. (Optional)
 #     - Name                Skill name.
 #       MaxLevel            Max skill level.
 ###########################################################################
