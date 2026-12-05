@@ -5085,11 +5085,12 @@ Body:
     Name: NV_FIRSTAID
     Description: First Aid
     MaxLevel: 1
-    TargetType: Self
+    TargetType: Support
     DamageFlags:
       NoDamage: true
     Flags:
       IsQuest: true
+    Range: 9
     Hit: Single
     HitCount: 1
     Requires:
