@@ -402,6 +402,9 @@ Sequence Map Form
     - Level: 5
       Time: 5000
 
+For skills that apply a timed buff, this is the base duration before runtime modifiers.
+Acolyte, Priest, High Priest, and Arch Bishop branch casters receive an additional 7% duration per INT for Angelus, Blessing, Increase AGI, Aspersio, Benedictio, Gloria, Impositio Manus, Kyrie Eleison, Magnificat, Suffragium, Assumptio, Canto Candidus, Clementia, Lauda Agnus, Lauda Ramus, Offertorium, Praefatio, Renovatio, and Secrament. There is no cap; at 100 INT, these buffs last 8 times their base duration.
+
 ---------------------------------------
 
 Duration2:  Duration of the skill in milliseconds.
