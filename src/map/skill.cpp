@@ -10597,6 +10597,12 @@ void skill_identify(map_session_data *sd, int32 idx)
 /*==========================================
  * Weapon Refine [Celest]
  *------------------------------------------*/
+int32 skill_weaponrefine_success_rate( uint16 refine_chance, int32 luk ){
+	int32 rate = static_cast<int32>( refine_chance / 100 ) + ( luk - 50 ) / 2;
+
+	return cap_value( rate, 0, 100 );
+}
+
 void skill_weaponrefine( map_session_data& sd, int32 idx ){
 	static const t_itemid material[MAX_WEAPON_LEVEL] = {
 		ITEMID_PHRACON,
@@ -10651,8 +10657,7 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 				return;
 			}
 
-			int32 per = ( cost->chance / 100 );
-			per += (status_get_luk(&sd) - 50) / 2;
+			int32 per = skill_weaponrefine_success_rate( cost->chance, status_get_luk( &sd ) );
 
 			pc_delitem(&sd, i, 1, 0, 0, LOG_TYPE_OTHER);
 			if (per > rnd() % 100) {

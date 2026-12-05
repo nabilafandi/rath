@@ -638,6 +638,7 @@ bool skill_check_unit_movepos(uint8 check_flag, block_list *bl, int16 dst_x, int
 int32 skill_sit(map_session_data *sd, bool sitting);
 void skill_repairweapon( map_session_data& sd, int32 idx );
 void skill_identify(map_session_data *sd,int32 idx);
+int32 skill_weaponrefine_success_rate( uint16 refine_chance, int32 luk );
 void skill_weaponrefine( map_session_data& sd, int32 idx ); // [Celest]
 int32 skill_autospell(map_session_data *md,uint16 skill_id);
 

@@ -51,6 +51,8 @@
 #include "pet.hpp"
 #include "quest.hpp"
 #include "script.hpp"
+#include "skill.hpp"
+#include "status.hpp"
 #include "storage.hpp"
 #include "trade.hpp"
 #include "vending.hpp"
@@ -2542,6 +2544,56 @@ ACMD_FUNC(refine)
 		clif_displaymessage(fd, msg_txt(sd,167)); // 1 item has been refined.
 	else {
 		sprintf(atcmd_output, msg_txt(sd,168), count); // %d items have been refined.
+		clif_displaymessage(fd, atcmd_output);
+	}
+
+	return 0;
+}
+
+/**
+ * Displays Weapon Refine skill success rates for the player's current LUK.
+ * Usage: @refinerates
+ */
+ACMD_FUNC(refinerates)
+{
+	nullpo_retr(-1, sd);
+
+	int32 luk = status_get_luk(sd);
+	int32 max_refine = cap_value(battle_config.blacksmith_weapon_refine_max, 1, MAX_REFINE);
+
+	safesnprintf(atcmd_output, sizeof(atcmd_output), "Weapon Refine rates (effective LUK: %d, maximum refine: +%d)", luk, max_refine);
+	clif_displaymessage(fd, atcmd_output);
+	clif_displaymessage(fd, "To | Weapon Lv.1 | Weapon Lv.2 | Weapon Lv.3 | Weapon Lv.4");
+
+	for (int32 refine = 1; refine <= max_refine; refine++) {
+		char rates[4][8] = {};
+
+		for (int32 weapon_level = 1; weapon_level <= 4; weapon_level++) {
+			item_data refine_data = {};
+			refine_data.type = IT_WEAPON;
+			refine_data.weapon_level = static_cast<uint16>(weapon_level);
+
+			item refine_item = {};
+			refine_item.refine = static_cast<uint8>(refine - 1);
+
+			std::shared_ptr<s_refine_level_info> info = refine_db.findLevelInfo(refine_data, refine_item);
+			std::shared_ptr<s_refine_cost> cost = nullptr;
+
+			if (info != nullptr) {
+				cost = util::umap_find(info->costs, static_cast<uint16>(REFINE_COST_NORMAL));
+			}
+
+			if (cost == nullptr) {
+				safesnprintf(rates[weapon_level - 1], sizeof(rates[weapon_level - 1]), "N/A");
+				continue;
+			}
+
+			int32 success_rate = skill_weaponrefine_success_rate(cost->chance, luk);
+			safesnprintf(rates[weapon_level - 1], sizeof(rates[weapon_level - 1]), "%d%%", success_rate);
+		}
+
+		safesnprintf(atcmd_output, sizeof(atcmd_output), "+%2d | %4s | %4s | %4s | %4s",
+			refine, rates[0], rates[1], rates[2], rates[3]);
 		clif_displaymessage(fd, atcmd_output);
 	}
 
@@ -11532,6 +11584,7 @@ void atcommand_basecommands(void) {
 		ACMD_DEF(killmonster),
 		ACMD_DEF2("killmonster2", killmonster),
 		ACMD_DEF(refine),
+		ACMD_DEF(refinerates),
 		ACMD_DEF(grade),
 		ACMD_DEF(produce),
 		ACMD_DEF(memo),

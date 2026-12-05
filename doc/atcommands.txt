@@ -735,6 +735,12 @@ Refines an equipped item by the specified amount.
 
 ---------------------------------------
 
+@refinerates
+
+Lists the Weapon Refine skill success rates for the current effective LUK, from +1 to the configured maximum, for weapon levels 1-4.
+
+---------------------------------------
+
 @grade <equip position> <+/- amount>
 
 Enchantgrade an equipped item by the specified amount.
