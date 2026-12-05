@@ -840,9 +840,11 @@ Sets your save point as your current map coordinates.
 
 ---------------------------------------
 
-@memo {<position 0-2>}
+@memo {<position 0-15>}
 
 Saves a warp point for the "Warp Portal" skill.
+The number of memo points available is four times the Warp Portal skill level (up to 16).
+Legacy clients can only display the save point and the first three memo points in the Warp Portal menu.
 If a number is not specified, the command will output all currently saved locations.
 Location "void" indicates an empty warp point.
 

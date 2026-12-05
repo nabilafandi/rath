@@ -7254,7 +7254,7 @@ bool pc_memo(map_session_data* sd, int32 pos)
 		clif_skill_memomessage( *sd, WARPPOINT_NOT_LEARNED ); // "You haven't learned Warp."
 		return false;
 	}
-	if( skill < 2 || skill - 2 < pos ) {
+	if( pos >= skill * 4 ) {
 		clif_skill_memomessage( *sd, WARPPOINT_LOW_LEVEL ); // "Skill Level is not high enough."
 		return false;
 	}
@@ -7265,8 +7265,9 @@ bool pc_memo(map_session_data* sd, int32 pos)
 		const char* mapname = map_mapid2mapname( sd->m );
 
 		// prevent memo-ing the same map multiple times
-		ARR_FIND( 0, MAX_MEMOPOINTS, i, strncmp( sd->status.memo_point[i].map, mapname, sizeof( sd->status.memo_point[i].map ) ) == 0 );
-		memmove( &sd->status.memo_point[1], &sd->status.memo_point[0], ( u8min( i, MAX_MEMOPOINTS - 1 ) ) * sizeof( struct s_point_str ) );
+		const int32 max_memos = min( skill * 4, MAX_MEMOPOINTS );
+		ARR_FIND( 0, max_memos, i, strncmp( sd->status.memo_point[i].map, mapname, sizeof( sd->status.memo_point[i].map ) ) == 0 );
+		memmove( &sd->status.memo_point[1], &sd->status.memo_point[0], ( u8min( i, max_memos - 1 ) ) * sizeof( struct s_point_str ) );
 		pos = 0;
 	}
 

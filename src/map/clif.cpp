@@ -6248,22 +6248,24 @@ void clif_skill_warppoint( map_session_data& sd, uint16 skill_id, uint16 skill_l
 	p.packetType = HEADER_ZC_WARPLIST;
 	p.skillId = skill_id;
 
-	size_t memoCount = 0, max = 4;
+	size_t memoCount = 0;
 	for( std::string& map : maps ){
 		if( map.empty() ){
 			continue;
+		}
+
+		if( memoCount >= sizeof( p.maps ) / sizeof( p.maps[0] ) ){
+			break;
 		}
 
 		PACKET_ZC_WARPLIST_sub& warp = p.maps[memoCount];
 
 		mapindex_getmapname_ext( map.c_str(), warp.map );
 
-		if( memoCount++ == max ){
-			break;
-		}
+		memoCount++;
 	}
 
-	for( ; memoCount < max; memoCount++ ){
+	for( ; memoCount < sizeof( p.maps ) / sizeof( p.maps[0] ); memoCount++ ){
 		PACKET_ZC_WARPLIST_sub& warp = p.maps[memoCount];
 
 		strcpy( warp.map, "" );

@@ -5518,12 +5518,12 @@ int32 skill_castend_map (map_session_data *sd, uint16 skill_id, const char *mapn
 
 	case AL_WARP:
 		if( sd != nullptr ){
-			const struct s_point_str *p[4];
 			std::shared_ptr<s_skill_unit_group> group;
 			int32 i, lv, wx, wy;
 			int32 maxcount=0;
 			int32 x,y;
 			uint16 mapindex;
+			const struct s_point_str* destination = nullptr;
 
 			mapindex  = mapindex_name2id((char*)mapname);
 			if(!mapindex) { //Given map not found?
@@ -5531,10 +5531,6 @@ int32 skill_castend_map (map_session_data *sd, uint16 skill_id, const char *mapn
 				skill_failed(sd);
 				return 0;
 			}
-			p[0] = &sd->status.save_point;
-			p[1] = &sd->status.memo_point[0];
-			p[2] = &sd->status.memo_point[1];
-			p[3] = &sd->status.memo_point[2];
 
 			if((maxcount = skill_get_maxcount(skill_id, sd->menuskill_val)) > 0) {
 				unit_skillunit_maxcount(sd->ud, skill_id, maxcount);
@@ -5553,15 +5549,23 @@ int32 skill_castend_map (map_session_data *sd, uint16 skill_id, const char *mapn
 			if( lv <= 0 ) return 0;
 			if( lv > 4 ) lv = 4; // crash prevention
 
-			// check if the chosen map exists in the memo list
-			ARR_FIND( 0, lv, i, strncmp( p[i]->map, mapname, sizeof( p[i]->map ) ) == 0 );
-			if( i < lv ) {
-				x=p[i]->x;
-				y=p[i]->y;
+			if( strncmp( sd->status.save_point.map, mapname, sizeof( sd->status.save_point.map ) ) == 0 ) {
+				destination = &sd->status.save_point;
 			} else {
+				const int32 memo_count = min( lv * 4, MAX_MEMOPOINTS );
+				ARR_FIND( 0, memo_count, i, strncmp( sd->status.memo_point[i].map, mapname, sizeof( sd->status.memo_point[i].map ) ) == 0 );
+
+				if( i < memo_count )
+					destination = &sd->status.memo_point[i];
+			}
+
+			if( destination == nullptr ) {
 				skill_failed(sd);
 				return 0;
 			}
+
+			x = destination->x;
+			y = destination->y;
 
 			if(!skill_check_condition_castend(*sd, sd->menuskill_id, lv))
 			{  // This checks versus skill_id/skill_lv...
