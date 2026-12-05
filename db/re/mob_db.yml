@@ -4781,7 +4781,7 @@ Body:
         Rate: 160
       - Item: Shell
         Rate: 1000
-      - Item: Jellopy
+      - Item: Empty_Bottle
         Rate: 1000
       - Item: Sticky_Mucus
         Rate: 325
