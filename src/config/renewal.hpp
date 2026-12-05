@@ -57,6 +57,13 @@
 // Leave this line to enable renewal base level modifier on skill damage (selected skills only)
 // #define RENEWAL_LVDMG
 
+/// Customized renewal HIT/FLEE calculation for players
+/// (disable by commenting the line)
+///
+/// When enabled, base level has half its normal contribution while DEX, AGI, and LUK
+/// have twice their normal contribution to player HIT/FLEE. Other entity types are unaffected.
+#define RENEWAL_CUSTOM_HIT_FLEE
+
 /// Renewal ASPD [malufett]
 /// (disable by commenting the line)
 ///
