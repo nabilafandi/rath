@@ -953,7 +953,6 @@ bool skill_isNotOk( uint16 skill_id, map_session_data& sd ){
 				return true;
 			}
 			break;
-		case GD_EMERGENCYCALL:
 		case GD_ITEMEMERGENCYCALL:
 			if (
 				!(battle_config.emergency_call&((is_agit_start())?2:1)) ||

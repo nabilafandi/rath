@@ -50724,10 +50724,6 @@ Body:
     DamageFlags:
       NoDamage: true
       Splash: true
-    Flags:
-      IsGuild: true
-      IgnoreKagehumi: true
-    Cooldown: 300
     FixedCastTime: 500
   - Id: 10014
     Name: GD_DEVELOPMENT
