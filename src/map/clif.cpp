@@ -7255,7 +7255,7 @@ void clif_item_damaged( const map_session_data& sd, uint16 position ){
 }
 
 
-/// Presents a list of weapon items that can be refined [Taken from jAthena] (ZC_NOTIFY_WEAPONITEMLIST).
+/// Presents a list of items that can be refined by Weapon Refine (ZC_NOTIFY_WEAPONITEMLIST).
 /// 0221 <packet len>.W { <index>.W <name id>.W <refine>.B <card1>.W <card2>.W <card3>.W <card4>.W }*
 void clif_item_refine_list( map_session_data& sd ){
 	PACKET_ZC_NOTIFY_WEAPONITEMLIST* p = reinterpret_cast<PACKET_ZC_NOTIFY_WEAPONITEMLIST*>( packet_buffer );
@@ -7265,22 +7265,23 @@ void clif_item_refine_list( map_session_data& sd ){
 
 	uint16 skill_lv = pc_checkskill( &sd, WS_WEAPONREFINE );
 
-	int32 refine_item[MAX_WEAPON_LEVEL];
-
-	refine_item[0] = pc_search_inventory( &sd, ITEMID_PHRACON );
-	refine_item[1] = pc_search_inventory( &sd, ITEMID_EMVERETARCON );
-	refine_item[2] = refine_item[3] = pc_search_inventory( &sd, ITEMID_ORIDECON );
-#ifdef RENEWAL
-	refine_item[4] = -1;
-#endif
-
 	int32 max_refine = cap_value( battle_config.blacksmith_weapon_refine_max, 1, MAX_REFINE );
 	int32 count = 0;
 	for( int32 i = 0; i < MAX_INVENTORY; i++ ){
 		if( sd.inventory.u.items_inventory[i].nameid > 0 && sd.inventory.u.items_inventory[i].refine < max_refine &&
-			sd.inventory_data[i] != nullptr && sd.inventory_data[i]->type == IT_WEAPON &&
-			sd.inventory.u.items_inventory[i].identify && sd.inventory_data[i]->weapon_level >= 1 &&
-			refine_item[sd.inventory_data[i]->weapon_level - 1] != -1 && !( sd.inventory.u.items_inventory[i].equip & EQP_ARMS ) ){
+			sd.inventory_data[i] != nullptr && sd.inventory.u.items_inventory[i].identify &&
+			!sd.inventory_data[i]->flag.no_refine && sd.inventory.u.items_inventory[i].equip == 0 ){
+			std::shared_ptr<s_refine_level_info> info = refine_db.findLevelInfo( *sd.inventory_data[i], sd.inventory.u.items_inventory[i] );
+
+			if( info == nullptr ){
+				continue;
+			}
+
+			std::shared_ptr<s_refine_cost> cost = skill_weaponrefine_get_cost( sd, *info );
+
+			if( cost == nullptr || cost->nameid == 0 || pc_search_inventory( &sd, cost->nameid ) < 0 ){
+				continue;
+			}
 
 			p->items[count].index = client_index( i );
 			p->items[count].itemId = client_nameid( sd.inventory.u.items_inventory[i].nameid );

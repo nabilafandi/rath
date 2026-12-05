@@ -24,6 +24,8 @@ enum e_battle_flag : uint16;
 enum e_battle_check_target : uint32;
 class map_session_data;
 struct homun_data;
+struct s_refine_cost;
+struct s_refine_level_info;
 struct s_skill_unit_group;
 struct status_change_entry;
 class status_change;
@@ -639,6 +641,7 @@ int32 skill_sit(map_session_data *sd, bool sitting);
 void skill_repairweapon( map_session_data& sd, int32 idx );
 void skill_identify(map_session_data *sd,int32 idx);
 int32 skill_weaponrefine_success_rate( uint16 refine_chance, int32 luk );
+std::shared_ptr<s_refine_cost> skill_weaponrefine_get_cost( map_session_data& sd, const s_refine_level_info& info );
 void skill_weaponrefine( map_session_data& sd, int32 idx ); // [Celest]
 int32 skill_autospell(map_session_data *md,uint16 skill_id);
 

@@ -5,7 +5,9 @@
 
 #include <cmath>
 #include <cstdlib>
+#include <cstring>
 #include <set>
+#include <string>
 #include <unordered_map>
 
 #include <common/cbasetypes.hpp>
@@ -2551,50 +2553,85 @@ ACMD_FUNC(refine)
 }
 
 /**
- * Displays Weapon Refine skill success rates for the player's current LUK.
- * Usage: @refinerates
+ * Displays Weapon Refine skill success rates for one equipment category.
+ * Usage: @refinerates <level> <normal|shadow> <weapon|armor>
  */
 ACMD_FUNC(refinerates)
 {
 	nullpo_retr(-1, sd);
 
-	int32 luk = status_get_luk(sd);
-	int32 max_refine = cap_value(battle_config.blacksmith_weapon_refine_max, 1, MAX_REFINE);
+	int32 level = 0;
+	char refine_group[16] = {};
+	char equipment_type[16] = {};
+	char extra = '\0';
 
-	safesnprintf(atcmd_output, sizeof(atcmd_output), "Weapon Refine rates (effective LUK: %d, maximum refine: +%d)", luk, max_refine);
-	clif_displaymessage(fd, atcmd_output);
-	clif_displaymessage(fd, "To | Weapon Lv.1 | Weapon Lv.2 | Weapon Lv.3 | Weapon Lv.4");
+	if( message == nullptr || *message == '\0' ||
+		sscanf( message, "%11d %15s %15s %c", &level, refine_group, equipment_type, &extra ) != 3 ){
+		clif_displaymessage( fd, "Usage: @refinerates <level> <normal|shadow> <weapon|armor>" );
+		return -1;
+	}
 
-	for (int32 refine = 1; refine <= max_refine; refine++) {
-		char rates[4][8] = {};
+	item_data refine_data = {};
+	const char* group_name = nullptr;
 
-		for (int32 weapon_level = 1; weapon_level <= 4; weapon_level++) {
-			item_data refine_data = {};
+	if( strcmp( refine_group, "normal" ) == 0 ){
+		group_name = "Normal";
+
+		if( strcmp( equipment_type, "weapon" ) == 0 && level >= 1 && level <= MAX_WEAPON_LEVEL ){
 			refine_data.type = IT_WEAPON;
-			refine_data.weapon_level = static_cast<uint16>(weapon_level);
-
-			item refine_item = {};
-			refine_item.refine = static_cast<uint8>(refine - 1);
-
-			std::shared_ptr<s_refine_level_info> info = refine_db.findLevelInfo(refine_data, refine_item);
-			std::shared_ptr<s_refine_cost> cost = nullptr;
-
-			if (info != nullptr) {
-				cost = util::umap_find(info->costs, static_cast<uint16>(REFINE_COST_NORMAL));
-			}
-
-			if (cost == nullptr) {
-				safesnprintf(rates[weapon_level - 1], sizeof(rates[weapon_level - 1]), "N/A");
-				continue;
-			}
-
-			int32 success_rate = skill_weaponrefine_success_rate(cost->chance, luk);
-			safesnprintf(rates[weapon_level - 1], sizeof(rates[weapon_level - 1]), "%d%%", success_rate);
+			refine_data.weapon_level = static_cast<uint16>( level );
+		}else if( strcmp( equipment_type, "armor" ) == 0 && level >= 1 && level <= MAX_ARMOR_LEVEL ){
+			refine_data.type = IT_ARMOR;
+			refine_data.armor_level = static_cast<uint16>( level );
+		}else{
+			safesnprintf( atcmd_output, sizeof( atcmd_output ), "Invalid level or equipment type. Normal weapon levels: 1-%d; armor levels: 1-%d.", MAX_WEAPON_LEVEL, MAX_ARMOR_LEVEL );
+			clif_displaymessage( fd, atcmd_output );
+			return -1;
+		}
+	}else if( strcmp( refine_group, "shadow" ) == 0 ){
+		if( level != 1 || ( strcmp( equipment_type, "weapon" ) != 0 && strcmp( equipment_type, "armor" ) != 0 ) ){
+			clif_displaymessage( fd, "Shadow equipment uses level 1; choose weapon or armor." );
+			return -1;
 		}
 
-		safesnprintf(atcmd_output, sizeof(atcmd_output), "+%2d | %4s | %4s | %4s | %4s",
-			refine, rates[0], rates[1], rates[2], rates[3]);
-		clif_displaymessage(fd, atcmd_output);
+		refine_data.type = IT_SHADOWGEAR;
+		refine_data.equip = strcmp( equipment_type, "weapon" ) == 0 ? EQP_SHADOW_WEAPON : EQP_SHADOW_ARMOR;
+		group_name = "Shadow";
+	}else{
+		clif_displaymessage( fd, "Choose normal or shadow, then weapon or armor." );
+		return -1;
+	}
+
+	int32 luk = status_get_luk(sd);
+	int32 max_refine = cap_value(battle_config.blacksmith_weapon_refine_max, 1, MAX_REFINE);
+	safesnprintf( atcmd_output, sizeof( atcmd_output ), "%s %s level %d rates (effective LUK: %d, maximum refine: +%d)", group_name, equipment_type, level, luk, max_refine );
+	clif_displaymessage(fd, atcmd_output);
+	clif_displaymessage( fd, "Refine | Normal ore rate | HD ore rate" );
+
+	for( int32 refine = 1; refine <= max_refine; refine++ ){
+		item refine_item = {};
+		refine_item.refine = static_cast<uint8>( refine - 1 );
+
+		std::shared_ptr<s_refine_level_info> info = refine_db.findLevelInfo( refine_data, refine_item );
+		std::shared_ptr<s_refine_cost> normal_cost = info == nullptr ? nullptr : util::umap_find( info->costs, static_cast<uint16>( REFINE_COST_NORMAL ) );
+		std::shared_ptr<s_refine_cost> hd_cost = info == nullptr ? nullptr : util::umap_find( info->costs, static_cast<uint16>( REFINE_COST_HD ) );
+
+		char normal_rate[8] = {};
+		char hd_rate[8] = {};
+
+		if( normal_cost == nullptr || normal_cost->nameid == 0 )
+			safesnprintf( normal_rate, sizeof( normal_rate ), "N/A" );
+		else
+			safesnprintf( normal_rate, sizeof( normal_rate ), "%d%%", skill_weaponrefine_success_rate( normal_cost->chance, luk ) );
+
+		if( hd_cost == nullptr || hd_cost->nameid == 0 )
+			safesnprintf( hd_rate, sizeof( hd_rate ), "N/A" );
+		else
+			safesnprintf( hd_rate, sizeof( hd_rate ), "%d%%", skill_weaponrefine_success_rate( hd_cost->chance, luk ) );
+
+		safesnprintf( atcmd_output, sizeof( atcmd_output ), "+%2d | %5s | %5s", refine, normal_rate, hd_rate );
+
+		clif_displaymessage( fd, atcmd_output );
 	}
 
 	return 0;

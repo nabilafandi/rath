@@ -735,9 +735,9 @@ Refines an equipped item by the specified amount.
 
 ---------------------------------------
 
-@refinerates
+@refinerates <level> <normal|shadow> <weapon|armor>
 
-Lists the Weapon Refine skill success rates for the current effective LUK, from +1 to the configured maximum, for weapon levels 1-4.
+Lists separate Normal-ore and HD-ore success rates from +1 to the configured maximum for one equipment category. For normal equipment, <level> is the weapon or armor level; shadow equipment uses level 1. Rates use the current effective LUK. The HD column shows N/A when the refine database has no HD entry.
 
 ---------------------------------------
 

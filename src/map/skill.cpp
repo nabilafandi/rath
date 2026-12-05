@@ -10603,37 +10603,32 @@ int32 skill_weaponrefine_success_rate( uint16 refine_chance, int32 luk ){
 	return cap_value( rate, 0, 100 );
 }
 
-void skill_weaponrefine( map_session_data& sd, int32 idx ){
-	static const t_itemid material[MAX_WEAPON_LEVEL] = {
-		ITEMID_PHRACON,
-		ITEMID_EMVERETARCON,
-		ITEMID_ORIDECON,
-		ITEMID_ORIDECON,
-#ifdef RENEWAL
-		0
-#endif
-	};
+std::shared_ptr<s_refine_cost> skill_weaponrefine_get_cost( map_session_data& sd, const s_refine_level_info& info ){
+	auto hd_cost_it = info.costs.find( static_cast<uint16>( REFINE_COST_HD ) );
 
+	if( hd_cost_it != info.costs.end() && hd_cost_it->second->nameid != 0 && pc_search_inventory( &sd, hd_cost_it->second->nameid ) >= 0 ){
+		return hd_cost_it->second;
+	}
+
+	auto normal_cost_it = info.costs.find( static_cast<uint16>( REFINE_COST_NORMAL ) );
+
+	return normal_cost_it == info.costs.end() ? nullptr : normal_cost_it->second;
+}
+
+void skill_weaponrefine( map_session_data& sd, int32 idx ){
 	int32 max_refine = cap_value( battle_config.blacksmith_weapon_refine_max, 1, MAX_REFINE );
 	if (idx >= 0 && idx < MAX_INVENTORY)
 	{
 		struct item_data *ditem = sd.inventory_data[idx];
 		struct item* item = &sd.inventory.u.items_inventory[idx];
 
-		if(item->nameid > 0 && ditem->type == IT_WEAPON) {
-			if( ditem->flag.no_refine || ditem->weapon_level < 1 ) { 	// if the item isn't refinable
+		if( item->nameid > 0 && ditem != nullptr ) {
+			if( ditem->flag.no_refine ) {
 				clif_skill_fail( sd, sd.menuskill_id );
 				return;
 			}
 			if( item->refine >= max_refine ) {
 				clif_upgrademessage(&sd, 2, item->nameid);
-				return;
-			}
-
-			int32 i = pc_search_inventory( &sd, material[ditem->weapon_level - 1] );
-
-			if( i < 0 ) {
-				clif_upgrademessage( &sd, 3, material[ditem->weapon_level - 1] );
 				return;
 			}
 
@@ -10644,16 +10639,17 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 				return;
 			}
 
-			std::shared_ptr<s_refine_cost> cost = util::umap_find( info->costs, (uint16)REFINE_COST_NORMAL );
+			std::shared_ptr<s_refine_cost> cost = skill_weaponrefine_get_cost( sd, *info );
 
-			if( cost == nullptr ){
+			if( cost == nullptr || cost->nameid == 0 ){
 				clif_skill_fail( sd, sd.menuskill_id );
 				return;
 			}
 
-			if( cost->nameid != material[ditem->weapon_level - 1] ){
-				ShowDebug( "skill_weaponrefine: The hardcoded refine requirement %d for weapon level %d does not match %d from the refine database.\n", material[ditem->weapon_level - 1], ditem->weapon_level, cost->nameid );
-				clif_skill_fail( sd, sd.menuskill_id );
+			int32 i = pc_search_inventory( &sd, cost->nameid );
+
+			if( i < 0 ) {
+				clif_upgrademessage( &sd, 3, cost->nameid );
 				return;
 			}
 
@@ -10679,7 +10675,7 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 				if (ep)
 					pc_equipitem(&sd,idx,ep);
 				clif_misceffect( sd, NOTIFYEFFECT_REFINE_SUCCESS );
-				if(item->refine == 10 &&
+				if(ditem->type == IT_WEAPON && item->refine == 10 &&
 					item->card[0] == CARD0_FORGE &&
 					(int32)MakeDWord(item->card[2],item->card[3]) == sd.status.char_id)
 				{ // Fame point system [DracoRPG]
@@ -10696,13 +10692,29 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 					}
 				}
 			} else {
-				item->refine = 0;
-				if(item->equip)
-					pc_unequipitem(&sd,idx,3);
 				clif_upgrademessage(&sd, 1, item->nameid);
-				clif_refine( sd, idx, ITEMREFINING_FAILURE );
+
+				if( cost->breaking_rate > 0 && ( rnd() % 10000 ) < cost->breaking_rate ){
+					if( item->equip )
+						pc_unequipitem( &sd, idx, 3 );
+					clif_refine( sd, idx, ITEMREFINING_FAILURE );
+					pc_delitem( &sd, idx, 1, 0, 2, LOG_TYPE_OTHER );
+				}else if( cost->downgrade_amount > 0 ){
+					int32 ep = item->equip;
+					if( ep )
+						pc_unequipitem( &sd, idx, 3 );
+					log_pick_pc( &sd, LOG_TYPE_OTHER, -1, item );
+					item->refine = cap_value( item->refine - cost->downgrade_amount, 0, MAX_REFINE );
+					log_pick_pc( &sd, LOG_TYPE_OTHER, 1, item );
+					clif_refine( sd, idx, ITEMREFINING_DOWNGRADE );
+					clif_inventorylist( &sd );
+					if( ep )
+						pc_equipitem( &sd, idx, ep );
+				}else{
+					clif_refine( sd, idx, ITEMREFINING_FAILURE2 );
+				}
+
 				achievement_update_objective(&sd, AG_ENCHANT_FAIL, 1, 1);
-				pc_delitem(&sd,idx,1,0,2, LOG_TYPE_OTHER);
 				clif_misceffect( sd, NOTIFYEFFECT_REFINE_FAILURE );
 				clif_emotion( sd, ET_HUK );
 			}
