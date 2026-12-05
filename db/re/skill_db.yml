@@ -50727,12 +50727,8 @@ Body:
     Flags:
       IsGuild: true
       IgnoreKagehumi: true
-    Cooldown: 300000
-    FixedCastTime: 5000
-    CastTimeFlags:
-      IgnoreDex: true
-      IgnoreStatus: true
-      IgnoreItemBonus: true
+    Cooldown: 300
+    FixedCastTime: 500
   - Id: 10014
     Name: GD_DEVELOPMENT
     Description: Permanent Development

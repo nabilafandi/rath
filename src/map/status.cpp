@@ -8294,7 +8294,7 @@ static uint16 status_calc_speed(block_list *bl, status_change *sc, int32 speed)
 	if( sc->getSCE(SC_WALKSPEED) && sc->getSCE(SC_WALKSPEED)->val1 > 0 ) // ChangeSpeed
 		speed = speed * 100 / sc->getSCE(SC_WALKSPEED)->val1;
 	if (bl->type == BL_MOB && sc->getSCE(SC_PROVOKE))
-		speed = speed * 100 / 120;
+		speed = speed * 100 / 150;
 
 	return (uint16)cap_value(speed, MIN_WALK_SPEED, MAX_WALK_SPEED);
 }
@@ -11778,14 +11778,8 @@ static bool status_change_start_post_delay(block_list* src, block_list* bl, sc_t
 			val3 = 5*val1; // Def2 reduction
 			break;
 		case SC_PROVOKE:
-			if (src != nullptr && src->type != BL_PC && val1 == 10) {
-				val2 = 0; // 0% Atk increase
-				val3 = 100; // 100% Def reduction
-			}
-			else {
-				val2 = 2 + 3 * val1; // Atk increase
-				val3 = 5 + 5 * val1; // Def reduction
-			}
+			val2 = 2 + 3 * val1; // Atk increase
+			val3 = 5 + 5 * val1; // Def reduction
 			// val4 signals autoprovoke.
 			break;
 		case SC_AVOID:
