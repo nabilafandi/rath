@@ -698,6 +698,7 @@ struct Battle_Config
 	int32 feature_equipswitch;
 	int32 pet_walk_speed;
 	int32 blacksmith_fame_refine_threshold;
+	int32 blacksmith_weapon_refine_max;
 	int32 mob_nopc_idleskill_rate;
 	int32 mob_nopc_move_rate;
 	int32 boss_nopc_idleskill_rate;

@@ -7274,9 +7274,10 @@ void clif_item_refine_list( map_session_data& sd ){
 	refine_item[4] = -1;
 #endif
 
+	int32 max_refine = cap_value( battle_config.blacksmith_weapon_refine_max, 1, MAX_REFINE );
 	int32 count = 0;
 	for( int32 i = 0; i < MAX_INVENTORY; i++ ){
-		if( sd.inventory.u.items_inventory[i].nameid > 0 && sd.inventory.u.items_inventory[i].refine < skill_lv &&
+		if( sd.inventory.u.items_inventory[i].nameid > 0 && sd.inventory.u.items_inventory[i].refine < max_refine &&
 			sd.inventory_data[i] != nullptr && sd.inventory_data[i]->type == IT_WEAPON &&
 			sd.inventory.u.items_inventory[i].identify && sd.inventory_data[i]->weapon_level >= 1 &&
 			refine_item[sd.inventory_data[i]->weapon_level - 1] != -1 && !( sd.inventory.u.items_inventory[i].equip & EQP_ARMS ) ){

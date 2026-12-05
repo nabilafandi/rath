@@ -10608,6 +10608,7 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 #endif
 	};
 
+	int32 max_refine = cap_value( battle_config.blacksmith_weapon_refine_max, 1, MAX_REFINE );
 	if (idx >= 0 && idx < MAX_INVENTORY)
 	{
 		struct item_data *ditem = sd.inventory_data[idx];
@@ -10618,7 +10619,7 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 				clif_skill_fail( sd, sd.menuskill_id );
 				return;
 			}
-			if( item->refine >= sd.menuskill_val || item->refine >= 10 ) {
+			if( item->refine >= max_refine ) {
 				clif_upgrademessage(&sd, 2, item->nameid);
 				return;
 			}
@@ -10651,10 +10652,7 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 			}
 
 			int32 per = ( cost->chance / 100 );
-			if( sd.class_&JOBL_THIRD )
-				per += 10;
-			else
-				per += (((int32)sd.status.job_level)-50)/2; //Updated per the new kro descriptions. [Skotlex]
+			per += (status_get_luk(&sd) - 50) / 2;
 
 			pc_delitem(&sd, i, 1, 0, 0, LOG_TYPE_OTHER);
 			if (per > rnd() % 100) {
