@@ -29,7 +29,7 @@ void SkillPinpointAttack::calculateSkillRatio(const Damage* wd, const block_list
 
 void SkillPinpointAttack::applyAdditionalEffects(block_list* src, block_list* target, uint16 skill_lv, t_tick tick, int32 attack_type, enum damage_lv dmg_lv) const {
 	map_session_data* sd = BL_CAST(BL_PC, src);
-	int32 rate = 30 + 5 * ((sd) ? pc_checkskill(sd, getSkillId()) : skill_lv) + (status_get_agi(src) + status_get_lv(src)) / 10;
+	int32 rate = 30 + 5 * ((sd) ? pc_checkskill(sd, getSkillId()) : skill_lv) + (status_get_agi(src) + 275) / 10;
 
 	switch (skill_lv) {
 		case 1:

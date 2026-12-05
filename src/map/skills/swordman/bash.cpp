@@ -25,7 +25,7 @@ void SkillBash::applyAdditionalEffects(block_list* src, block_list* target, uint
 
 	if (sd != nullptr && skill_lv > 5 && pc_checkskill(sd, SM_FATALBLOW) > 0) {
 		// BaseChance gets multiplied with BaseLevel/50.0; 500/50 simplifies to 10 [Playtester]
-		int32 stun_chance = (skill_lv - 5) * sd->status.base_level * 10;
+		int32 stun_chance = (skill_lv - 5) * 275 * 10;
 		status_change_start(src, target, SC_STUN, stun_chance, skill_lv, 0, 0, 0, skill_get_time2(getSkillId(), skill_lv), SCSTART_NONE);
 	}
 }
