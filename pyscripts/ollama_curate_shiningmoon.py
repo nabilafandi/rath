@@ -19,6 +19,12 @@ OUTPUT_CSV = SCRIPT_DIR / "smro_curated_gear.csv"
 MAP_LEVELS_PATH = Path(r"C:\Users\nabil\3D Objects\Rathena\Server\pyscripts\map_levels.txt")
 TOWN_LEVELS_PATH = Path(r"C:\Users\nabil\3D Objects\Rathena\Server\pyscripts\town_levels.txt")
 MOB_DB_PATH = Path(r"C:\Users\nabil\3D Objects\Rathena\Server\db\re\mob_db.yml")
+ITEM_DB_PATHS = (
+    REPO_DIR / "db" / "re" / "item_db_equip.yml",
+    REPO_DIR / "db" / "re" / "item_db_etc.yml",
+    REPO_DIR / "db" / "re" / "item_db_usable.yml",
+    REPO_DIR / "db" / "import" / "item_db.yml",
+)
 
 MODEL_NAME = "qwen2.5-coder:7b"  # Safer transient power draw on RX 6700 XT than larger models
 SLEEP_BETWEEN_CALLS = 0.15  # Brief breather to avoid sustained GPU power spikes
@@ -105,7 +111,9 @@ ACQUISITION CHANNEL GUIDE:
 - `drops_mvp_rank_c` / `drops_mvp_rank_a`: MVP boss drops (`rank_c` for early/low-mid/crap gear, `rank_a` for mid-high/endgame gear).
 - `drops_map`: Map-wide / regional drop pools.
 - `barter_town`: Token/material exchange, instance shops, or crafting NPCs in towns.
-- `zeny_shop`: Direct Zeny purchase from town armor/weapon dealers.
+- `zeny_shop`: Direct Zeny purchase from town armor/weapon dealers or field vendors.
+- Keep evidence-based sources when the Wiki clearly identifies them. Separately, the curation pass intentionally assigns about 25% of eligible non-crap regular drop/barter gear to `zeny_shop`, sampled across progression tiers; this is a balancing choice, not a claim that the Wiki documents a vendor.
+- Do not reclassify explicit random-box, boss, or MVP sources as Zeny shops.
 
 CITY THEME GUIDE:
 - `Prontera_Capital`: Default fallback for general/royal/chivalry/Novice/Swordman/Acolyte gear, Eden, Paradise Market, Banquet, Tomb of Remorse, Sealed Shrine, Hidden/Water Garden.
@@ -128,6 +136,41 @@ CITY THEME GUIDE:
 # ---------------------------------------------------------------------------
 # 2. Reference Data Loaders (mob_db.yml, map_levels.txt, town_levels.txt)
 # ---------------------------------------------------------------------------
+def load_item_aegis_names(paths: tuple[Path, ...]) -> dict[str, str]:
+    aegis_names = {}
+    for path in paths:
+        if not path.exists():
+            continue
+
+        with open(path, "r", encoding="utf-8") as f:
+            data = yaml.safe_load(f) or {}
+
+        for item in data.get("Body") or []:
+            item_id = item.get("Id")
+            aegis_name = item.get("AegisName")
+            if item_id is not None and aegis_name:
+                aegis_names[str(item_id)] = str(aegis_name)
+
+    print(f"Loaded {len(aegis_names)} item AegisNames from rAthena item databases.")
+    return aegis_names
+
+
+def _ensure_aegis_name(row: dict, aegis_names: dict[str, str]) -> bool:
+    if str(row.get("AegisName") or "").strip():
+        return False
+
+    aegis_name = aegis_names.get(str(row.get("Item_ID") or "").strip(), "")
+    row["AegisName"] = aegis_name
+    return bool(aegis_name)
+
+
+def _headers_with_aegis_name(fieldnames: list[str]) -> list[str]:
+    headers = [name for name in fieldnames if name != "AegisName"]
+    insert_at = headers.index("Item_ID") + 1 if "Item_ID" in headers else 0
+    headers.insert(insert_at, "AegisName")
+    return headers
+
+
 def load_mob_db(path: Path) -> dict[str, list[dict]]:
     pools: dict[str, list[dict]] = {
         "normal": [],
@@ -315,7 +358,12 @@ def resolve_acquisition_source(
         if not candidates:
             candidates = mob_pools["normal"]
         picked = _deterministic_pick(candidates, seed)
-        return f"{picked['name']} (ID:{picked['id']}, Lv {picked['level']})" if picked else "unknown_mob"
+        return (
+            f"{picked['name']} (AegisName: {picked.get('aegis') or 'Unknown'}, "
+            f"ID:{picked['id']}, Lv {picked['level']})"
+            if picked
+            else "unknown_mob"
+        )
 
     # 3. Boss & MVP Drops
     mob_channel_map = {
@@ -329,7 +377,12 @@ def resolve_acquisition_source(
         pool = mob_pools[pool_key]
         candidates = [m for m in pool if min_lv <= m["level"] <= max_lv] or pool
         picked = _deterministic_pick(candidates, seed)
-        return f"{picked['name']} (ID:{picked['id']}, Lv {picked['level']})" if picked else f"unknown_{pool_key}"
+        return (
+            f"{picked['name']} (AegisName: {picked.get('aegis') or 'Unknown'}, "
+            f"ID:{picked['id']}, Lv {picked['level']})"
+            if picked
+            else f"unknown_{pool_key}"
+        )
 
     # 4. Map Drops
     if channel == "drops_map":
@@ -343,7 +396,24 @@ def resolve_acquisition_source(
             else "unknown_map"
         )
 
-    # 5. Town Barter & Zeny Shop
+    # 5. Zeny shops are split between tier-matched fields and towns.
+    if channel == "zeny_shop":
+        cost = _tier_cost_label(tier)
+        location_seed = hashlib.sha256(
+            f"{item_id}:zeny_location:{tier}".encode("utf-8")
+        ).digest()
+        if location_seed[0] % 2 == 0:
+            candidates = [
+                mp for mp in maps if mp["max_lv"] >= min_lv and mp["min_lv"] <= max_lv
+            ] or maps
+            picked = _deterministic_pick(candidates, seed)
+            if picked:
+                return (
+                    f"{picked['code']} ({picked['name']}, "
+                    f"Lv {picked['min_lv']}-{picked['max_lv']}, cost: {cost})"
+                )
+
+    # 6. Town Barter & Zeny Shop
     if channel in ("barter_town", "zeny_shop"):
         cost = _tier_cost_label(tier)
         theme_towns = [t for t in towns if t["theme"] == lore_theme]
@@ -362,6 +432,80 @@ def resolve_acquisition_source(
         return f"prontera (Prontera, cost: {cost})"
 
     return "unknown_source"
+
+
+def _should_assign_zeny_shop(item_id: str, tier: str, channel: str) -> bool:
+    if tier == "crap" or channel not in ("drops_mob", "drops_map", "barter_town"):
+        return False
+
+    digest = hashlib.sha256(
+        f"{item_id}:{tier}:zeny_shop_sample".encode("utf-8")
+    ).digest()
+    return digest[0] < 64
+
+
+def _update_existing_zeny_sources(
+    rows: list[dict],
+    mob_pools: dict[str, list[dict]],
+    maps: list[dict],
+    towns: list[dict],
+) -> int:
+    updated = 0
+    for row in rows:
+        item_id = row.get("Item_ID", "")
+        tier = row.get("AI_Tier", "")
+        channel = row.get("AI_acquisition_detail", "")
+        if not _should_assign_zeny_shop(item_id, tier, channel):
+            continue
+
+        row["AI_acquisition_detail"] = "zeny_shop"
+        row["acquisition_source"] = resolve_acquisition_source(
+            item_id=item_id,
+            tier=tier,
+            lore_theme=row.get("AI_Lore_Theme", "Prontera_Capital"),
+            channel="zeny_shop",
+            mob_pools=mob_pools,
+            maps=maps,
+            towns=towns,
+        )
+        updated += 1
+    return updated
+
+
+def _update_existing_mob_sources(
+    rows: list[dict],
+    mob_pools: dict[str, list[dict]],
+    maps: list[dict],
+    towns: list[dict],
+) -> int:
+    mob_channels = {
+        "drops_mob",
+        "drops_boss_rank_c",
+        "drops_boss_rank_a",
+        "drops_mvp_rank_c",
+        "drops_mvp_rank_a",
+    }
+    updated = 0
+    for row in rows:
+        channel = row.get("AI_acquisition_detail", "")
+        if channel not in mob_channels:
+            continue
+
+        source = resolve_acquisition_source(
+            item_id=row.get("Item_ID", ""),
+            tier=row.get("AI_Tier", ""),
+            lore_theme=row.get("AI_Lore_Theme", "Prontera_Capital"),
+            channel=channel,
+            mob_pools=mob_pools,
+            maps=maps,
+            towns=towns,
+        )
+        if source.startswith("unknown_") or source == row.get("acquisition_source"):
+            continue
+
+        row["acquisition_source"] = source
+        updated += 1
+    return updated
 
 
 # ---------------------------------------------------------------------------
@@ -435,9 +579,9 @@ def classify_row(row: dict) -> GearClassification:
             tier="crap",
             archetype="General_Utility_Drop" if is_shadow else "Cosmetic",
             lore_theme="Prontera_Capital",
-            acquisition_channel="box_random",
+            acquisition_channel="barter_town",
             server_branch_hint="Both_Or_General",
-            reason="Shadow gear or statless costume merged into crap tier.",
+            reason="Shadow gear or statless costume merged into crap tier; source unverified, so town barter is the fallback.",
         )
 
     stat_parts = []
@@ -450,6 +594,7 @@ def classify_row(row: dict) -> GearClassification:
     stat_parts.append(f"Refineable: {row['Refineable']}")
 
     user_prompt = f"""Item ID: {row['Item_ID']}
+AegisName: {row.get('AegisName') or 'Unknown'}
 Name: {row['Name']}
 Category: {row['Category']} | Type: {row['Type']} ({row['SubType']}) | Locations: {row['Locations']} | Slots: {row['Slots']}
 Stats: {' | '.join(stat_parts)}
@@ -498,22 +643,46 @@ def main():
     mob_pools = load_mob_db(MOB_DB_PATH)
     maps = load_map_levels(MAP_LEVELS_PATH)
     towns = load_town_levels(TOWN_LEVELS_PATH)
+    item_aegis_names = load_item_aegis_names(ITEM_DB_PATHS)
 
     processed_ids = set()
     file_exists = os.path.exists(OUTPUT_CSV)
     if file_exists:
         with open(OUTPUT_CSV, "r", encoding="utf-8") as f:
             reader = csv.DictReader(f)
-            existing_fieldnames = reader.fieldnames
+            existing_fieldnames = list(reader.fieldnames or [])
             existing_rows = list(reader)
 
         repaired_count = sum(_repair_niflheim_lore(r) for r in existing_rows)
-        if repaired_count:
+        aegis_filled_count = sum(
+            _ensure_aegis_name(r, item_aegis_names) for r in existing_rows
+        )
+        zeny_updated_count = _update_existing_zeny_sources(
+            existing_rows, mob_pools, maps, towns
+        )
+        mob_sources_updated_count = _update_existing_mob_sources(
+            existing_rows, mob_pools, maps, towns
+        )
+        migrated_fieldnames = _headers_with_aegis_name(existing_fieldnames)
+        if (
+            repaired_count
+            or aegis_filled_count
+            or zeny_updated_count
+            or mob_sources_updated_count
+            or migrated_fieldnames != existing_fieldnames
+        ):
             with open(OUTPUT_CSV, "w", newline="", encoding="utf-8") as f:
-                writer = csv.DictWriter(f, fieldnames=existing_fieldnames)
+                writer = csv.DictWriter(f, fieldnames=migrated_fieldnames)
                 writer.writeheader()
                 writer.writerows(existing_rows)
-            print(f"Corrected {repaired_count} misleading Niflheim classifications.")
+            if repaired_count:
+                print(f"Corrected {repaired_count} misleading Niflheim classifications.")
+            if aegis_filled_count or migrated_fieldnames != existing_fieldnames:
+                print(f"Added or populated AegisName for {aegis_filled_count} existing items.")
+            if zeny_updated_count:
+                print(f"Reassigned {zeny_updated_count} existing items to progression-tier Zeny shops.")
+            if mob_sources_updated_count:
+                print(f"Added mob AegisNames to {mob_sources_updated_count} existing acquisition sources.")
 
         for r in existing_rows:
             if r.get("Item_ID"):
@@ -528,7 +697,10 @@ def main():
         print(f"Error: {INPUT_CSV} contains no rows to classify.")
         return
 
-    out_headers = list(rows[0].keys()) + [
+    for row in rows:
+        _ensure_aegis_name(row, item_aegis_names)
+
+    out_headers = _headers_with_aegis_name(list(rows[0].keys())) + [
         "AI_Tier",
         "AI_Archetype",
         "AI_Lore_Theme",
@@ -551,6 +723,13 @@ def main():
             try:
                 fast_path = _is_crap_fast_path(row)
                 result = classify_row(row)
+                if _should_assign_zeny_shop(
+                    iid, result.tier, result.acquisition_channel
+                ):
+                    result = result.model_copy(
+                        update={"acquisition_channel": "zeny_shop"}
+                    )
+
                 source = resolve_acquisition_source(
                     item_id=iid,
                     tier=result.tier,
