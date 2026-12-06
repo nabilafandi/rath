@@ -12,6 +12,7 @@ autom4te.cache/
 Thumbs.db
 
 # /
+.env
 *.sql
 *.csv
 /pyscripts/**/*.csv
