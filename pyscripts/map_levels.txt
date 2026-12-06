@@ -1,0 +1,201 @@
+Lv 1 – 20
+prt_fild08 — Prontera South Field (Lv 1–15)
+
+prt_fild01 — Prontera North Field (Lv 2–15)
+
+prt_fild05 — Prontera West Field (Lv 2–15)
+
+prt_fild06 — Prontera East Field (Lv 2–18)
+
+gef_fild04 — Geffen North Field (Lv 5–15)
+
+pay_fild01 — Payon Forest 01 (Lv 5–20)
+
+pay_fild02 — Payon Forest 02 (Lv 8–20)
+
+pay_fild03 — Payon Forest 03 (Lv 8–20)
+
+prt_fild07 — Prontera Southwest Field (Lv 8–20)
+
+gef_fild00 — Geffen East Field (Lv 10–20)
+
+moc_fild12 — Sograt Desert 12 (Lv 10–20)
+
+alb2trea — Alberta Island / Sunken Ship Exterior (Lv 10–20)
+
+Lv 21 – 40
+prt_fild04 — Prontera Northwest Field (Lv 12–25)
+
+gef_fild07 — Geffen West Field (Lv 15–25)
+
+prt_fild02 — Prontera Northeast Field (Lv 15–28)
+
+prt_fild09 — Prontera Far-Southwest Field (Lv 15–28)
+
+moc_fild07 — Sograt Desert 07 (Lv 18–30)
+
+pay_fild08 — Payon Forest 08 (Lv 18–30)
+
+pay_fild06 — Payon Forest 06 (Lv 20–32)
+
+moc_fild01 — Sograt Desert 01 (Lv 20–35)
+
+pay_fild07 — Payon Forest 07 (Lv 22–38)
+
+mjolnir_06 — Mt. Mjolnir 06 (Lv 24–38)
+
+mjolnir_09 — Mt. Mjolnir 09 (Lv 24–38)
+
+gef_fild01 — Geffen Southeast Field (Lv 25–38)
+
+moc_fild11 — Sograt Desert 11 (Lv 25–40)
+
+prt_fild10 — Prontera Far-West Field (Lv 25–40)
+
+anthell01 – anthell02 — Ant Hell 1F–2F (Lv 25–40)
+
+Lv 41 – 60
+prt_fild03 — Prontera Far-Northeast Field (Lv 30–45)
+
+prt_fild11 — Prontera Far-South Field (Lv 32–48)
+
+pay_fild09 — Payon Forest 09 (Lv 35–48)
+
+pay_fild10 — Payon Forest 10 (Lv 38–50)
+
+gef_fild05 — Geffen Northeast Field (Lv 38–52)
+
+prt_sewb1 – prt_sewb4 — Prontera Culvert 1F–4F (Lv 8–55)
+
+gef_fild10 — Orc Village (Lv 41–55)
+
+gef_fild09 — Geffen South-Southwest Field (Lv 42–55)
+
+mjolnir_01 — Mt. Mjolnir 01 (Lv 42–56)
+
+mjolnir_08 — Mt. Mjolnir 08 (Lv 42–56)
+
+mjolnir_11 — Mt. Mjolnir 11 (Lv 44–58)
+
+cmd_fild01 — Papuchicha Forest (Lv 45–58)
+
+moc_fild13 — Sograt Desert 13 (Lv 45–60)
+
+gef_fild03 — Geffen Southeast-East Field (Lv 48–60)
+
+treasure01 – treasure02 — Sunken Ship 1F–2F (Lv 35–60)
+
+mjo_dun01 – mjo_dun03 — Mjolnir Dead Pit 1F–3F (Lv 38–60)
+
+orcsdun01 – orcsdun02 — Orc Dungeon 1F–2F (Lv 45–60)
+
+Lv 61 – 75
+moc_fild02 — Sograt Desert 02 (Lv 50–65)
+
+moc_fild03 — Sograt Desert 03 (Lv 52–65)
+
+moc_fild16 — Sograt Desert 16 (Lv 55–68)
+
+moc_fild17 — Sograt Desert 17 (Lv 55–68)
+
+moc_fild18 — Sograt Desert 18 (Lv 55–68)
+
+pay_fild04 — Sograt / Payon Border Field (Lv 55–68)
+
+pay_fild11 — Payon Forest 11 / Eddga Field (Lv 58–70)
+
+gef_fild02 — Geffen East-Southeast Field (Lv 58–70)
+
+gef_fild06 — Geffen North-Northwest Field (Lv 58–70)
+
+gef_fild08 — Geffen Northwest Field (Lv 60–72)
+
+mjolnir_02 — Mt. Mjolnir 02 (Lv 60–72)
+
+mjolnir_07 — Mt. Mjolnir 07 (Lv 60–72)
+
+mjolnir_10 — Mt. Mjolnir 10 (Lv 60–72)
+
+mjolnir_12 — Mt. Mjolnir 12 (Lv 62–75)
+
+cmd_fild02 — Kokomo Beach (Lv 62–75)
+
+cmd_fild03 — Zenhai Marsh (Lv 62–75)
+
+cmd_fild04 — Kokomo Beach East (Lv 64–75)
+
+cmd_fild05 — Border of Papuchicha Forest (Lv 64–75)
+
+cmd_fild08 — Fortress Saint Darmain East (Lv 65–75)
+
+cmd_fild09 — Fortress Saint Darmain South (Lv 65–75)
+
+alde_dun01 – alde_dun03 — Clock Tower Underground B1F–B3F (Lv 55–75)
+
+Lv 76 – 90
+cmd_fild06 — Fortress Saint Darmain West (Lv 68–80)
+
+cmd_fild07 — Beacon Island Pharos (Lv 70–82)
+
+mjolnir_03 — Mt. Mjolnir 03 (Lv 72–82)
+
+mjolnir_04 — Mt. Mjolnir 04 (Lv 72–84)
+
+mjolnir_05 — Mt. Mjolnir 05 (Lv 74–85)
+
+gef_fild11 — Goblin Village (Lv 72–85)
+
+gef_fild14 — West Orc Village (Lv 75–88)
+
+um_fild01 — Luluka Forest (Lv 75–88)
+
+um_fild02 — Hoomga Forest (Lv 78–88)
+
+um_fild03 — Kalala Swamp (Lv 78–90)
+
+um_fild04 — Hoomga Jungle (Lv 80–90)
+
+pay_dun00 – pay_dun04 — Payon Cave 1F–5F (Lv 15–90)
+
+gef_dun00 – gef_dun02 — Geffen Dungeon 1F–3F (Lv 30–88)
+
+gl_church — Glast Heim St. Abbey (Lv 80–90)
+
+gl_step — Glast Heim Staircase (Lv 82–90)
+
+gl_in01 — Glast Heim Inside (Lv 82–90)
+
+Lv 91 – 100
+glast_01 — Glast Heim Exterior (Lv 90–96)
+
+moc_fild19 — Sograt Desert / Sphinx Entrance (Lv 91–98)
+
+gl_chyard — Glast Heim Churchyard (Lv 91–98)
+
+gef_fild12 — Kordt Forest (Lv 92–100)
+
+gef_fild13 — Britoniah Guild Field / High Orcs (Lv 92–100)
+
+iz_dun00 – iz_dun04 — Undersea Tunnel 1F–5F (Lv 20–99)
+
+prt_maze01 – prt_maze03 — Labyrinth Forest 1F–3F (Lv 30–100)
+
+moc_pryd01 – moc_pryd04 — Pyramid 1F–4F (Lv 48–98)
+
+in_sphinx1 – in_sphinx5 — Sphinx 1F–5F (Lv 58–100)
+
+c_tower1 – c_tower4 & alde_dun04 — Clock Tower 1F–4F & B4F (Lv 65–100)
+
+beach_dun – beach_dun3 — Karu, Ruande & Mao Caves (Lv 75–98)
+
+gl_sew01 – gl_sew04 — Glast Heim Culvert 1F–4F (Lv 85–100)
+
+gl_prison – gl_prison1 — Glast Heim Underprison 1F–2F (Lv 91–99)
+
+gl_knt01 – gl_knt02 — Glast Heim Chivalry 1F–2F (Lv 91–100)
+
+gl_cas01 – gl_cas02 — Glast Heim Castle 1F–2F (Lv 91–100)
+
+tur_dun01 – tur_dun02 — Turtle Island Outside & Dungeon 1F (Lv 91–100)
+
+gl_dun01 – gl_dun02 — Glast Heim Lowest Cave 1F–2F (Lv 93–100)

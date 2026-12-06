@@ -1,0 +1,31 @@
+Lv 1 – 30 (Starter & First Job Towns)
+izlude — Izlude (Lv 1–20) | Theme: Alberta_Izlude_Port
+prontera — Prontera (Lv 1–30) | Theme: Prontera_Capital
+geffen — Geffen (Lv 10–30) | Theme: Geffen_Magic_City
+payon — Payon (Lv 10–30) | Theme: Payon_Mountain_Village
+alberta — Alberta (Lv 10–30) | Theme: Alberta_Izlude_Port
+morocc — Morocc (Lv 15–35) | Theme: Morocc_Desert_City
+
+Lv 31 – 70 (Second Job & Mid-Low Towns)
+comodo — Comodo (Lv 35–60) | Theme: Morocc_Desert_City
+aldebaran — Al De Baran (Lv 40–70) | Theme: Al_De_Baran_Clock_City
+xmas — Lutie (Lv 40–70) | Theme: Al_De_Baran_Clock_City
+umbala — Umbala (Lv 45–70) | Theme: Payon_Mountain_Village
+amatsu — Amatsu (Lv 45–75) | Theme: Payon_Mountain_Village
+gonryun — Kunlun / Gonryun (Lv 50–75) | Theme: Payon_Mountain_Village
+louyang — Louyang (Lv 55–80) | Theme: Payon_Mountain_Village
+ayothaya — Ayothaya (Lv 55–80) | Theme: Payon_Mountain_Village
+jawaii — Jawaii (Lv 50–70) | Theme: Alberta_Izlude_Port
+
+Lv 71 – 100 (Transcendent & Republic Towns)
+yuno — Juno / Yuno (Lv 70–99) | Theme: Juno_Sky_Capital
+hugel — Hugel (Lv 75–99) | Theme: Hugel_Abyss_Town
+einbroch — Einbroch (Lv 75–99) | Theme: Einbroch_Verus_Industrial
+einbech — Einbech (Lv 75–99) | Theme: Einbroch_Verus_Industrial
+lighthalzen — Lighthalzen (Lv 80–110) | Theme: Lighthalzen_Corporate_City
+rachel — Rachel (Lv 85–110) | Theme: Rachel_Veins_Holy_City
+veins — Veins (Lv 90–115) | Theme: Rachel_Veins_Holy_City
+niflheim — Niflheim (Lv 85–115) | Theme: Niflheim_City_Of_Dead
+brasilis — Brasilis (Lv 80–105) | Theme: Malaya_Malangdo_Overseas
+moscovia — Moscovia (Lv 80–105) | Theme: Al_De_Baran_Clock_City
+malangdo — Malangdo (Lv 80–120) | Theme: Malaya_Malangdo_Overseas
