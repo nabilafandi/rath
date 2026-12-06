@@ -1,0 +1,1523 @@
+Header:
+    Type: BARTER_DB
+    Version: 2
+Body:
+    - Name: Captain Beatrice
+      Map: alberta
+      X: 113
+      Y: 66
+      Direction: SouthEast
+      Sprite: 4_M_KY_KNT
+      Items:
+          - Index: 0
+            Item: Bangungot_Tattoo
+            Zeny: 400000
+            RequiredItems:
+                - Index: 0
+                  Item: Shell
+                  Amount: 20
+          - Index: 1
+            Item: LowLeafCharm
+            Zeny: 180000
+            RequiredItems:
+                - Index: 0
+                  Item: Stem
+                  Amount: 15
+    - Name: Master Smith Greta
+      Map: alberta
+      X: 116
+      Y: 66
+      Direction: East
+      Sprite: 4_F_MORAFINE2
+      Items:
+          - Index: 0
+            Item: Phreeoni_Wing_Suits
+            Zeny: 6000000
+            RequiredItems:
+                - Index: 0
+                  Item: Elunium
+                  Amount: 30
+          - Index: 1
+            Item: Signet_Of_Sta_Star
+            Zeny: 5000000
+            RequiredItems:
+                - Index: 0
+                  Item: Sparkling_Dust
+                  Amount: 30
+    - Name: Sister Claudia
+      Map: anthell01
+      X: 35
+      Y: 260
+      Direction: SouthWest
+      Sprite: 4_F_CHARLESTON02
+      Items:
+          - Index: 0
+            Item: Temporal_Boots_ROC
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Jaws_Of_Ant
+                  Amount: 20
+    - Name: Sorceress Vespera
+      Map: gef_dun00
+      X: 104
+      Y: 100
+      Direction: West
+      Sprite: 4_M_OLIVER
+      Items:
+          - Index: 0
+            Item: Evt_Iron_Nail_K
+            Zeny: 400000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron
+                  Amount: 10
+    - Name: Lady Mei Lin
+      Map: gef_dun00
+      X: 107
+      Y: 100
+      Direction: South
+      Sprite: 4_M_FAIRYKID6
+      Items:
+          - Index: 0
+            Item: Golden_Rod_Staff
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Wind_Of_Verdure
+                  Amount: 20
+    - Name: Valkyrie Rania
+      Map: gef_dun02
+      X: 106
+      Y: 132
+      Direction: South
+      Sprite: 4_F_CACTUSLADY3
+      Items:
+          - Index: 0
+            Item: Mace_Of_Judgement
+            Zeny: 1200000
+            RequiredItems:
+                - Index: 0
+                  Item: Blue_Gemstone
+                  Amount: 20
+    - Name: Minstrel Julian
+      Map: gef_dun02
+      X: 109
+      Y: 132
+      Direction: SouthEast
+      Sprite: 4_F_05
+      Items:
+          - Index: 0
+            Item: Tourist_Staff
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Sticky_Mucus
+                  Amount: 1
+    - Name: Shadow Adept Zev
+      Map: gef_fild00
+      X: 72
+      Y: 230
+      Direction: West
+      Sprite: 4_F_MADAME
+      Items:
+          - Index: 0
+            Item: Shawl_Of_Judgement
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Sticky_Mucus
+                  Amount: 20
+          - Index: 1
+            Item: Temporal_Vit_Boots
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon_Stone
+                  Amount: 10
+    - Name: Prince Alistair
+      Map: gef_fild00
+      X: 75
+      Y: 230
+      Direction: SouthWest
+      Sprite: 4_F_JOB_BLACKSMITH
+      Items:
+          - Index: 0
+            Item: White_Aodai
+            Zeny: 150000
+            RequiredItems:
+                - Index: 0
+                  Item: Sticky_Mucus
+                  Amount: 5
+    - Name: Knight Sir Gareth
+      Map: gef_fild01
+      X: 210
+      Y: 220
+      Direction: West
+      Sprite: 4_M_ANTONIO
+      Items:
+          - Index: 0
+            Item: Just_Got_Fish
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Fish_Tail
+                  Amount: 15
+          - Index: 1
+            Item: Supplement_Part_Str_
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Sticky_Mucus
+                  Amount: 15
+          - Index: 2
+            Item: Broken_Chip_1
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 10
+    - Name: Prince Cassian
+      Map: gef_fild03
+      X: 250
+      Y: 145
+      Direction: West
+      Sprite: 4_M_ROGUE
+      Items:
+          - Index: 0
+            Item: Aqua_Staff
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Crystal_Blue
+                  Amount: 20
+    - Name: Ronin Kenji
+      Map: gef_fild04
+      X: 195
+      Y: 210
+      Direction: East
+      Sprite: 4_M_PEPPERROTI
+      Items:
+          - Index: 0
+            Item: Morning_Star__
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 1
+          - Index: 1
+            Item: Exorcism_Bible_
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Rotten_Bandage
+                  Amount: 1
+    - Name: Alchemist Balthazar
+      Map: gef_fild07
+      X: 320
+      Y: 195
+      Direction: South
+      Sprite: 4_F_CHARLESTON01
+      Items:
+          - Index: 0
+            Item: Axe__
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 8
+    - Name: Blacksmith Barnaby
+      Map: gef_fild09
+      X: 225
+      Y: 200
+      Direction: East
+      Sprite: 4_F_JPNCHIBI
+      Items:
+          - Index: 0
+            Item: Sabah_Hood
+            Zeny: 280000
+            RequiredItems:
+                - Index: 0
+                  Item: Worm_Peelings
+                  Amount: 15
+    - Name: Prince Roland
+      Map: gef_fild10
+      X: 75
+      Y: 340
+      Direction: East
+      Sprite: 4_M_BIRMAN
+      Items:
+          - Index: 0
+            Item: No_Fear_Shoes
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Orcish_Cuspid
+                  Amount: 10
+          - Index: 1
+            Item: Cutlas_
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Cutlas
+                  Amount: 1
+    - Name: Artisan Smith Thora
+      Map: gef_fild11
+      X: 250
+      Y: 210
+      Direction: East
+      Sprite: 4_M_ROYALGUARD
+      Items:
+          - Index: 0
+            Item: Old_Mitra
+            Zeny: 7000000
+            RequiredItems:
+                - Index: 0
+                  Item: Gold
+                  Amount: 10
+    - Name: Rogue operative Lyra
+      Map: gef_fild13
+      X: 195
+      Y: 230
+      Direction: SouthWest
+      Sprite: 4_M_SITDOWN
+      Items:
+          - Index: 0
+            Item: Cor_Core_Booster
+            Zeny: 7000000
+            RequiredItems:
+                - Index: 0
+                  Item: Elunium
+                  Amount: 40
+    - Name: Bard Tristan
+      Map: gef_fild14
+      X: 210
+      Y: 210
+      Direction: SouthWest
+      Sprite: 4_M_BARMUND
+      Items:
+          - Index: 0
+            Item: Beast_Leather_Shoes
+            Zeny: 4500000
+            RequiredItems:
+                - Index: 0
+                  Item: Claw_Of_Wolves
+                  Amount: 40
+    - Name: Minstrel Lancelot
+      Map: geffen
+      X: 115
+      Y: 72
+      Direction: SouthEast
+      Sprite: 4_F_MOCBOY
+      Items:
+          - Index: 0
+            Item: Magic_Reflector
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 10
+          - Index: 1
+            Item: Geffen_Magic_Muffler
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Magic_Book_FB
+                  Amount: 5
+    - Name: Alchemist Ophelia
+      Map: geffen
+      X: 118
+      Y: 72
+      Direction: West
+      Sprite: 4_M_RACHMAN2
+      Items:
+          - Index: 0
+            Item: MD_Geffen_Ring2
+            Zeny: 4800000
+            RequiredItems:
+                - Index: 0
+                  Item: Blue_Gemstone
+                  Amount: 35
+    - Name: Sage Cornelius
+      Map: gl_cas02
+      X: 104
+      Y: 180
+      Direction: East
+      Sprite: 4_F_VALKYRIE2
+      Items:
+          - Index: 0
+            Item: Fourth_Rifle
+            Zeny: 6200000
+            RequiredItems:
+                - Index: 0
+                  Item: Rotten_Bandage
+                  Amount: 50
+    - Name: Dancer Zephyr
+      Map: gl_church
+      X: 156
+      Y: 100
+      Direction: South
+      Sprite: 4_M_TAMARIN
+      Items:
+          - Index: 0
+            Item: DragonA_Purple
+            Zeny: 5500000
+            RequiredItems:
+                - Index: 0
+                  Item: Elunium
+                  Amount: 30
+          - Index: 1
+            Item: HigherRabbitCharm
+            Zeny: 5000000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 25
+    - Name: Assassin Shade
+      Map: gl_chyard
+      X: 147
+      Y: 150
+      Direction: SouthEast
+      Sprite: 4_F_CAVE1
+      Items:
+          - Index: 0
+            Item: Cor_Core_Booster_
+            Zeny: 8000000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 45
+    - Name: Wizard Ignis
+      Map: gl_step
+      X: 12
+      Y: 120
+      Direction: SouthWest
+      Sprite: 4_M_DEWBOY
+      Items:
+          - Index: 0
+            Item: C_Crossed_Hair_Band
+            Zeny: 4500000
+            RequiredItems:
+                - Index: 0
+                  Item: Glast_Decayed_Nail
+                  Amount: 35
+    - Name: Sorceress Morgana
+      Map: glast_01
+      X: 200
+      Y: 130
+      Direction: West
+      Sprite: 4_M_DEWZATIMAN
+      Items:
+          - Index: 0
+            Item: Old_Camo_RabbitHood
+            Zeny: 7000000
+            RequiredItems:
+                - Index: 0
+                  Item: Gold
+                  Amount: 10
+    - Name: Blacksmith Hrothgar
+      Map: hugel
+      X: 101
+      Y: 148
+      Direction: South
+      Sprite: 4_F_GENETIC
+      Items:
+          - Index: 0
+            Item: DragonA_Gold
+            Zeny: 5000000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 30
+          - Index: 1
+            Item: DragonA_Silver
+            Zeny: 3000000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 10
+    - Name: Sister Abigail
+      Map: hugel
+      X: 104
+      Y: 148
+      Direction: East
+      Sprite: 4_F_MADAME
+      Items:
+          - Index: 0
+            Item: Racing_C_Chaser
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 15
+    - Name: Sage Phineas
+      Map: iz_dun00
+      X: 168
+      Y: 168
+      Direction: SouthWest
+      Sprite: 4_M_KY_SOLD
+      Items:
+          - Index: 0
+            Item: Club__
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Shell
+                  Amount: 1
+          - Index: 1
+            Item: Mace__
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Gill
+                  Amount: 1
+    - Name: Rogue Vesper
+      Map: iz_dun04
+      X: 130
+      Y: 225
+      Direction: South
+      Sprite: 4_M_SANTA
+      Items:
+          - Index: 0
+            Item: Lance__
+            Zeny: 280000
+            RequiredItems:
+                - Index: 0
+                  Item: Gill
+                  Amount: 10
+    - Name: Rogue Isabella
+      Map: izlude
+      X: 134
+      Y: 120
+      Direction: SouthEast
+      Sprite: 4_F_JP_CYNTHIA
+      Items:
+          - Index: 0
+            Item: Esprit_Shield
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Scale_Of_Snakes
+                  Amount: 10
+          - Index: 1
+            Item: LowSaurelCharm
+            Zeny: 150000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 10
+          - Index: 2
+            Item: C_Drooping_Schmidt
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Rotten_Bandage
+                  Amount: 20
+          - Index: 3
+            Item: Gambler_Seal_KR_
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Shell
+                  Amount: 10
+    - Name: Assassin Drake
+      Map: jawaii
+      X: 210
+      Y: 285
+      Direction: West
+      Sprite: 4_M_GONY
+      Items:
+          - Index: 0
+            Item: Pirate_Captain_Coat
+            Zeny: 7000000
+            RequiredItems:
+                - Index: 0
+                  Item: Gold
+                  Amount: 15
+    - Name: Smith Katherina
+      Map: jawaii
+      X: 213
+      Y: 285
+      Direction: SouthWest
+      Sprite: 4_M_THAIOLD
+      Items:
+          - Index: 0
+            Item: Riot_Chip_J
+            Zeny: 1800000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 25
+          - Index: 1
+            Item: Gun_Of_Infinite
+            Zeny: 2000000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 30
+          - Index: 2
+            Item: MiddleSaurelCharm
+            Zeny: 1200000
+            RequiredItems:
+                - Index: 0
+                  Item: Fish_Tail
+                  Amount: 30
+    - Name: Noble Mei Hua
+      Map: louyang
+      X: 212
+      Y: 108
+      Direction: East
+      Sprite: 4_F_CHARLESTON03
+      Items:
+          - Index: 0
+            Item: C_Drooping_Oscar
+            Zeny: 4000000
+            RequiredItems:
+                - Index: 0
+                  Item: Gold
+                  Amount: 8
+    - Name: Merchant Barnaby
+      Map: malangdo
+      X: 180
+      Y: 138
+      Direction: SouthWest
+      Sprite: 4_M_ZONDAMAN
+      Items:
+          - Index: 0
+            Item: Old_Magic_Stone_Hat
+            Zeny: 7000000
+            RequiredItems:
+                - Index: 0
+                  Item: Gold
+                  Amount: 10
+    - Name: Wizard Morana
+      Map: mjo_dun03
+      X: 170
+      Y: 170
+      Direction: SouthEast
+      Sprite: 4_M_MELODY
+      Items:
+          - Index: 0
+            Item: Nab_Hood
+            Zeny: 280000
+            RequiredItems:
+                - Index: 0
+                  Item: Tooth_Of_Bat
+                  Amount: 15
+    - Name: Assassin Moros
+      Map: mjolnir_01
+      X: 210
+      Y: 210
+      Direction: SouthEast
+      Sprite: 4_M_CHILD
+      Items:
+          - Index: 0
+            Item: Corruption_Boots_K
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Sticky_Mucus
+                  Amount: 12
+    - Name: Trader Habbib
+      Map: mjolnir_03
+      X: 210
+      Y: 210
+      Direction: SouthEast
+      Sprite: 4_F_KAFRA4
+      Items:
+          - Index: 0
+            Item: Fourth_1h_Plant
+            Zeny: 4000000
+            RequiredItems:
+                - Index: 0
+                  Item: Wooden_Block
+                  Amount: 45
+    - Name: Minstrel Aramis
+      Map: mjolnir_05
+      X: 170
+      Y: 230
+      Direction: SouthEast
+      Sprite: 4_F_PATIENT02
+      Items:
+          - Index: 0
+            Item: Crimson_Staff
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Boody_Red
+                  Amount: 20
+    - Name: Monk Shifu
+      Map: mjolnir_08
+      X: 200
+      Y: 200
+      Direction: South
+      Sprite: 4_M_ROEL
+      Items:
+          - Index: 0
+            Item: Freyja_SScarf60
+            Zeny: 280000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 15
+          - Index: 1
+            Item: Noble_Hat
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 15
+          - Index: 2
+            Item: Cat_Lace_Hairband
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Fluff
+                  Amount: 20
+    - Name: Trader Zayd
+      Map: mjolnir_09
+      X: 190
+      Y: 210
+      Direction: SouthEast
+      Sprite: 4_M_KY_KNT
+      Items:
+          - Index: 0
+            Item: RWC_Champ_Crown_QF
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Yellow_Gemstone
+                  Amount: 10
+    - Name: Alchemist Freya
+      Map: moc_fild01
+      X: 340
+      Y: 260
+      Direction: West
+      Sprite: 4_F_DEADEVIL
+      Items:
+          - Index: 0
+            Item: Elemental_BootsK
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Worm_Peelings
+                  Amount: 15
+    - Name: Dancer Yasmin
+      Map: moc_fild01
+      X: 343
+      Y: 260
+      Direction: East
+      Sprite: 4_M_CATMAN2
+      Items:
+          - Index: 0
+            Item: BF_Katar1
+            Zeny: 400000
+            RequiredItems:
+                - Index: 0
+                  Item: Scorpion's_Tail
+                  Amount: 15
+    - Name: Smith Helga
+      Map: moc_fild11
+      X: 200
+      Y: 200
+      Direction: East
+      Sprite: 4_M_IAN
+      Items:
+          - Index: 0
+            Item: White_Wing_Boots
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Garlet
+                  Amount: 25
+    - Name: Knight Sir Percival
+      Map: moc_fild12
+      X: 180
+      Y: 200
+      Direction: West
+      Sprite: 4_F_HUGIRL
+      Items:
+          - Index: 0
+            Item: Krieger_Ring2
+            Zeny: 180000
+            RequiredItems:
+                - Index: 0
+                  Item: Garlet
+                  Amount: 10
+    - Name: Prince Darius
+      Map: moc_fild13
+      X: 175
+      Y: 210
+      Direction: West
+      Sprite: 4_M_ARCHER
+      Items:
+          - Index: 0
+            Item: Shinobi's_Sash_S
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Scale_Of_Snakes
+                  Amount: 20
+    - Name: Smith Brunhilde
+      Map: moc_fild17
+      X: 210
+      Y: 340
+      Direction: SouthWest
+      Sprite: 4_M_MD_HARWORD_H
+      Items:
+          - Index: 0
+            Item: Forest_Staff
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Yellow_Live
+                  Amount: 20
+    - Name: Alchemist Nikola
+      Map: moc_fild19
+      X: 107
+      Y: 100
+      Direction: SouthWest
+      Sprite: 4_F_IRIS
+      Items:
+          - Index: 0
+            Item: Virtual_Bow_AD
+            Zeny: 5000000
+            RequiredItems:
+                - Index: 0
+                  Item: Coal
+                  Amount: 40
+    - Name: Swordsman Ryota
+      Map: pay_dun04
+      X: 120
+      Y: 115
+      Direction: West
+      Sprite: 4_F_NARIN
+      Items:
+          - Index: 0
+            Item: Racing_C_Gunner
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron
+                  Amount: 20
+    - Name: Alchemist Paracelsus
+      Map: pay_dun04
+      X: 123
+      Y: 115
+      Direction: SouthWest
+      Sprite: 4_M_FAIRYAVANT
+      Items:
+          - Index: 0
+            Item: Muramash
+            Zeny: 150000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 10
+          - Index: 1
+            Item: Lab_Passport
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Scell
+                  Amount: 10
+    - Name: Alchemist Hermes
+      Map: pay_fild01
+      X: 158
+      Y: 200
+      Direction: SouthEast
+      Sprite: 4_F_RUSGREEN
+      Items:
+          - Index: 0
+            Item: Temporal_Luk_Boots
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Elunium_Stone
+                  Amount: 10
+    - Name: Blacksmith Brokkr
+      Map: pay_fild02
+      X: 210
+      Y: 210
+      Direction: West
+      Sprite: 4_F_DOGTRAVELER
+      Items:
+          - Index: 0
+            Item: Rider_Insignia_M
+            Zeny: 220000
+            RequiredItems:
+                - Index: 0
+                  Item: Feather_Of_Birds
+                  Amount: 10
+    - Name: Alchemist Thea
+      Map: pay_fild07
+      X: 210
+      Y: 210
+      Direction: West
+      Sprite: 4_M_OPERATION
+      Items:
+          - Index: 0
+            Item: Black_Wing_Manteau
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Worm_Peelings
+                  Amount: 10
+    - Name: Knight Sir Tristan
+      Map: pay_fild10
+      X: 148
+      Y: 210
+      Direction: SouthWest
+      Sprite: 4_M_BIBI
+      Items:
+          - Index: 0
+            Item: Modify_Luk_Boots
+            Zeny: 150000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 10
+    - Name: Alchemist Astrid
+      Map: payon
+      X: 165
+      Y: 98
+      Direction: South
+      Sprite: 4_M_ARUNA_NFM1
+      Items:
+          - Index: 0
+            Item: Sabah_Shoes
+            Zeny: 180000
+            RequiredItems:
+                - Index: 0
+                  Item: Shell
+                  Amount: 15
+    - Name: Alchemist Paracels
+      Map: prontera
+      X: 156
+      Y: 183
+      Direction: SouthEast
+      Sprite: 4_M_POORSCHOLAR
+      Items:
+          - Index: 0
+            Item: Lapier__
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron
+                  Amount: 10
+          - Index: 1
+            Item: P_Slayer2
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 5
+          - Index: 2
+            Item: Wand_Of_Affection
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Flower
+                  Amount: 5
+          - Index: 3
+            Item: Used_Mage_Coat
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 15
+          - Index: 4
+            Item: Sleipnir
+            Zeny: 400000
+            RequiredItems:
+                - Index: 0
+                  Item: Emveretarcon
+                  Amount: 20
+          - Index: 5
+            Item: Shoes_Of_Affection
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Jellopy
+                  Amount: 30
+          - Index: 6
+            Item: Black_Wing_Boots
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Zargon
+                  Amount: 25
+          - Index: 7
+            Item: Shawl_Of_Affection
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Fluff
+                  Amount: 20
+          - Index: 8
+            Item: Ur_Manteau
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Animal's_Skin
+                  Amount: 15
+          - Index: 9
+            Item: Ragamuffin_Cape_
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Jellopy
+                  Amount: 15
+          - Index: 10
+            Item: Agi_Glove
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Feather_Of_Birds
+                  Amount: 15
+          - Index: 11
+            Item: Ear_Of_Black_Cat
+            Zeny: 450000
+            RequiredItems:
+                - Index: 0
+                  Item: Long_Hair
+                  Amount: 20
+          - Index: 12
+            Item: Yellow_Ribbon
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Clover
+                  Amount: 10
+          - Index: 13
+            Item: Fox_Hat_J
+            Zeny: 400000
+            RequiredItems:
+                - Index: 0
+                  Item: Fox_Tail
+                  Amount: 10
+          - Index: 14
+            Item: RTC_Winner_Only
+            Zeny: 450000
+            RequiredItems:
+                - Index: 0
+                  Item: Gold
+                  Amount: 5
+          - Index: 15
+            Item: F_Pecopeco_Hairband
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Bill_Of_Birds
+                  Amount: 12
+          - Index: 16
+            Item: Sword_Z
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 10
+          - Index: 17
+            Item: RWC_Champ_Crown_Red
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Red_Gemstone
+                  Amount: 10
+          - Index: 18
+            Item: C_Flying_Helmet
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Feather
+                  Amount: 10
+          - Index: 19
+            Item: Chrismas_Tree
+            Zeny: 150000
+            RequiredItems:
+                - Index: 0
+                  Item: XMAS_Cookie
+                  Amount: 10
+          - Index: 20
+            Item: aegis_470232
+            Zeny: 180000
+            RequiredItems:
+                - Index: 0
+                  Item: Shoes
+                  Amount: 1
+    - Name: Alchemist Faust
+      Map: prontera
+      X: 159
+      Y: 183
+      Direction: SouthWest
+      Sprite: 4_F_CHILD
+      Items:
+          - Index: 0
+            Item: Dofle_Axe_
+            Zeny: 7500000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 35
+          - Index: 1
+            Item: C_Pitaya_R_Bag
+            Zeny: 6000000
+            RequiredItems:
+                - Index: 0
+                  Item: Gold
+                  Amount: 10
+          - Index: 2
+            Item: Choker_Of_Restriction
+            Zeny: 5500000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 25
+    - Name: Sage Thales
+      Map: prontera
+      X: 162
+      Y: 183
+      Direction: SouthEast
+      Sprite: 4_F_CHNDOCTOR
+      Items:
+          - Index: 0
+            Item: Thanos_Long_Spear_J
+            Zeny: 18000000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 50
+    - Name: Alchemist Galen
+      Map: prontera
+      X: 165
+      Y: 183
+      Direction: SouthEast
+      Sprite: 4_M_SE_STAR
+      Items:
+          - Index: 0
+            Item: Krieger_Twohand_Axe1
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 30
+          - Index: 1
+            Item: Concertina_Wire
+            Zeny: 1200000
+            RequiredItems:
+                - Index: 0
+                  Item: Spiderweb
+                  Amount: 25
+    - Name: Sister Seraphina
+      Map: prontera
+      X: 168
+      Y: 183
+      Direction: East
+      Sprite: 4_F_SLOPPY_WOMAN
+      Items:
+          - Index: 0
+            Item: Blade__
+            Zeny: 180000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 5
+          - Index: 1
+            Item: Katana__
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Emveretarcon
+                  Amount: 5
+          - Index: 2
+            Item: Ebony_Toe_Nail
+            Zeny: 190000
+            RequiredItems:
+                - Index: 0
+                  Item: Animal's_Skin
+                  Amount: 10
+          - Index: 3
+            Item: F_Right_Epsilon_C
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 5
+          - Index: 4
+            Item: Adventure_Axe
+            Zeny: 270000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 10
+          - Index: 5
+            Item: Javelin__
+            Zeny: 150000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 5
+          - Index: 6
+            Item: Half_BF_Knuckle1
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Animal's_Skin
+                  Amount: 1
+          - Index: 7
+            Item: Union_Wire
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 1
+          - Index: 8
+            Item: Nab_Shoes
+            Zeny: 180000
+            RequiredItems:
+                - Index: 0
+                  Item: Scell
+                  Amount: 15
+          - Index: 9
+            Item: Xylitol_2011
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Fluff
+                  Amount: 10
+    - Name: Knight Sir Wayne
+      Map: prt_fild01
+      X: 136
+      Y: 365
+      Direction: SouthEast
+      Sprite: 4_F_KID2
+      Items:
+          - Index: 0
+            Item: Adventure_Staff
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Worm_Peelings
+                  Amount: 1
+    - Name: Blacksmith Dwalin
+      Map: prt_fild03
+      X: 365
+      Y: 255
+      Direction: West
+      Sprite: 4_M_GREATPO
+      Items:
+          - Index: 0
+            Item: Aqua_Shoes
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Crystal_Blue
+                  Amount: 10
+          - Index: 1
+            Item: RWC_Champ_Crown_Blue
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Blue_Gemstone
+                  Amount: 10
+    - Name: Captain Morgan
+      Map: prt_fild04
+      X: 360
+      Y: 250
+      Direction: West
+      Sprite: 1_M_PRON_KING
+      Items:
+          - Index: 0
+            Item: Sword__
+            Zeny: 150000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 5
+          - Index: 1
+            Item: TE_Woe_Axe
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Emveretarcon
+                  Amount: 5
+    - Name: Minstrel Robin
+      Map: prt_fild06
+      X: 200
+      Y: 210
+      Direction: South
+      Sprite: 4_M_DESERT
+      Items:
+          - Index: 0
+            Item: C_Drooping_Heinrich
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Skel_Bone
+                  Amount: 15
+    - Name: Wizard Rowena
+      Map: prt_fild07
+      X: 255
+      Y: 365
+      Direction: East
+      Sprite: 4_M_DANGDANG
+      Items:
+          - Index: 0
+            Item: Rideword_Hat
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Rotten_Bandage
+                  Amount: 10
+    - Name: Trader Qasim
+      Map: prt_fild07
+      X: 258
+      Y: 365
+      Direction: SouthWest
+      Sprite: 4_F_CECILIA
+      Items:
+          - Index: 0
+            Item: Kkakkung
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 1
+    - Name: Mechanic Tink
+      Map: prt_fild08
+      X: 170
+      Y: 365
+      Direction: West
+      Sprite: 4_M_ORIENT02
+      Items:
+          - Index: 0
+            Item: BF_Staff4
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Fluff
+                  Amount: 10
+    - Name: Blacksmith Torin
+      Map: prt_fild08
+      X: 173
+      Y: 365
+      Direction: SouthWest
+      Sprite: 1_F_01
+      Items:
+          - Index: 0
+            Item: TE_Woe_Lance
+            Zeny: 210000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 8
+          - Index: 1
+            Item: Moonlight_Bell
+            Zeny: 250000
+            RequiredItems:
+                - Index: 0
+                  Item: Feather_Of_Birds
+                  Amount: 1
+    - Name: Dancer Selena
+      Map: prt_fild11
+      X: 185
+      Y: 290
+      Direction: SouthEast
+      Sprite: 4_F_08
+      Items:
+          - Index: 0
+            Item: Peuz_Manteau
+            Zeny: 800000
+            RequiredItems:
+                - Index: 0
+                  Item: Phracon
+                  Amount: 10
+    - Name: Dancer Esmeralda
+      Map: prt_fild11
+      X: 188
+      Y: 280
+      Direction: South
+      Sprite: 4_M_CACTUSMAN2
+      Items:
+          - Index: 0
+            Item: Golden_Armor
+            Zeny: 200000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron_Ore
+                  Amount: 10
+          - Index: 1
+            Item: C_Special_Kapra_Hat
+            Zeny: 180000
+            RequiredItems:
+                - Index: 0
+                  Item: Transparent_Cloth
+                  Amount: 5
+    - Name: Alchemist Avicenna
+      Map: prt_maze01
+      X: 100
+      Y: 100
+      Direction: South
+      Sprite: 4_M_02
+      Items:
+          - Index: 0
+            Item: Racing_C_Star
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 15
+    - Name: Valkyrie Astrid
+      Map: prt_maze01
+      X: 103
+      Y: 100
+      Direction: East
+      Sprite: 4_M_FAIRYKID6
+      Items:
+          - Index: 0
+            Item: P_Slayer3
+            Zeny: 220000
+            RequiredItems:
+                - Index: 0
+                  Item: Wood
+                  Amount: 10
+    - Name: Minstrel Fae
+      Map: prt_sewb1
+      X: 131
+      Y: 247
+      Direction: East
+      Sprite: 4_F_CECILIA
+      Items:
+          - Index: 0
+            Item: RWC_Champ_Crown_Black
+            Zeny: 350000
+            RequiredItems:
+                - Index: 0
+                  Item: Dark_Ashes
+                  Amount: 10
+    - Name: Blacksmith Gorm
+      Map: prt_sewb1
+      X: 134
+      Y: 247
+      Direction: SouthEast
+      Sprite: 4_M_BABYCAT
+      Items:
+          - Index: 0
+            Item: White_Wing_Manteau
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Sticky_Mucus
+                  Amount: 25
+    - Name: Minstrel Harper
+      Map: prt_sewb4
+      X: 100
+      Y: 92
+      Direction: SouthEast
+      Sprite: 4_M_JP_MID
+      Items:
+          - Index: 0
+            Item: Half_Mjolnir
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Wind_Of_Verdure
+                  Amount: 25
+    - Name: Swordsman Daichi
+      Map: prt_sewb4
+      X: 103
+      Y: 92
+      Direction: SouthWest
+      Sprite: 4_M_ALCHE_A
+      Items:
+          - Index: 0
+            Item: Main_Gauche__
+            Zeny: 210000
+            RequiredItems:
+                - Index: 0
+                  Item: Sticky_Mucus
+                  Amount: 10
+    - Name: Rogue Kaila
+      Map: rachel
+      X: 132
+      Y: 120
+      Direction: East
+      Sprite: 4_F_IA
+      Items:
+          - Index: 0
+            Item: Mercenary_Ring_A
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron
+                  Amount: 10
+    - Name: Merchant Silas
+      Map: treasure02
+      X: 102
+      Y: 150
+      Direction: South
+      Sprite: 4_F_ANNIVERSARY
+      Items:
+          - Index: 0
+            Item: Mask_Of_Fox
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Animal's_Skin
+                  Amount: 15
+    - Name: Smith Freydis
+      Map: treasure02
+      X: 105
+      Y: 150
+      Direction: West
+      Sprite: 4_F_NOVICE2
+      Items:
+          - Index: 0
+            Item: Holy_Celestial_Axe
+            Zeny: 320000
+            RequiredItems:
+                - Index: 0
+                  Item: Shell
+                  Amount: 15
+    - Name: Sister Helena
+      Map: veins
+      X: 202
+      Y: 132
+      Direction: SouthEast
+      Sprite: 4_F_GON
+      Items:
+          - Index: 0
+            Item: Mercenary_Ring_B
+            Zeny: 300000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 10
+    - Name: Rogue Nyx
+      Map: yuno
+      X: 162
+      Y: 182
+      Direction: South
+      Sprite: 4_M_POORSCHOLAR
+      Items:
+          - Index: 0
+            Item: Burning_Knuckle_AD
+            Zeny: 6500000
+            RequiredItems:
+                - Index: 0
+                  Item: Steel
+                  Amount: 25
+          - Index: 1
+            Item: Saphir_Hall_AD
+            Zeny: 5500000
+            RequiredItems:
+                - Index: 0
+                  Item: Iron
+                  Amount: 35
+          - Index: 2
+            Item: Meuchler_AD
+            Zeny: 3000000
+            RequiredItems:
+                - Index: 0
+                  Item: Oridecon
+                  Amount: 10

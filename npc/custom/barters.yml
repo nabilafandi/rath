@@ -3645,6 +3645,7 @@ Body:
             Refine: 6
 #costume and shadowgear refine
 
-Footer:
-  Imports:
-  - Path: npc/custom/barters/shiningmoon.yml
+# Footer:
+#   Imports:
+#   - Path: npc/custom/barters/shiningmoon.yml
+#   - Path: npc/custom/barters/barter_zeny.yml

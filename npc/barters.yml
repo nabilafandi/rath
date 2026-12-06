@@ -51,3 +51,5 @@ Footer:
   - Path: npc/re/merchants/barters.yml
     Mode: Renewal
   - Path: npc/custom/barters.yml
+  - Path: npc/custom/barters/barter_zeny.yml
+  - Path: npc/custom/barters/shiningmoon.yml
