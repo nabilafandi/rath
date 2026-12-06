@@ -1,0 +1,606 @@
+Header:
+    Type: MAP_DROP_DB
+    Version: 2
+Body:
+    - Map: alb2trea
+      GlobalDrops:
+          - Index: 3
+            Item: Ur_Greave
+            Rate: 3800
+          - Index: 4
+            Item: Shrine_Maiden_Hat
+            Rate: 3700
+          - Index: 5
+            Item: VesperGear4
+            Rate: 3250
+    - Map: anthell01
+      GlobalDrops:
+          - Index: 0
+            Item: Body_Power_Up_Ring
+            Rate: 3250
+    - Map: beach_dun
+      GlobalDrops:
+          - Index: 4
+            Item: Signet_Of_Crt_Star
+            Rate: 1050
+          - Index: 5
+            Item: Rough_Core
+            Rate: 1250
+    - Map: beach_dun3
+      GlobalDrops:
+          - Index: 4
+            Item: Old_Driver_Band_R
+            Rate: 1150
+          - Index: 5
+            Item: YSF01_Greave_J
+            Rate: 1250
+          - Index: 6
+            Item: Chain_Of_Seal_
+            Rate: 1100
+          - Index: 7
+            Item: Signet_Of_Star
+            Rate: 1200
+          - Index: 8
+            Item: Signet_Of_Pow_Star
+            Rate: 1200
+    - Map: cmd_fild01
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Gene
+            Rate: 2100
+    - Map: cmd_fild03
+      GlobalDrops:
+          - Index: 0
+            Item: Mask_Of_Orochimaru_C
+            Rate: 2700
+    - Map: cmd_fild04
+      GlobalDrops:
+          - Index: 0
+            Item: Staff_of_Trust
+            Rate: 3000
+    - Map: cmd_fild06
+      GlobalDrops:
+          - Index: 1
+            Item: MD_Geffen_Suits
+            Rate: 1450
+    - Map: cmd_fild07
+      GlobalDrops:
+          - Index: 0
+            Item: Old_Circlet_Of_Bone
+            Rate: 1250
+          - Index: 1
+            Item: Racing_C_Warlock
+            Rate: 2050
+          - Index: 2
+            Item: Garden_Of_Eden
+            Rate: 2800
+    - Map: gef_dun00
+      GlobalDrops:
+          - Index: 4
+            Item: Mad_Bunny
+            Rate: 3300
+          - Index: 5
+            Item: Krieger_Muffler1
+            Rate: 4000
+          - Index: 6
+            Item: C_School_Bag_RD_E
+            Rate: 4700
+          - Index: 7
+            Item: Fourth_Bh_Staff
+            Rate: 1100
+    - Map: gef_dun02
+      GlobalDrops:
+          - Index: 4
+            Item: Pocket_Watch__
+            Rate: 3400
+          - Index: 5
+            Item: Hero_Boots_LT
+            Rate: 1300
+    - Map: gef_fild00
+      GlobalDrops:
+          - Index: 4
+            Item: C_99LV_Star_E_MBlue
+            Rate: 4100
+    - Map: gef_fild01
+      GlobalDrops:
+          - Index: 0
+            Item: Toy_Shield
+            Rate: 3600
+          - Index: 1
+            Item: C_Big_Ribbon_Cloak
+            Rate: 4950
+    - Map: gef_fild03
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Royal
+            Rate: 2800
+    - Map: gef_fild04
+      GlobalDrops:
+          - Index: 0
+            Item: Scimiter__
+            Rate: 3550
+          - Index: 1
+            Item: Magni_Cap_
+            Rate: 3100
+    - Map: gef_fild05
+      GlobalDrops:
+          - Index: 4
+            Item: Morpheus_Shawl_IL
+            Rate: 2500
+    - Map: gef_fild07
+      GlobalDrops:
+          - Index: 3
+            Item: Bayani_Buwaya_Cloth
+            Rate: 3700
+          - Index: 4
+            Item: Flower_Coronet
+            Rate: 3300
+    - Map: gef_fild09
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Mecha
+            Rate: 2150
+          - Index: 5
+            Item: Racing_C_Sorcer
+            Rate: 2350
+    - Map: gef_fild10
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Doram
+            Rate: 2750
+    - Map: gef_fild12
+      GlobalDrops:
+          - Index: 10
+            Item: Fourth_1h_Nindo2
+            Rate: 1350
+    - Map: gef_fild14
+      GlobalDrops:
+          - Index: 0
+            Item: HigherSaurelCharm
+            Rate: 1150
+          - Index: 1
+            Item: Fourth_1h_Knuckle
+            Rate: 1400
+    - Map: gl_cas01
+      GlobalDrops:
+          - Index: 11
+            Item: DragonA_Blue
+            Rate: 1500
+          - Index: 12
+            Item: Fourth_1h_Edge
+            Rate: 1300
+    - Map: gl_cas02
+      GlobalDrops:
+          - Index: 11
+            Item: Old_Minstrel_Song_Hat
+            Rate: 1300
+          - Index: 12
+            Item: Drag_Manteau
+            Rate: 1450
+    - Map: gl_church
+      GlobalDrops:
+          - Index: 0
+            Item: Old_Driver_Band_Y
+            Rate: 1150
+    - Map: gl_dun01
+      GlobalDrops:
+          - Index: 11
+            Item: Old_Dying_Swan
+            Rate: 1100
+          - Index: 12
+            Item: C_Victory_Wing_Helm
+            Rate: 1500
+    - Map: gl_dun02
+      GlobalDrops:
+          - Index: 11
+            Item: Fourth_Gatling
+            Rate: 1500
+    - Map: gl_in01
+      GlobalDrops:
+          - Index: 0
+            Item: C_BlackBearBackpack_TW
+            Rate: 1250
+          - Index: 1
+            Item: Chain_Of_Seal
+            Rate: 1050
+    - Map: gl_knt02
+      GlobalDrops:
+          - Index: 11
+            Item: YSF01_Greave
+            Rate: 1150
+          - Index: 12
+            Item: MD_Geffen_Shield2
+            Rate: 1250
+          - Index: 13
+            Item: Fourth_1h_Wand
+            Rate: 1350
+    - Map: gl_prison1
+      GlobalDrops:
+          - Index: 0
+            Item: DragonA_Red
+            Rate: 1150
+    - Map: gl_sew01
+      GlobalDrops:
+          - Index: 11
+            Item: Old_Midas_Whisper
+            Rate: 1200
+          - Index: 12
+            Item: MD_Geffen_Ring
+            Rate: 1200
+    - Map: gl_sew04
+      GlobalDrops:
+          - Index: 11
+            Item: Dragon_Boots
+            Rate: 1350
+    - Map: gl_step
+      GlobalDrops:
+          - Index: 0
+            Item: C_CherryFesRibbon_TW
+            Rate: 1050
+          - Index: 1
+            Item: Hero_Insignia
+            Rate: 1200
+    - Map: glast_01
+      GlobalDrops:
+          - Index: 0
+            Item: C_2023RTC_S_Robe3
+            Rate: 1250
+          - Index: 1
+            Item: Fourth_Bh_Fuuma
+            Rate: 1150
+    - Map: in_sphinx5
+      GlobalDrops:
+          - Index: 4
+            Item: Vestment_Of_Grace
+            Rate: 1350
+    - Map: iz_dun00
+      GlobalDrops:
+          - Index: 4
+            Item: Smasher__
+            Rate: 3800
+          - Index: 5
+            Item: DragonA_Green
+            Rate: 1050
+          - Index: 6
+            Item: Old_Protect_Of_Crown
+            Rate: 1000
+          - Index: 7
+            Item: Racing_C_Bishop
+            Rate: 2000
+    - Map: iz_dun04
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Rune
+            Rate: 2400
+          - Index: 5
+            Item: C_Ignis_Cap
+            Rate: 3000
+          - Index: 6
+            Item: Vesper_Core03_
+            Rate: 3000
+    - Map: mjo_dun01
+      GlobalDrops:
+          - Index: 4
+            Item: Stripe_Band
+            Rate: 3150
+          - Index: 5
+            Item: Large_Hibiscus
+            Rate: 3450
+          - Index: 6
+            Item: Morpheus_Ring_IL
+            Rate: 2550
+    - Map: mjolnir_01
+      GlobalDrops:
+          - Index: 4
+            Item: Hunting_Cap
+            Rate: 3300
+          - Index: 5
+            Item: Geffen_Mage_Robe
+            Rate: 3350
+          - Index: 6
+            Item: Battle_Processor
+            Rate: 2650
+          - Index: 7
+            Item: Battle_Processor_
+            Rate: 3450
+    - Map: mjolnir_03
+      GlobalDrops:
+          - Index: 0
+            Item: Racing_C_Wander
+            Rate: 3000
+          - Index: 1
+            Item: Racing_C_Soul
+            Rate: 2850
+    - Map: mjolnir_06
+      GlobalDrops:
+          - Index: 0
+            Item: C_BlackBear_Back_TW
+            Rate: 4200
+    - Map: mjolnir_07
+      GlobalDrops:
+          - Index: 3
+            Item: Peuz_Greave
+            Rate: 2000
+    - Map: mjolnir_08
+      GlobalDrops:
+          - Index: 4
+            Item: F_Apple_Of_Archer_C
+            Rate: 3200
+    - Map: mjolnir_09
+      GlobalDrops:
+          - Index: 0
+            Item: C_Ten_G_Shield_TW
+            Rate: 4350
+          - Index: 1
+            Item: C_Wing_Of_Eutaxy
+            Rate: 4700
+    - Map: mjolnir_11
+      GlobalDrops:
+          - Index: 4
+            Item: aegis_470229
+            Rate: 3100
+    - Map: mjolnir_12
+      GlobalDrops:
+          - Index: 0
+            Item: Golden_Scarf_J
+            Rate: 2250
+    - Map: moc_fild01
+      GlobalDrops:
+          - Index: 3
+            Item: Excelion_Suit
+            Rate: 3050
+          - Index: 4
+            Item: Vesper_Core02_
+            Rate: 3700
+    - Map: moc_fild03
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Super
+            Rate: 2400
+    - Map: moc_fild07
+      GlobalDrops:
+          - Index: 3
+            Item: Encyclopedia_Revision
+            Rate: 3600
+          - Index: 4
+            Item: Takius_Blindfold
+            Rate: 4000
+    - Map: moc_fild11
+      GlobalDrops:
+          - Index: 0
+            Item: Forest_Shoes
+            Rate: 4000
+          - Index: 1
+            Item: Chrystal_Pumps_
+            Rate: 3950
+    - Map: moc_fild12
+      GlobalDrops:
+          - Index: 4
+            Item: C_Hat_Of_Girl
+            Rate: 4900
+    - Map: moc_fild13
+      GlobalDrops:
+          - Index: 4
+            Item: Violet_Halo
+            Rate: 2200
+    - Map: moc_fild19
+      GlobalDrops:
+          - Index: 4
+            Item: Old_Shadow_Handicraft
+            Rate: 1400
+          - Index: 5
+            Item: Signet_Of_Spl_Star
+            Rate: 1050
+          - Index: 6
+            Item: Fourth_1h_Nindo
+            Rate: 1500
+    - Map: orcsdun01
+      GlobalDrops:
+          - Index: 4
+            Item: Sleipnir_C
+            Rate: 3400
+          - Index: 5
+            Item: Morpheus_Hood_IL
+            Rate: 2900
+    - Map: orcsdun02
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Ranger
+            Rate: 2250
+    - Map: pay_dun00
+      GlobalDrops:
+          - Index: 4
+            Item: Racing_C_Mins
+            Rate: 2500
+          - Index: 5
+            Item: Rudra_Wing
+            Rate: 4700
+          - Index: 6
+            Item: Bloody_Iron_Ball_
+            Rate: 4800
+    - Map: pay_dun04
+      GlobalDrops:
+          - Index: 4
+            Item: Soft_Sheep_Hat
+            Rate: 3850
+          - Index: 5
+            Item: Racing_C_Sura
+            Rate: 2550
+          - Index: 6
+            Item: C_Monkey_On_Fur_Hat
+            Rate: 4300
+    - Map: pay_fild02
+      GlobalDrops:
+          - Index: 4
+            Item: Whikebain_Ears_
+            Rate: 3150
+          - Index: 5
+            Item: C_School_Bag_PU
+            Rate: 4450
+          - Index: 6
+            Item: Excelion_Wing
+            Rate: 3750
+          - Index: 7
+            Item: Vesper_Core01_
+            Rate: 3250
+    - Map: pay_fild04
+      GlobalDrops:
+          - Index: 3
+            Item: Racing_C_Ninja
+            Rate: 2750
+    - Map: pay_fild06
+      GlobalDrops:
+          - Index: 3
+            Item: Viking_Helm_
+            Rate: 3850
+          - Index: 4
+            Item: L_Magestic_Goat_
+            Rate: 3250
+    - Map: pay_fild07
+      GlobalDrops:
+          - Index: 0
+            Item: Spear__
+            Rate: 3250
+          - Index: 1
+            Item: F_Rosary_C
+            Rate: 3100
+    - Map: pay_fild10
+      GlobalDrops:
+          - Index: 4
+            Item: Temporal_Str_Boots
+            Rate: 3500
+          - Index: 5
+            Item: Morpheus_Armlet_IL
+            Rate: 2350
+    - Map: prt_fild01
+      GlobalDrops:
+          - Index: 0
+            Item: Icarus_Wing_S
+            Rate: 3550
+    - Map: prt_fild03
+      GlobalDrops:
+          - Index: 0
+            Item: Cow_Hat
+            Rate: 3050
+          - Index: 1
+            Item: Lunar_Rainbow
+            Rate: 3750
+    - Map: prt_fild05
+      GlobalDrops:
+          - Index: 0
+            Item: Spiritual_Ring_
+            Rate: 3550
+    - Map: prt_fild07
+      GlobalDrops:
+          - Index: 4
+            Item: Bayani_Kalasak
+            Rate: 3450
+          - Index: 5
+            Item: Buwaya_Tattoo
+            Rate: 3500
+    - Map: prt_fild08
+      GlobalDrops:
+          - Index: 0
+            Item: Academy_Shield
+            Rate: 3850
+          - Index: 1
+            Item: Vital_Tree_Shoes_
+            Rate: 3950
+          - Index: 2
+            Item: FaceWorm_Skin_
+            Rate: 3900
+          - Index: 3
+            Item: Cuffs_
+            Rate: 3000
+    - Map: prt_fild09
+      GlobalDrops:
+          - Index: 3
+            Item: Vesper_Core04_
+            Rate: 3000
+    - Map: prt_fild10
+      GlobalDrops:
+          - Index: 0
+            Item: Dagger__
+            Rate: 4500
+          - Index: 1
+            Item: P_Foxtail1
+            Rate: 3150
+          - Index: 2
+            Item: Golden_Rod_Shoes
+            Rate: 3050
+          - Index: 3
+            Item: Anti_Magic_Manteau
+            Rate: 3450
+    - Map: prt_fild11
+      GlobalDrops:
+          - Index: 0
+            Item: E_Rosary_C
+            Rate: 3000
+          - Index: 1
+            Item: C_Golden_Angel_Wing
+            Rate: 4050
+          - Index: 2
+            Item: C_Wing_Of_Spider
+            Rate: 4650
+    - Map: prt_maze01
+      GlobalDrops:
+          - Index: 4
+            Item: C_ROS2023_Cape_2
+            Rate: 3100
+          - Index: 5
+            Item: Fourth_Grenade
+            Rate: 1350
+    - Map: prt_maze03
+      GlobalDrops:
+          - Index: 4
+            Item: Asprika
+            Rate: 3150
+          - Index: 5
+            Item: Wedding_Dress_
+            Rate: 3000
+          - Index: 6
+            Item: Old_Blazing_Soul
+            Rate: 1450
+          - Index: 7
+            Item: Thanos_Helm_4
+            Rate: 1100
+          - Index: 8
+            Item: MD_Geffen_Hood4
+            Rate: 1100
+    - Map: prt_sewb1
+      GlobalDrops:
+          - Index: 4
+            Item: Crimson_Shoes
+            Rate: 2000
+          - Index: 5
+            Item: F_Puppy_Hat
+            Rate: 3650
+          - Index: 6
+            Item: Anti_Magic_Suit
+            Rate: 3100
+    - Map: um_fild01
+      GlobalDrops:
+          - Index: 0
+            Item: Racing_C_Cross
+            Rate: 2300
+          - Index: 1
+            Item: Fourth_Bh_Sword
+            Rate: 1000
+    - Map: um_fild02
+      GlobalDrops:
+          - Index: 0
+            Item: Lehmannza_Shoes
+            Rate: 1100
+          - Index: 1
+            Item: C_Maple_Which_Falls_Rd
+            Rate: 1050
+    - Map: um_fild03
+      GlobalDrops:
+          - Index: 0
+            Item: C_2023RTC_S_Robe1
+            Rate: 1150
+    - Map: um_fild04
+      GlobalDrops:
+          - Index: 0
+            Item: Fourth_1h_Spear
+            Rate: 1250

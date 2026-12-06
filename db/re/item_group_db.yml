@@ -23594,7 +23594,6 @@ Body:
   - Group: MIGHTY_STAFF_BOX
     SubGroups:
       - SubGroup: 0
-        Algorithm: All
         List:
           - Index: 0
             Item: C_2018_RTC_Cape_TW
