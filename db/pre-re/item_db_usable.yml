@@ -3572,6 +3572,7 @@ Body:
       Container: true
     Script: |
       getgroupitem(IG_MASK);
+      getgroupitem(IG_MEAT);
   - Id: 12108
     AegisName: Bundle_Of_Magic_Scroll
     Name: Scroll Package

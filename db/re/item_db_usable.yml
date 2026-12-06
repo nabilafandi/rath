@@ -5732,6 +5732,7 @@ Body:
       Container: true
     Script: |
       getgroupitem(IG_Mask);
+      getgroupitem(IG_Meat);
   - Id: 12108
     AegisName: Bundle_Of_Magic_Scroll
     Name: Scroll Package
@@ -36801,10 +36802,14 @@ Body:
   - Id: 14735
     AegisName: Costama_Egg22
     Name: Shapeshifter Costume
-    Type: Cash
+    Type: Usable
+    Flags:
+      BuyingStore: true
+      Container: true
     Weight: 1
     Script: |
       getgroupitem(IG_MASK);
+      getgroupitem(MERCHANT_CARD_BOX);
   - Id: 14739
     AegisName: Sealed_B_Ygnizem_Scroll
     Name: Sealed General Egnigem Cenia Scroll
@@ -58832,6 +58837,7 @@ Body:
       Container: true
     Script: |
       getgroupitem(IG_SHADOW_CUBE);
+      getgroupitem(MIGHTY_STAFF_BOX);
   - Id: 22828
     AegisName: Sealed_Scroll
     Name: Sealed Album Scroll

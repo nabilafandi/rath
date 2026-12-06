@@ -22991,10 +22991,97 @@ Body:
       - SubGroup: 1
         List:
           - Index: 0
-            Item: Meat
+            Item: Bastard_Sword__
             Rate: 1
           - Index: 1
-            Item: Monster's_Feed
+            Item: BF_Two_Handed_Axe2
+            Rate: 1
+          - Index: 2
+            Item: P_Two_Handed_Axe1
+            Rate: 1
+          - Index: 3
+            Item: Pike__
+            Rate: 1
+          - Index: 4
+            Item: Ru_Blue_Wand
+            Rate: 1
+          - Index: 5
+            Item: Thanos_Staff_J
+            Rate: 1
+          - Index: 6
+            Item: Glasses_
+            Rate: 1
+          - Index: 7
+            Item: Wanderer_Outer
+            Rate: 1
+          - Index: 8
+            Item: F_Fantastic_Wig
+            Rate: 1
+          - Index: 9
+            Item: Pig_Moneybox
+            Rate: 1
+          - Index: 10
+            Item: Toy_Syringe
+            Rate: 1
+          - Index: 11
+            Item: C_Beer_Cap
+            Rate: 1
+          - Index: 12
+            Item: C_Honey_Pancakes
+            Rate: 1
+          - Index: 13
+            Item: C_Blue_Head_Dress
+            Rate: 1
+          - Index: 14
+            Item: C_Pink_Clover
+            Rate: 1
+          - Index: 15
+            Item: C_Hat_Of_Drowsy_Cat
+            Rate: 1
+          - Index: 16
+            Item: C_Gryphon_Wing_Ears
+            Rate: 1
+          - Index: 17
+            Item: C_White_Choco_Bear
+            Rate: 1
+          - Index: 18
+            Item: C_Light_Bulb_Band
+            Rate: 1
+          - Index: 19
+            Item: C_Watermelon_Hat
+            Rate: 1
+          - Index: 20
+            Item: C_5Grade_Balloon
+            Rate: 1
+          - Index: 21
+            Item: C_PinkButterfly_Wing
+            Rate: 1
+          - Index: 22
+            Item: C_Wings_of_Gabriel
+            Rate: 1
+          - Index: 23
+            Item: C_Exploding_Wave_Sca_V
+            Rate: 1
+          - Index: 24
+            Item: C_160LV_Star_E_MBlue
+            Rate: 1
+          - Index: 25
+            Item: Supplement_Part_Dex_J
+            Rate: 1
+          - Index: 26
+            Item: Boxer_Glove
+            Rate: 1
+          - Index: 27
+            Item: Glove_Of_Wizard
+            Rate: 1
+          - Index: 28
+            Item: Deepblue_Sunglasses
+            Rate: 1
+          - Index: 29
+            Item: SurviveOrb_K_LT
+            Rate: 1
+          - Index: 30
+            Item: Red_Force_Pendant_LT
             Rate: 1
   - Group: MERCENARY
     SubGroups:
@@ -23093,23 +23180,28 @@ Body:
   - Group: MERCHANT_CARD_BOX
     SubGroups:
       - SubGroup: 0
-        Algorithm: All
         List:
           - Index: 0
-            Item: Mystcase_Card
-            UniqueId: true
+            Item: Circlet_Of_Phoenix
+            Rate: 1
           - Index: 1
-            Item: Zipper_Bear_Card
-            UniqueId: true
+            Item: Crown_Of_Saint_Jp
+            Rate: 1
           - Index: 2
-            Item: Raggler_Card
-            UniqueId: true
+            Item: King_Tiger_Doll_Hat_LT
+            Rate: 1
           - Index: 3
-            Item: Baby_Leopard_Card
-            UniqueId: true
+            Item: Officer_Cap_LT
+            Rate: 1
           - Index: 4
-            Item: Hylozoist_Card
-            UniqueId: true
+            Item: Cute_Frog_Raincoat
+            Rate: 1
+          - Index: 5
+            Item: Fluffy_Shark_Pajama
+            Rate: 1
+          - Index: 6
+            Item: Mad_Bunny_K_LT
+            Rate: 1
   - Group: MERCURY_SCROLL
     SubGroups:
       - SubGroup: 1
@@ -23505,9 +23597,14 @@ Body:
         Algorithm: All
         List:
           - Index: 0
-            Item: Mighty_Staff_C
-            Duration: 10080
-            UniqueId: true
+            Item: C_2018_RTC_Cape_TW
+            Rate: 1
+          - Index: 1
+            Item: Dolor_HatK_LT
+            Rate: 1
+          - Index: 2
+            Item: Thanatos_Sword_FA
+            Rate: 1
   - Group: MINERAL
     SubGroups:
       - SubGroup: 1
