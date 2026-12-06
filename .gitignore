@@ -12,10 +12,12 @@ autom4te.cache/
 Thumbs.db
 
 # /
-/*_fifo
-/*.exe
-/*.exe.*
-/*.ilk
+/pyscript/*.csv
+/pyscript/*.json
+/pyscript/*_fifo
+/pyscript/*.exe
+/pyscript/*.exe.*
+/pyscript/*.ilk
 /*.iobj
 /*.ipdb
 /*.log
