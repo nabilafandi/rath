@@ -508,7 +508,7 @@ Body:
             Rate: 3950
           - Index: 2
             Item: FaceWorm_Skin_
-            Rate: 3900
+            Rate: 1
           - Index: 3
             Item: Cuffs_
             Rate: 3000

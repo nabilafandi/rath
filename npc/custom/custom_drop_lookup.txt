@@ -1,0 +1,115 @@
+prontera,150,185,4	script	Custom Drop Index	4_M_SAGE_C,{
+	callsub L_MainMenu;
+	end;
+
+OnInit:
+	bindatcmd "cdrops", strnpcinfo(3) + "::OnAtCmd", 0, 99;
+	end;
+
+OnAtCmd:
+	callsub L_MainMenu;
+	end;
+
+L_MainMenu:
+	mes "[Custom Drop Index]";
+	mes "Search custom de-paywalled equipment drops:";
+	next;
+	switch (select("Search by Item Name / ID:Search by Monster Name / ID:Browse by Tier (S / A / B / C):Cancel")) {
+		case 1:
+			callsub L_SearchItem;
+			break;
+		case 2:
+			callsub L_SearchMob;
+			break;
+		case 3:
+			callsub L_BrowseTier;
+			break;
+		case 4:
+			close;
+	}
+	return;
+
+L_SearchItem:
+	mes "[Search by Item]";
+	mes "Enter part of the item name or exact Item ID:";
+	next;
+	input .@q$;
+	.@q$ = escape_sql(.@q$);
+
+	.@count = query_sql(
+		"SELECT `item_id`, `item_name`, `tier`, `mob_id`, `mob_name`, `rate_pct`, `maps` " +
+		"FROM `custom_mob_drops` " +
+		"WHERE `item_name` LIKE '%" + .@q$ + "%' OR `item_id` = '" + .@q$ + "' " +
+		"ORDER BY `rate` DESC LIMIT 25",
+		.@iid, .@iname$, .@tier$, .@mid, .@mname$, .@rpct$, .@maps$
+	);
+
+	if (.@count <= 0) {
+		mes "[Search by Item]";
+		mes "No custom drops matched ^FF0000" + .@q$ + "^000000.";
+		close;
+	}
+
+	mes "[Results: " + .@count + " found]";
+	for (.@i = 0; .@i < .@count; .@i++) {
+		mes "^0066CC[" + .@tier$[.@i] + "] " + .@iname$[.@i] + "^000000 (ID: " + .@iid[.@i] + ")";
+		mes "  -> Monster: ^008800" + .@mname$[.@i] + "^000000 (" + .@mid[.@i] + ") - ^FF6600" + .@rpct$[.@i] + "^000000";
+		mes "  -> Maps: " + .@maps$[.@i];
+		mes "--------------------";
+	}
+	close;
+
+L_SearchMob:
+	mes "[Search by Monster]";
+	mes "Enter part of the monster name or exact Mob ID:";
+	next;
+	input .@q$;
+	.@q$ = escape_sql(.@q$);
+
+	.@count = query_sql(
+		"SELECT `mob_id`, `mob_name`, `item_id`, `item_name`, `tier`, `rate_pct`, `maps` " +
+		"FROM `custom_mob_drops` " +
+		"WHERE `mob_name` LIKE '%" + .@q$ + "%' OR `mob_id` = '" + .@q$ + "' " +
+		"ORDER BY `rate` DESC LIMIT 40",
+		.@mid, .@mname$, .@iid, .@iname$, .@tier$, .@rpct$, .@maps$
+	);
+
+	if (.@count <= 0) {
+		mes "[Search by Monster]";
+		mes "No custom drops found for ^FF0000" + .@q$ + "^000000.";
+		close;
+	}
+
+	mes "[Monster Drops: " + .@count + " items]";
+	mes "Maps: ^555555" + .@maps$[0] + "^000000";
+	mes "--------------------";
+	for (.@i = 0; .@i < .@count; .@i++) {
+		mes "^008800" + .@mname$[.@i] + "^000000 (" + .@mid[.@i] + ")";
+		mes "  -> ^0066CC[" + .@tier$[.@i] + "] " + .@iname$[.@i] + "^000000 (" + .@iid[.@i] + ") - ^FF6600" + .@rpct$[.@i] + "^000000";
+	}
+	close;
+
+L_BrowseTier:
+	mes "[Browse by Tier]";
+	mes "Select a tier to view top drops:";
+	next;
+	switch (select("Tier S:Tier A:Tier B:Tier C")) {
+		case 1: .@t$ = "S"; break;
+		case 2: .@t$ = "A"; break;
+		case 3: .@t$ = "B"; break;
+		case 4: .@t$ = "C"; break;
+	}
+
+	.@count = query_sql(
+		"SELECT `item_name`, `mob_name`, `rate_pct`, `maps` " +
+		"FROM `custom_mob_drops` WHERE `tier` = '" + .@t$ + "' " +
+		"ORDER BY `rate` DESC LIMIT 30",
+		.@iname$, .@mname$, .@rpct$, .@maps$
+	);
+
+	mes "[Tier " + .@t$ + " Drops (Top " + .@count + ")]";
+	for (.@i = 0; .@i < .@count; .@i++) {
+		mes "^0066CC" + .@iname$[.@i] + "^000000 -> ^008800" + .@mname$[.@i] + "^000000 (^FF6600" + .@rpct$[.@i] + "^000000)";
+	}
+	close;
+}

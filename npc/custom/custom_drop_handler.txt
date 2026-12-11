@@ -1,0 +1,33 @@
+-	script	CustomDropHandler	-1,{
+OnNPCKillEvent:
+	if (!killedrid) end;
+
+	.@count = query_sql(
+		"SELECT `item_id`, `item_name`, `mob_name`, `tier`, `rate`, `rate_pct` " +
+		"FROM `custom_mob_drops` WHERE `mob_id` = " + killedrid,
+		.@item_id, .@item_name$, .@mob_name$, .@tier$, .@rate, .@rate_pct$
+	);
+
+	if (.@count <= 0) end;
+
+	getmapxy(.@map$, .@x, .@y, BL_PC);
+
+	for (.@i = 0; .@i < .@count; .@i++) {
+		if (rand(10000) < .@rate[.@i]) {
+			// Direct to inventory; fallback to ground only if overweight/full
+			if (checkweight(.@item_id[.@i], 1)) {
+				getitem .@item_id[.@i], 1;
+			} else {
+				makeitem .@item_id[.@i], 1, .@map$, .@x, .@y;
+				dispbottom "[Custom Drop] Inventory full! " + .@item_name$[.@i] + " dropped on the ground.";
+			}
+
+			// Optional: filter announce by tier, e.g.:
+			// if (.@tier$[.@i] == "S" || .@tier$[.@i] == "A")
+			announce "[" + strcharinfo(0) + "] obtained [Tier " + .@tier$[.@i] + "] " +
+			         .@item_name$[.@i] + " from " + .@mob_name$[.@i] +
+			         " (" + .@rate_pct$[.@i] + ")!", bc_all, 0x00FFCC;
+		}
+	}
+	end;
+}
