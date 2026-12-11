@@ -6,6 +6,7 @@
 #include <cmath>
 #include <cstdlib>
 #include <cstring>
+#include <limits>
 #include <set>
 #include <string>
 #include <unordered_map>
@@ -8822,6 +8823,68 @@ ACMD_FUNC(whodrops)
 	return 0;
 }
 
+/*==========================================
+ * Show which barter shops sell an item.
+ *------------------------------------------*/
+ACMD_FUNC(whobarters)
+{
+	if (!message || !*message) {
+		clif_displaymessage(fd, "Please enter an item ID or Aegis name (usage: @whobarters <item ID/Aegis name>).");
+		return -1;
+	}
+
+	char* end = nullptr;
+	unsigned long itemid = strtoul(message, &end, 10);
+	std::shared_ptr<item_data> item;
+
+	if (end != message && *end == '\0') {
+		if (itemid <= std::numeric_limits<t_itemid>::max())
+			item = item_db.find(static_cast<t_itemid>(itemid));
+	} else {
+		item = item_db.search_aegisname(message);
+	}
+
+	if (item == nullptr) {
+		clif_displaymessage(fd, msg_txt(sd,19)); // Invalid item ID or name.
+		return -1;
+	}
+
+	sprintf(atcmd_output, "Item: '%s' (ID: %u)", item_db.create_item_link(item).c_str(), item->nameid);
+	clif_displaymessage(fd, atcmd_output);
+
+	bool found = false;
+
+	for (const auto& barter_pair : barter_db) {
+		const std::shared_ptr<s_npc_barter>& barter = barter_pair.second;
+
+		if (barter->npcid == 0)
+			continue;
+
+		for (const auto& barter_item_pair : barter->items) {
+			if (barter_item_pair.second->nameid != item->nameid)
+				continue;
+
+			found = true;
+
+			if (barter->m >= 0) {
+				snprintf(atcmd_output, sizeof(atcmd_output), " - %s: %s (%hu, %hu)",
+					barter->name.c_str(), map_getmapdata(barter->m)->name, barter->x, barter->y);
+			} else {
+				snprintf(atcmd_output, sizeof(atcmd_output), " - %s (location not configured; likely opened by a script)",
+					barter->name.c_str());
+			}
+
+			clif_displaymessage(fd, atcmd_output);
+			break;
+		}
+	}
+
+	if (!found)
+		clif_displaymessage(fd, " - Item is not sold in any barter shop.");
+
+	return 0;
+}
+
 ACMD_FUNC(whereis)
 {
 	uint16 mob_ids[MAX_SEARCH] = {0}, count;
@@ -11789,6 +11852,7 @@ void atcommand_basecommands(void) {
 		ACMD_DEF(rates),
 		ACMD_DEF(iteminfo),
 		ACMD_DEF(whodrops),
+		ACMD_DEF(whobarters),
 		ACMD_DEF(whereis),
 		ACMD_DEF(mapflag),
 		ACMD_DEF(me),

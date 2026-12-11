@@ -370,6 +370,14 @@ Only the highest drop rates are shown.
 
 ---------------------------------------
 
+@whobarters <item ID/Aegis name>
+
+Displays the barter shops which sell the specified item and their map coordinates
+when configured. Shops opened by scripts without a configured map location are
+listed without coordinates.
+
+---------------------------------------
+
 @autoloot {<%>}
 
 Enables or disables autolooting items from killed mobs.
