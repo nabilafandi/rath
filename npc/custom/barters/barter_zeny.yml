@@ -746,8 +746,8 @@ Body:
                   Amount: 10
     - Name: Prince Darius
       Map: moc_fild13
-      X: 175
-      Y: 210
+      X: 201
+      Y: 336
       Direction: West
       Sprite: 4_M_ARCHER
       Items:

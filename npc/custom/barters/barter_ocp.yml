@@ -1,0 +1,2753 @@
+Header:
+  Type: BARTER_DB
+  Version: 2
+Body:
+- Name: OCP Supply Quartermaster
+  Map: izlude
+  X: 132
+  Y: 148
+  Direction: SouthEast
+  Sprite: 4_M_ALCHE_A
+  Items:
+  - Index: 0
+    Item: Blacksmith_Blessing
+    Zeny: 250000
+    RequiredItems:
+    - Index: 0
+      Item: Fin
+      Amount: 10
+  - Index: 1
+    Item: Bloody_Dead_Branch
+    Zeny: 250000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Webfoot
+      Amount: 15
+  - Index: 2
+    Item: Pet_Egg_Scroll8
+    Zeny: 250000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Webfoot
+      Amount: 15
+  - Index: 3
+    Item: G_Almighty
+    Zeny: 250000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Webfoot
+      Amount: 15
+- Name: Prontera Culvert Outfitter
+  Map: prt_sewb1
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_JOB_KNIGHT1
+  Items:
+  - Index: 0
+    Item: Water_Crystal_Stone
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 30
+  - Index: 1
+    Item: Man_Medal
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Chrysalis
+      Amount: 30
+  - Index: 2
+    Item: There_Is_Something
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+  - Index: 3
+    Item: Wild_Poring_Rider
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Chrysalis
+      Amount: 30
+  - Index: 4
+    Item: Hero_Cape
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+  - Index: 5
+    Item: EXP_Processor
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+  - Index: 6
+    Item: EXP_Processor_
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 30
+  - Index: 7
+    Item: Imperial_Glory
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Chrysalis
+      Amount: 30
+  - Index: 8
+    Item: Guardian_Claus
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Chrysalis
+      Amount: 30
+  - Index: 9
+    Item: Cons_Of_Earth_J
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Chrysalis
+      Amount: 30
+  - Index: 10
+    Item: Noblesse_oblige
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 30
+  - Index: 11
+    Item: Illegal_Tip
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+- Name: Payon Cave Outfitter
+  Map: pay_dun00
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 1_M_PAY_ELDER
+  Items:
+  - Index: 0
+    Item: Red_Cherry_Blossom
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Stem
+      Amount: 30
+  - Index: 1
+    Item: White_Tiger_Armor
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 30
+  - Index: 2
+    Item: Black_Musang_Hat
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Stem
+      Amount: 30
+  - Index: 3
+    Item: Mechanical_Plant_Hat
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 30
+  - Index: 4
+    Item: Floating_Ball
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 30
+  - Index: 5
+    Item: Protect_cloth
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Stem
+      Amount: 30
+  - Index: 6
+    Item: LittleGarden
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 30
+  - Index: 7
+    Item: Gardener_Shoes
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 30
+  - Index: 8
+    Item: Gardener_Shoes_
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 30
+  - Index: 9
+    Item: Vassalage_Necklace
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 30
+  - Index: 10
+    Item: Falconer_Flute_C
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 30
+  - Index: 11
+    Item: Fluffy_DandelionShoes_J
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Stem
+      Amount: 30
+- Name: Ant Hell Outfitter
+  Map: anthell01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_MOC_SOLDIER
+  Items:
+  - Index: 0
+    Item: Demon_Wing
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shell
+      Amount: 15
+  - Index: 1
+    Item: Yellow_Scarf
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Tooth_Of_Bat
+      Amount: 30
+  - Index: 2
+    Item: Entomologist_Mail
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shell
+      Amount: 15
+  - Index: 3
+    Item: 10_Type_Glasses
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Tooth_Of_Bat
+      Amount: 30
+  - Index: 4
+    Item: Maneater_Flower_Hairpin
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Tooth_Of_Bat
+      Amount: 30
+  - Index: 5
+    Item: Mechanic_Shoes_
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Tooth_Of_Bat
+      Amount: 30
+- Name: Byalan Island Outfitter
+  Map: iz_dun00
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_SEAMAN
+  Items:
+  - Index: 0
+    Item: CitrusRibbon
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 1
+    Item: Flow_Shoes
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 2
+    Item: Scaraba_High_Heels
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 3
+    Item: Gift_of_Panagia
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 4
+    Item: Diving_Goggles
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 5
+    Item: Ear_OF_Spirit
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 6
+    Item: Ear_OF_Abyss
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Heart_Of_Mermaid
+      Amount: 60
+  - Index: 7
+    Item: Magical_Cloth
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 8
+    Item: Oceanus_Blessing
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 9
+    Item: Luwmin_Ice
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 30
+  - Index: 10
+    Item: Leviathan_Orb
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+- Name: Sunken Ship Outfitter
+  Map: treasure01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4W_SAILOR
+  Items:
+  - Index: 0
+    Item: Shadow_Ring
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 60
+  - Index: 1
+    Item: Freyja_Crown_J
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Golden_Hair
+      Amount: 60
+  - Index: 2
+    Item: FlyingGalapago
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+  - Index: 3
+    Item: Angeling_KnitCap
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+  - Index: 4
+    Item: Faceworm_Egg_Shell
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Golden_Hair
+      Amount: 30
+  - Index: 5
+    Item: YDragon_SkyWing
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+  - Index: 6
+    Item: OpenAir_Headset
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 30
+  - Index: 7
+    Item: Royal_Mantle
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+  - Index: 8
+    Item: Scutum
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Golden_Hair
+      Amount: 30
+  - Index: 9
+    Item: Little_Abyss_Dragon
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 30
+  - Index: 10
+    Item: Einherial_Mantle
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 30
+- Name: Pyramid Outfitter
+  Map: moc_pryd01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 1_M_MOC_LORD
+  Items:
+  - Index: 0
+    Item: QueenAnzRevenge
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Rotten_Bandage
+      Amount: 60
+  - Index: 1
+    Item: Jasper_Crest
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Rotten_Bandage
+      Amount: 30
+  - Index: 2
+    Item: Toy_Syringe
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Rotten_Bandage
+      Amount: 30
+  - Index: 3
+    Item: PureWhite_Marching_Hat
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 30
+  - Index: 4
+    Item: Gravekeeper_Blinker
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 30
+  - Index: 5
+    Item: CatharinaPawnBrad60
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Rotten_Bandage
+      Amount: 30
+  - Index: 6
+    Item: Cutoff_Manteau
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Rotten_Bandage
+      Amount: 30
+  - Index: 7
+    Item: Medical_Cape
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Immortal_Heart
+      Amount: 30
+  - Index: 8
+    Item: Fallen_Angel_Shoes_
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Immortal_Heart
+      Amount: 30
+  - Index: 9
+    Item: Fluffy_Lovely_Fox
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 30
+  - Index: 10
+    Item: Old_Moroc_Acc
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Immortal_Heart
+      Amount: 30
+  - Index: 11
+    Item: Alice_Pillow_US
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Immortal_Heart
+      Amount: 30
+  - Index: 12
+    Item: Blessing_Of_Yggdrasil
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 30
+  - Index: 13
+    Item: Ring_of_SilverClaw
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Immortal_Heart
+      Amount: 30
+- Name: Sphinx Outfitter
+  Map: in_sphinx1
+  X: 290
+  Y: 9
+  Direction: South
+  Sprite: 4_M_DST_MASTER
+  Items:
+  - Index: 0
+    Item: GorgonCoronet
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Nose_Ring
+      Amount: 60
+  - Index: 1
+    Item: Niflheim_Bunny_Hat
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 2
+    Item: Boitata_Hat_J
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 3
+    Item: Drama_Clockwork
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 4
+    Item: White_Boys_Hat
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 5
+    Item: Aqua_Bunny_Band
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Nose_Ring
+      Amount: 30
+  - Index: 6
+    Item: Rainbow_Star
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 7
+    Item: Frozen_Land_Rose
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 8
+    Item: GodOfWinds_Fan
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shining_Scales
+      Amount: 30
+  - Index: 9
+    Item: Sting_Silk_Ribbon
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shining_Scales
+      Amount: 30
+  - Index: 10
+    Item: Tha_Maero_Mask_J
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shining_Scales
+      Amount: 30
+  - Index: 11
+    Item: VesperHeadGear
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Nose_Ring
+      Amount: 30
+  - Index: 12
+    Item: Wind_Dragon_Coat
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Nose_Ring
+      Amount: 30
+  - Index: 13
+    Item: Shoes_Of_Exorcism_
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shining_Scales
+      Amount: 30
+  - Index: 14
+    Item: DragonTrainer_Shoes_
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Nose_Ring
+      Amount: 30
+  - Index: 15
+    Item: Magical_Ring
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 16
+    Item: Mob_Scarf
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Nose_Ring
+      Amount: 30
+  - Index: 17
+    Item: Orcsuccessionhelm_TW
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shining_Scales
+      Amount: 30
+  - Index: 18
+    Item: Mask_Of_Orochimaru_C
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shining_Scales
+      Amount: 30
+  - Index: 19
+    Item: Curse_Eats_the_World
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+  - Index: 20
+    Item: ScarfOfHero_J
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Nose_Ring
+      Amount: 30
+  - Index: 21
+    Item: ICC_Ring_TH
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Shining_Scales
+      Amount: 30
+  - Index: 22
+    Item: NightW_Heart_US
+    Zeny: 1000000
+    RequiredItems:
+    - Index: 0
+      Item: Wing_Of_Red_Bat
+      Amount: 30
+- Name: Mjolnir Dead Pit Outfitter
+  Map: mjo_dun01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_EINMINER
+  Items:
+  - Index: 0
+    Item: Ribbon_Of_Life_J
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Rat_Tail
+      Amount: 60
+- Name: Einbroch Mine Dungeon Outfitter
+  Map: ein_dun01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_EINCPTMINER
+  Items:
+  - Index: 0
+    Item: Exa_Goat_Cap
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Air_Pollutant
+      Amount: 60
+  - Index: 1
+    Item: Lord_of_Royals
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Long_Limb
+      Amount: 60
+  - Index: 2
+    Item: Paradise_Lost
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Air_Pollutant
+      Amount: 60
+- Name: Clock Tower Armory
+  Map: c_tower1
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_ALCHE_C
+  Items:
+  - Index: 0
+    Item: Save_The_King
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 100
+  - Index: 1
+    Item: Yoichi_Muffler
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 2
+    Item: Rainbow_Muffler_Jp
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 3
+    Item: Poison_Shoes
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 4
+    Item: Applause_Sandal_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 5
+    Item: Enforcer_Shoes
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 6
+    Item: Striking_Armguard
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 7
+    Item: Ancient_Prontera_US
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 8
+    Item: Sniping_Shoes_J
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 9
+    Item: Military_Boots_IL
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 10
+    Item: Chaser_Shoes_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 11
+    Item: Shoes_Of_Judex_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 12
+    Item: Arabian_Manteau
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 13
+    Item: Glotoneria
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 14
+    Item: Striking_Mikoshi
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 15
+    Item: Copy_Gram
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 16
+    Item: Rotten_Garden_knife
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 100
+  - Index: 17
+    Item: Rhongomyniad
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 18
+    Item: Triangle_Disaster
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 100
+  - Index: 19
+    Item: Drake_Coat
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 60
+  - Index: 20
+    Item: Commander_manteau_J
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 60
+  - Index: 21
+    Item: Booster_shoes
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 60
+  - Index: 22
+    Item: Tirnanog
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 60
+- Name: Clock Tower Relics
+  Map: c_tower1
+  X: 54
+  Y: 50
+  Direction: South
+  Sprite: 4_ALIZA
+  Items:
+  - Index: 0
+    Item: KarduiEar
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 1
+    Item: Astro_Circle
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 2
+    Item: Royalguard_Necklace
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 100
+  - Index: 3
+    Item: Striking_hat
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 4
+    Item: Heavenly_Order
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 5
+    Item: FortunetellinSealed
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 6
+    Item: Scarf_Of_Rebellion
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 7
+    Item: RingOfDevil
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 8
+    Item: StormStone
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 9
+    Item: Ring_Of_The_Abyss_King
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 10
+    Item: ChemicalGlove
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 11
+    Item: Ghost_Whisper
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 100
+  - Index: 12
+    Item: Wonder_Egg_Basket
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 13
+    Item: Phantom_Ear_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 14
+    Item: Sixth_Sense_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 15
+    Item: RingofVenus
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 16
+    Item: Ring_Of_Hunter
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 100
+  - Index: 17
+    Item: Ring_of_Pazuzu
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 18
+    Item: Traveler_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 19
+    Item: Cardinal_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 100
+  - Index: 20
+    Item: Dimension_L_Stone
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 100
+  - Index: 21
+    Item: Cylinder_Hairband
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 60
+  - Index: 22
+    Item: Marin_Pattern_Hat
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Orcish_Voucher
+      Amount: 60
+- Name: Glast Heim Armory
+  Map: gl_chyard
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_KY_KNT
+  Items:
+  - Index: 0
+    Item: Hollow_Shoes
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 100
+  - Index: 1
+    Item: Striking_Mail
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 100
+  - Index: 2
+    Item: Orc_Load_Mail_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 100
+  - Index: 3
+    Item: Screaming_Ghoost_Party
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 100
+  - Index: 4
+    Item: Shield_Of_Phoenix
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 100
+  - Index: 5
+    Item: Striking_Shoes
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 100
+  - Index: 6
+    Item: Storm_Muffler
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 100
+  - Index: 7
+    Item: Volcano_Knife
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 8
+    Item: EvilDragon_Armor
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 9
+    Item: WhiteknightArmor
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 10
+    Item: Bloody_Dress
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 11
+    Item: Skin_Of_Marraco
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 12
+    Item: Anony_Sm_Shoes
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 13
+    Item: FrontiaBoots
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 14
+    Item: Chic_Silent_Shoes
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 15
+    Item: Howling_Tiger_Pajama
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 16
+    Item: Illusion_Shield_A
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 17
+    Item: Illusion_Shield_B
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 60
+  - Index: 18
+    Item: Symbol_Of_Eden
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 60
+  - Index: 19
+    Item: Mesarthim
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 20
+    Item: Peep_Toe_Sandals
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 21
+    Item: Kshatra_Vairya
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 22
+    Item: Owl_Baron_Mantle
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 23
+    Item: Magma_Manteau
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 24
+    Item: Fafnir_Manteau
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 60
+  - Index: 25
+    Item: MD_Geffen_Cloth_JP
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 26
+    Item: Gandiva_Bow_US
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+- Name: Glast Heim Relics
+  Map: gl_chyard
+  X: 54
+  Y: 50
+  Direction: South
+  Sprite: 4_F_KHALITZBURG
+  Items:
+  - Index: 0
+    Item: Squirrel_Ear_Hat
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 100
+  - Index: 1
+    Item: Heaven_Cage
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 2
+    Item: Thornbush_Hairband
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 60
+  - Index: 3
+    Item: Red_Baby_Dragon
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 60
+  - Index: 4
+    Item: PoPe_Osuwari_Head
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 5
+    Item: Arquien's_Necklace
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 6
+    Item: Peco_Warrior_Hat_US
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 7
+    Item: Demons_Familiar_
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 8
+    Item: Guardian_Helm_
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 9
+    Item: Hairband_Of_Asmodeus_
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 10
+    Item: Sacred_Lapel
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 11
+    Item: Sanctus
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Decayed_Nail
+      Amount: 60
+  - Index: 12
+    Item: Mobile_Support_Systems
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 13
+    Item: Palace_Ring
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 14
+    Item: Copy_Book_Concen
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 15
+    Item: Time_Thief_Earring
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 16
+    Item: Majesty_of_Yggdrasil_
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Mushroom_Spore
+      Amount: 60
+  - Index: 17
+    Item: FiveProngedSeal_Array
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 18
+    Item: Techi_Cat_Fluffy_Socks
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+  - Index: 19
+    Item: White_Fox_Charm
+    Zeny: 5000000
+    RequiredItems:
+    - Index: 0
+      Item: Poison_Spore
+      Amount: 60
+- Name: Juperos Ruins Outfitter
+  Map: juperos_01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_LGTSCIENCE
+  Items:
+  - Index: 0
+    Item: Mamaragan
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Screw
+      Amount: 100
+  - Index: 1
+    Item: Phantom_Cap
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Broken_Steel_Piece
+      Amount: 100
+  - Index: 2
+    Item: Purple_Cat_Ears_Beret
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Mystery_Piece
+      Amount: 50
+  - Index: 3
+    Item: NostalgiaCherryBlossom
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Broken_Steel_Piece
+      Amount: 100
+  - Index: 4
+    Item: Rebel_Pocket_Watch
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Screw
+      Amount: 100
+  - Index: 5
+    Item: Purified_Pigeon_US
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Mystery_Piece
+      Amount: 50
+  - Index: 6
+    Item: Consecrate_F_Aureola
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Screw
+      Amount: 100
+  - Index: 7
+    Item: Supplement_Part_Wing
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Mystery_Piece
+      Amount: 50
+  - Index: 8
+    Item: Fluffy_Shark_Pajama
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Broken_Steel_Piece
+      Amount: 100
+  - Index: 9
+    Item: Prana_Boots
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Screw
+      Amount: 100
+  - Index: 10
+    Item: Mystical_Wing
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Mystery_Piece
+      Amount: 50
+  - Index: 11
+    Item: Geffenia_Magictool_Ice
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Broken_Steel_Piece
+      Amount: 100
+  - Index: 12
+    Item: Hight_TS_Scroll
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Screw
+      Amount: 100
+  - Index: 13
+    Item: Power_Machine_Arm
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Broken_Steel_Piece
+      Amount: 100
+  - Index: 14
+    Item: Space_shoes_JP
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Broken_Steel_Piece
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+- Name: Kiel Robot Factory Outfitter
+  Map: kh_dun01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_KHKIEL
+  Items:
+  - Index: 0
+    Item: lunar_eclipse_Armor_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Burnt_Parts
+      Amount: 50
+  - Index: 1
+    Item: Mountain_Helmet
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Brigan
+      Amount: 100
+  - Index: 2
+    Item: FullForce
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Burnt_Parts
+      Amount: 50
+  - Index: 3
+    Item: Faith_Of_Yggdrasil
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sturdy_Iron_Piece
+      Amount: 50
+  - Index: 4
+    Item: Sleep_RedSheep
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Burnt_Parts
+      Amount: 50
+  - Index: 5
+    Item: Book_of_Sorcery
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Burnt_Parts
+      Amount: 50
+  - Index: 6
+    Item: Ghost_Fire
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sturdy_Iron_Piece
+      Amount: 50
+  - Index: 7
+    Item: Elemental_Possession
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Burnt_Parts
+      Amount: 50
+  - Index: 8
+    Item: Loud_Park
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Brigan
+      Amount: 100
+  - Index: 9
+    Item: Bougainvillea
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Burnt_Parts
+      Amount: 50
+  - Index: 10
+    Item: Radiant_purify
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Brigan
+      Amount: 100
+  - Index: 11
+    Item: Ring_Of_Ceryneian
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Burnt_Parts
+      Amount: 50
+  - Index: 12
+    Item: Paracelsus_Glove
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Brigan
+      Amount: 100
+  - Index: 13
+    Item: Military_Glove
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sturdy_Iron_Piece
+      Amount: 50
+  - Index: 14
+    Item: Antique_Gatling_Gun
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Sturdy_Iron_Piece
+      Amount: 50
+- Name: Rachel Sanctuary Outfitter
+  Map: ra_san01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_RACHMAN1
+  Items:
+  - Index: 0
+    Item: Crown_Of_Saint_Jp
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Will_Of_Darkness
+      Amount: 50
+  - Index: 1
+    Item: Scientist_Mantle
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Starsand_Of_Witch
+      Amount: 100
+  - Index: 2
+    Item: Avoidance_Cape
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Will_Of_Darkness
+      Amount: 50
+  - Index: 3
+    Item: YinYang_Earring_Y
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Will_Of_Darkness
+      Amount: 50
+  - Index: 4
+    Item: Arbitrator_Shawl_US
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Bloody_Rune
+      Amount: 100
+  - Index: 5
+    Item: Day_of_the_Dead
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Bloody_Rune
+      Amount: 100
+  - Index: 6
+    Item: Divine_Phoenix
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Starsand_Of_Witch
+      Amount: 100
+  - Index: 7
+    Item: Skull_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Starsand_Of_Witch
+      Amount: 100
+  - Index: 8
+    Item: Ring_Of_Phoenix
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Bloody_Rune
+      Amount: 100
+  - Index: 9
+    Item: SkynetBlowRing
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Will_Of_Darkness
+      Amount: 50
+  - Index: 10
+    Item: Hero_Favor
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Bloody_Rune
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 11
+    Item: Establish
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Starsand_Of_Witch
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+- Name: Odin Temple Outfitter
+  Map: odin_tem01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_CRU_KNT
+  Items:
+  - Index: 0
+    Item: RuneHelm
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Rune_Of_Darkness
+      Amount: 50
+  - Index: 1
+    Item: Fairy_Of_Eden
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Rune_Of_Darkness
+      Amount: 50
+  - Index: 2
+    Item: Phantom_Ear
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Pointed_Scale
+      Amount: 33
+  - Index: 3
+    Item: Duelist_GoldCoin
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Pointed_Scale
+      Amount: 33
+- Name: Abyss Lake Dungeon Outfitter
+  Map: abyss_01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_DRAGONHAT
+  Items:
+  - Index: 0
+    Item: Cute_Frog_Raincoat
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 1
+    Item: Aramazd_revelation
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Coral_Reef
+      Amount: 100
+  - Index: 2
+    Item: Twinhead_dragon_Mail_J
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 100
+  - Index: 3
+    Item: Fafnir_Helm
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 4
+    Item: Chic_Peony
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 5
+    Item: Striking_hat_A
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Sticky_Mucus
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 6
+    Item: Glacies_Aranea
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 7
+    Item: Twinhead_dragon_Boots
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 8
+    Item: Into_The_Abyss
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tentacle
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+- Name: Thanatos Tower Armory
+  Map: tha_t01
+  X: 151
+  Y: 224
+  Direction: South
+  Sprite: 4_TOWER_01
+  Items:
+  - Index: 0
+    Item: Armor_of_White_Thread
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 1
+    Item: Triad_God_Mail_J_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 2
+    Item: Spiritual_Cloth
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 3
+    Item: Four_of_a_kind
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 4
+    Item: Amazing_Grace
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 5
+    Item: Striped_Holy_Robe
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 6
+    Item: Rune_Greave_JP
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 7
+    Item: Moaning_of_EvilSpirits
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 8
+    Item: End_of_the_World
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 9
+    Item: Fifth_Element
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 10
+    Item: KenZen_Ichinyo
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 11
+    Item: Baby_Boar_Bib
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 12
+    Item: Devil_Manteau_JP
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 13
+    Item: Avareco
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 14
+    Item: Magic_Compression
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 15
+    Item: Book_of_Thoth
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+- Name: Thanatos Tower Relics
+  Map: tha_t01
+  X: 153
+  Y: 224
+  Direction: South
+  Sprite: 4_TOWER_02
+  Items:
+  - Index: 0
+    Item: Themis_Helm
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 1
+    Item: Valkyrie_Drop
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 2
+    Item: Fenrir_Chain
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 3
+    Item: Victory_Ear_JP
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 4
+    Item: Legacy_of_Wise_One_J
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 5
+    Item: Ally_of_the_Demons
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 6
+    Item: Pope_Ribbon_R
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 7
+    Item: Pope_Ribbon_R_
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 8
+    Item: CharmOfAnywhere
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 9
+    Item: Devil_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 10
+    Item: Dark_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 11
+    Item: Themis_Balance
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 12
+    Item: Jasper_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 13
+    Item: RingOfAdoramus
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 14
+    Item: Metal_Pick
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 15
+    Item: Glittering_Cat_Choker
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Worn_Out_Page
+      Amount: 100
+  - Index: 16
+    Item: YSF01_Ring
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 17
+    Item: Ring_Of_Storm
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+  - Index: 18
+    Item: Elemental_Jewel
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Magic_Circle
+      Amount: 100
+  - Index: 19
+    Item: GokuiKaiden_Scroll
+    Zeny: 20000000
+    RequiredItems:
+    - Index: 0
+      Item: Underground_Key
+      Amount: 50
+- Name: Scaraba Hall Outfitter
+  Map: dic_dun01
+  X: 171
+  Y: 227
+  Direction: South
+  Sprite: 4_M_RASWORD
+  Items:
+  - Index: 0
+    Item: Scythe_Of_Ice_Flame
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Antler_Helm
+      Amount: 150
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+- Name: Thor Volcano Outfitter
+  Map: thor_v01
+  X: 171
+  Y: 169
+  Direction: South
+  Sprite: 4_M_RASWORD
+  Items:
+  - Index: 0
+    Item: Fafnir_Scale_J
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Burning_Heart
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 1
+    Item: Northern_Cross
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Burning_Heart
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 2
+    Item: Jejecap_JP
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Hot_Hair
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 3
+    Item: Wild_Beast
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 4
+    Item: Wildcat_Knit_Cap_W
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Hot_Hair
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 5
+    Item: Khalitzburg_KN_Helm_W
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 6
+    Item: Flash_of_Lightning
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 7
+    Item: StripedRibbonHat
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 8
+    Item: Altair_Hat
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Burning_Heart
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 9
+    Item: Awaking_Bloom
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Burning_Heart
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 10
+    Item: FullFaith_Crown_US
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 11
+    Item: Moroc_Slave_TW
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 12
+    Item: Imp_Powered_Suit
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 13
+    Item: Grace_of_Seth
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Burning_Heart
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 14
+    Item: Spenta_Armaiti
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Hot_Hair
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 15
+    Item: Hightech_Shield_US
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Hot_Hair
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 16
+    Item: Behemoth_Muffler
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Live_Coal
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 17
+    Item: ErymanthianSkin
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Hot_Hair
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 18
+    Item: Aegis_System
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Burning_Heart
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 19
+    Item: Magic_Sword_J
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Hot_Hair
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 20
+    Item: Military_Law_Book
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Burning_Heart
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+  - Index: 21
+    Item: Deus_Ex_Machina_JP
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Hot_Hair
+      Amount: 75
+    - Index: 1
+      Item: Bs_Making_S
+      Amount: 5
+- Name: Bio Laboratory Armory
+  Map: lhz_dun01
+  X: 52
+  Y: 50
+  Direction: South
+  Sprite: 4_M_SCIENCE
+  Items:
+  - Index: 0
+    Item: Authority_Sandals
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 1
+    Item: Jirant_Spear
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 2
+    Item: Paracelsus_Coat
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 3
+    Item: Dark_Triad
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 4
+    Item: Brilliant
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 5
+    Item: Assault_Suit
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 6
+    Item: Death_Bringer
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 7
+    Item: Platinum_Arbitrator
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 8
+    Item: Speculation
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 9
+    Item: Virtuous_Light_US
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 10
+    Item: Lycanthrope_US
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 11
+    Item: Santa_Suit_US
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 12
+    Item: Diabolic_Armor_US
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 13
+    Item: GEMS_DarkBlood
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 14
+    Item: Hermit_Shoes_US
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 15
+    Item: Kings_Double_Edge_A
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+- Name: Bio Laboratory Relics
+  Map: lhz_dun01
+  X: 54
+  Y: 50
+  Direction: South
+  Sprite: 4_F_SCIENCE
+  Items:
+  - Index: 0
+    Item: Garden_Of_Eden
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 1
+    Item: Injured_Eyepatch_JP_
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 2
+    Item: Runaway_Accelerator
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 3
+    Item: GatesofNetherworld
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 4
+    Item: Wolf_Officer_Hat
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 5
+    Item: Clockwise
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 6
+    Item: Squirrel_Ear_Hat_W
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 7
+    Item: Two_tone_Cap
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 8
+    Item: Inquisitor_Veil
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 9
+    Item: Wolf_Rayet
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 10
+    Item: Steamroller
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 11
+    Item: White_Fox_Bamboo_Hat
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 12
+    Item: Soul_Mastery_Crown
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 13
+    Item: Ring_Of_Nature
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 14
+    Item: Anulus_Ira
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 15
+    Item: Memento_Mori
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 16
+    Item: Amulet_of_GenesisStone
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Tube
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 17
+    Item: Chemical_R_Glove
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Jubilee
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5
+  - Index: 18
+    Item: Ring_of_Artemis
+    Zeny: 60000000
+    RequiredItems:
+    - Index: 0
+      Item: Old_Steel_Plate
+      Amount: 150
+    - Index: 1
+      Item: Old_Violet_Box
+      Amount: 5

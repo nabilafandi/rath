@@ -24,6 +24,7 @@
 ###########################################################################
 #  - Name               NPC name.
 #    Map                Map name. (Default: not on a map)
+#                       Barter NPCs with a map are listed to players who enter it.
 #    X                  Map x coordinate. (Default: 0)
 #    Y                  Map y coordinate. (Default: 0)
 #    Direction          Direction the NPC is looking. (Default: North)
@@ -53,3 +54,4 @@ Footer:
   - Path: npc/custom/barters.yml
   - Path: npc/custom/barters/barter_zeny.yml
   - Path: npc/custom/barters/shiningmoon.yml
+  - Path: npc/custom/barters/barter_ocp.yml

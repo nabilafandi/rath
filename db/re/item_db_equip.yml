@@ -185779,6 +185779,7 @@ Body:
     Locations:
       Head_Low: true
     ArmorLevel: 1
+    Slots: 1
     Script: |
       bonus bLongAtkRate,5;
   - Id: 420031

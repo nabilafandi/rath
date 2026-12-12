@@ -110,30 +110,30 @@ lhz_airport	mapflag	noteleport
 //============================================================
 // Novice Starter Zone
 //============================================================
-new_zone01	mapflag	noteleport
-new_zone02	mapflag	noteleport
-new_zone03	mapflag	noteleport
-new_zone04	mapflag	noteleport
-new_1-1	mapflag	noteleport
-new_1-2	mapflag	noteleport
-new_1-3	mapflag	noteleport
-new_1-4	mapflag	noteleport
-new_2-1	mapflag	noteleport
-new_2-2	mapflag	noteleport
-new_2-3	mapflag	noteleport
-new_2-4	mapflag	noteleport
-new_3-1	mapflag	noteleport
-new_3-2	mapflag	noteleport
-new_3-3	mapflag	noteleport
-new_3-4	mapflag	noteleport
-new_4-1	mapflag	noteleport
-new_4-2	mapflag	noteleport
-new_4-3	mapflag	noteleport
-new_4-4	mapflag	noteleport
-new_5-1	mapflag	noteleport
-new_5-2	mapflag	noteleport
-new_5-3	mapflag	noteleport
-new_5-4	mapflag	noteleport
+// new_zone01	mapflag	noteleport
+// new_zone02	mapflag	noteleport
+// new_zone03	mapflag	noteleport
+// new_zone04	mapflag	noteleport
+// new_1-1	mapflag	noteleport
+// new_1-2	mapflag	noteleport
+// new_1-3	mapflag	noteleport
+// new_1-4	mapflag	noteleport
+// new_2-1	mapflag	noteleport
+// new_2-2	mapflag	noteleport
+// new_2-3	mapflag	noteleport
+// new_2-4	mapflag	noteleport
+// new_3-1	mapflag	noteleport
+// new_3-2	mapflag	noteleport
+// new_3-3	mapflag	noteleport
+// new_3-4	mapflag	noteleport
+// new_4-1	mapflag	noteleport
+// new_4-2	mapflag	noteleport
+// new_4-3	mapflag	noteleport
+// new_4-4	mapflag	noteleport
+// new_5-1	mapflag	noteleport
+// new_5-2	mapflag	noteleport
+// new_5-3	mapflag	noteleport
+// new_5-4	mapflag	noteleport
 
 //============================================================
 // Job Quests
@@ -184,57 +184,57 @@ que_sign02	mapflag	noteleport
 //============================================================
 // WoE:FE Castles
 //============================================================
-aldeg_cas01	mapflag	noteleport
-aldeg_cas02	mapflag	noteleport
-aldeg_cas03	mapflag	noteleport
-aldeg_cas04	mapflag	noteleport
-aldeg_cas05	mapflag	noteleport
-gefg_cas01	mapflag	noteleport
-gefg_cas02	mapflag	noteleport
-gefg_cas03	mapflag	noteleport
-gefg_cas04	mapflag	noteleport
-gefg_cas05	mapflag	noteleport
-payg_cas01	mapflag	noteleport
-payg_cas02	mapflag	noteleport
-payg_cas03	mapflag	noteleport
-payg_cas04	mapflag	noteleport
-payg_cas05	mapflag	noteleport
-prtg_cas01	mapflag	noteleport
-prtg_cas02	mapflag	noteleport
-prtg_cas03	mapflag	noteleport
-prtg_cas04	mapflag	noteleport
-prtg_cas05	mapflag	noteleport
+// aldeg_cas01	mapflag	noteleport
+// aldeg_cas02	mapflag	noteleport
+// aldeg_cas03	mapflag	noteleport
+// aldeg_cas04	mapflag	noteleport
+// aldeg_cas05	mapflag	noteleport
+// gefg_cas01	mapflag	noteleport
+// gefg_cas02	mapflag	noteleport
+// gefg_cas03	mapflag	noteleport
+// gefg_cas04	mapflag	noteleport
+// gefg_cas05	mapflag	noteleport
+// payg_cas01	mapflag	noteleport
+// payg_cas02	mapflag	noteleport
+// payg_cas03	mapflag	noteleport
+// payg_cas04	mapflag	noteleport
+// payg_cas05	mapflag	noteleport
+// prtg_cas01	mapflag	noteleport
+// prtg_cas02	mapflag	noteleport
+// prtg_cas03	mapflag	noteleport
+// prtg_cas04	mapflag	noteleport
+// prtg_cas05	mapflag	noteleport
 
-//============================================================
-// WoE:SE Castles
-//============================================================
-schg_cas01	mapflag	noteleport
-schg_cas02	mapflag	noteleport
-schg_cas03	mapflag	noteleport
-schg_cas04	mapflag	noteleport
-schg_cas05	mapflag	noteleport
-arug_cas01	mapflag	noteleport
-arug_cas02	mapflag	noteleport
-arug_cas03	mapflag	noteleport
-arug_cas04	mapflag	noteleport
-arug_cas05	mapflag	noteleport
+// //============================================================
+// // WoE:SE Castles
+// //============================================================
+// schg_cas01	mapflag	noteleport
+// schg_cas02	mapflag	noteleport
+// schg_cas03	mapflag	noteleport
+// schg_cas04	mapflag	noteleport
+// schg_cas05	mapflag	noteleport
+// arug_cas01	mapflag	noteleport
+// arug_cas02	mapflag	noteleport
+// arug_cas03	mapflag	noteleport
+// arug_cas04	mapflag	noteleport
+// arug_cas05	mapflag	noteleport
 
-//============================================================
-// WoE:Novice Castles
-//============================================================
-nguild_alde	mapflag	noteleport
-nguild_gef	mapflag	noteleport
-nguild_pay	mapflag	noteleport
-nguild_prt	mapflag	noteleport
+// //============================================================
+// // WoE:Novice Castles
+// //============================================================
+// nguild_alde	mapflag	noteleport
+// nguild_gef	mapflag	noteleport
+// nguild_pay	mapflag	noteleport
+// nguild_prt	mapflag	noteleport
 
-//============================================================
-// GvG Arenas
-//============================================================
-guild_vs1	mapflag	noteleport
-guild_vs2	mapflag	noteleport
-guild_vs3	mapflag	noteleport
-guild_vs4	mapflag	noteleport
-guild_vs5	mapflag	noteleport
+// //============================================================
+// // GvG Arenas
+// //============================================================
+// guild_vs1	mapflag	noteleport
+// guild_vs2	mapflag	noteleport
+// guild_vs3	mapflag	noteleport
+// guild_vs4	mapflag	noteleport
+// guild_vs5	mapflag	noteleport
 
 //============================================================
 // Arenas
@@ -354,15 +354,15 @@ turbo_e_16	mapflag	noteleport
 //============================================================
 // Monster Races
 //============================================================
-p_track01	mapflag	noteleport
-p_track02	mapflag	noteleport
+// p_track01	mapflag	noteleport
+// p_track02	mapflag	noteleport
 
 //============================================================
 // Poring War
-//============================================================
-poring_w01	mapflag	noteleport
-poring_w02	mapflag	noteleport
-poring_w02	mapflag	monster_noteleport
+// //============================================================
+// poring_w01	mapflag	noteleport
+// poring_w02	mapflag	noteleport
+// poring_w02	mapflag	monster_noteleport
 
 //============================================================
 // Vision of Okolnir
@@ -416,14 +416,14 @@ e_tower	mapflag	noteleport
 //============================================================
 // Battlegrounds
 //============================================================
-bat_c01	mapflag	noteleport
-bat_c02	mapflag	noteleport
-bat_c03	mapflag	noteleport
-bat_room	mapflag	noteleport
-bat_b01	mapflag	noteleport
-bat_b02	mapflag	noteleport
-bat_a01	mapflag	noteleport
-bat_a02	mapflag	noteleport
+// bat_c01	mapflag	noteleport
+// bat_c02	mapflag	noteleport
+// bat_c03	mapflag	noteleport
+// bat_room	mapflag	noteleport
+// bat_b01	mapflag	noteleport
+// bat_b02	mapflag	noteleport
+// bat_a01	mapflag	noteleport
+// bat_a02	mapflag	noteleport
 
 //============================================================
 // Episode 13.2

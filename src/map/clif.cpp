@@ -11181,6 +11181,27 @@ void clif_parse_LoadEndAck(int32 fd,map_session_data *sd)
 	}
 #endif
 
+	if (sd->state.changemap) {
+		bool found = false;
+		char output[256];
+
+		for (const auto& pair : barter_db) {
+			const std::shared_ptr<s_npc_barter>& barter = pair.second;
+
+			if (barter->npcid == 0 || barter->m != sd->m)
+				continue;
+
+			if (!found) {
+				snprintf(output, sizeof(output), "Barter NPCs on %s:", map_getmapdata(sd->m)->name);
+				clif_displaymessage(sd->fd, output);
+				found = true;
+			}
+
+			snprintf(output, sizeof(output), " - %s (%hu, %hu)", barter->name.c_str(), barter->x, barter->y);
+			clif_displaymessage(sd->fd, output);
+		}
+	}
+
 	sd->state.connect_new = 0;
 	sd->state.changemap = false;
 }

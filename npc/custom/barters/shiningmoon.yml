@@ -306,6 +306,16 @@ Body:
                 - Index: 1
                   Item: Cobaltblue_Dyestuffs
                   Amount: 1
+          - Index: 5
+            Item: filir_hat
+            Zeny: 20000
+            RequiredItems:
+                - Index: 0
+                  Item: Sunglasses
+                  Amount: 1
+                - Index: 1
+                  Item: Cobaltblue_Dyestuffs
+                  Amount: 1
     - Name: Knight Commander
       Map: prontera
       X: 149
