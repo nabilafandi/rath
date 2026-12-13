@@ -8,17 +8,17 @@ OnInit:
 		14735, 1,  100,   // Costama_Egg22 (1%)
 		22827, 1,  100,   // Shadow Cube (1%)
 		12107, 1,  200,   // Wrapped Mask (2%)
-		6242, 1, 1500,   // HD Elunium (15%)
-		6241, 1, 1500;   // HD Oridecon (15%)
-		6240, 1, 1500;   // HD Oridecon (15%)
+		6242, 1, 1500,   // Midgard_Coin (15%)
+		6241, 1, 1500;   // HD Elunium (15%)
+		6240, 1, 750;   // HD Oridecon (7.5%)
 
 	// 2. MINI-BOSS / BOSS PROTOCOL (Non-MVP Bosses)
 	setarray .miniboss_drops[0],
 		14735, 1, 1000,   // Costama_Egg22 (10%)
 		22827, 1, 1000,   // Shadow Cube (10%)
 		12107, 1, 2000,   // Wrapped Mask (20%)
-		12920, 1, 1000,   // Enriched Elunium Box (10%)
-		12921, 1, 1000,   // Enriched Oridecon Box (10%)
+		12534, 1, 1000,   // Yggdrasil_Seed_Box (10%)
+		12535, 1, 1000,   // Iggdrasilberry_Box (10%)
 		12103, 3,  100;   // Bloody Branch x3 (1%)
 
 	// 3. MVP MONSTERS (MOB_MVPEXP > 0)
@@ -26,10 +26,11 @@ OnInit:
 		14735, 1, 1000,   // Costama_Egg22 (10%)
 		22827, 1, 1000,   // Shadow Cube (10%)
 		12107, 1, 2000,   // Wrapped Mask (20%)
-		12921, 1, 2000,   // Enriched Oridecon Box (20%)
+		12534, 1, 1000,   // Yggdrasil_Seed_Box (10%)
+		12535, 1, 2000,   // Iggdrasilberry_Box (20%)
 		12103, 3,  500,   // Bloody Branch x3 (5%)
-		25731, 1, 9800,   // Zelunium (98% - matches your original >1, change to 100 if you meant 1%)
-		25729, 1, 9800;   // Shadowdecon (98% - matches your original >1, change to 100 if you meant 1%)
+		25731, 1, 50,   // Zelunium (98% - matches your original >1, change to 100 if you meant 1%)
+		25729, 1, 50;   // Shadowdecon (98% - matches your original >1, change to 100 if you meant 1%)
 
 	// Optional: Excluded Monster IDs (e.g., Summoned plants, mushrooms, emperium)
 	setarray .blacklist[0], 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1288;

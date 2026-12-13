@@ -10906,30 +10906,14 @@ Body:
     AegisName: Yggdrasil_Seed_Box
     Name: Yggdrasil Seed Box
     Type: Usable
-    Trade:
-      NoDrop: true
-      NoTrade: true
-      NoSell: true
-      NoCart: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
     Script: |
-      getitem 608,30;
+      getitem 7619,10;
   - Id: 12535
     AegisName: Iggdrasilberry_Box
     Name: Iggdrasilberry Box
     Type: Usable
-    Trade:
-      NoDrop: true
-      NoTrade: true
-      NoSell: true
-      NoCart: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
     Script: |
-      getitem 607,15;
+      getitem 7620,10;
   - Id: 12536
     AegisName: NY_Rice_Cake_Soup
     Name: NY Rice Cake Soup
