@@ -44748,33 +44748,33 @@ Body:
     Name: Kettle Hat Box
     Type: Usable
     Buy: 20
-    Weight: 10
+    Weight: 1
     Script: |
-      getitem 5291,1;
+      getgroupitem(IG_COSTUME_MILE_PACK_26_1);
   - Id: 16710
     AegisName: FKettle_Hat_Box
     Name: Kettle Hat Box
     Type: Usable
     Buy: 20
-    Weight: 10
+    Weight: 1
     Script: |
-      getitem 5291,1;
+      getgroupitem(IG_COSTUME_MILE_PACK_26_2);
   - Id: 16711
     AegisName: Magic_Eyes_Box
     Name: Magic Eyes Box
     Type: Usable
     Buy: 20
-    Weight: 10
+    Weight: 1
     Script: |
-      getitem 5138,1;
+      getgroupitem(IG_COSTUME_MILE_PACK_26_3);
   - Id: 16712
     AegisName: FMagic_Eyes_Box
     Name: Magic Eyes Box
     Type: Usable
     Buy: 20
-    Weight: 10
+    Weight: 1
     Script: |
-      getitem 5138,1;
+      getgroupitem(IG_2020_REWARD_BOX);
   - Id: 16713
     AegisName: Propeller_Box
     Name: Mini Propeller Box
