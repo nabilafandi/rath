@@ -160,7 +160,7 @@ aldeba_in,223,167,3	script	Tzerero#sn	709,{
 				mes "Become a Level 10 Novice...";
 				close;
 			}
-			if (BaseLevel < 45) {
+			if (BaseLevel < 20) {
 				mes "[Tzerero]";
 				mes "Hmm...But do you truly";
 				mes "value the relaxed lifestyle";
@@ -170,7 +170,7 @@ aldeba_in,223,167,3	script	Tzerero#sn	709,{
 				next;
 				mes "[Tzerero]";
 				mes "Live life mundanely...";
-				mes "Become a Level 45 Novice...";
+				mes "Become a Level 20 Novice...";
 				mes "It will be then that you can join us...";
 				close;
 			}

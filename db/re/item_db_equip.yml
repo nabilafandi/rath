@@ -26391,6 +26391,16 @@ Body:
     View: 67
     Script: |
       bonus bAgi,3;
+      bonus bFlee,3;
+      .@r = getrefine();
+      if (.@r>=7) {
+         bonus bFlee,2;
+         bonus bAgi,2;
+      }
+      if (.@r>=9) {
+         bonus bCritical,10;
+         bonus bAspdRate,8;
+      }
   - Id: 2281
     AegisName: Phantom_Of_Opera
     Name: Opera Masque
@@ -33058,6 +33068,8 @@ Body:
       Garment: true
     ArmorLevel: 1
     Refineable: true
+    Script: |
+      bonus bAspd,1;
   - Id: 2585
     AegisName: Muffler_Of_Valor
     Name: Muffler Of Valor

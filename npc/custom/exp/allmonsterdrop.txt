@@ -9,7 +9,7 @@ OnInit:
 		22827, 1,  100,   // Shadow Cube (1%)
 		12107, 1,  200,   // Wrapped Mask (2%)
 		6242, 1, 1500,   // Midgard_Coin (15%)
-		6241, 1, 1500;   // HD Elunium (15%)
+		6241, 1, 1500,   // HD Elunium (15%)
 		6240, 1, 750;   // HD Oridecon (7.5%)
 
 	// 2. MINI-BOSS / BOSS PROTOCOL (Non-MVP Bosses)

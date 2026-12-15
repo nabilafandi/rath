@@ -2720,7 +2720,7 @@ Body:
   - Combos:
       - Combo:
           - Wanderer_Outer    # 2584
-          - Wanderer's_Sakkat    # 5579
+          - Sahkkat    # 5579
     Script: |
       .@r = getequiprefinerycnt(EQI_GARMENT);
       if (.@r >= 7) {
