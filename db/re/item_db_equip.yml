@@ -135522,7 +135522,7 @@ Body:
     Name: Mega Blitz Shadow Weapon
     Type: ShadowGear
     Locations:
-      Shadow_Weapon: true
+      Shadow_Armor: true
     Refineable: true
     Script: |
       .@r = getrefine();
@@ -135536,6 +135536,8 @@ Body:
          if (.@r>=9) {
             bonus bDelayrate,-2;
             if (.@r>=10) {
+               bonus bCritAtkRate,3;
+               bonus bCRate,3;
                bonus bPAtk,2;
                bonus bSMatk,2;
             }

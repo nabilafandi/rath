@@ -22990,8 +22990,8 @@ Body:
   - Combos:
       - Combo:
           - S_AutoSpell_Weapon    # 24725
-          - S_AutoSpell_Pendant    # 24726
-          - S_AutoSpell_Earring    # 24727
+          - S_M_AutoSpell_Pendant    # 24726
+          - S_M_AutoSpell_Earring    # 24727
     Script: |
       .@sum = getequiprefinerycnt(EQI_SHADOW_WEAPON)+getequiprefinerycnt(EQI_SHADOW_ACC_L)+getequiprefinerycnt(EQI_SHADOW_ACC_R);
       bonus bAtkRate,1;

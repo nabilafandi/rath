@@ -1149,27 +1149,27 @@ Body:
       - Mob: POPORING
         Rate: 1000000
       - Mob: PORING_
-        Rate: 200000
+        Rate: 2000000
       - Mob: MASTERING
-        Rate: 400000
+        Rate: 1000000
       - Mob: ANGELING
-        Rate: 200000
+        Rate: 1000000
       - Mob: DROPS
         Rate: 1000000
       - Mob: GHOSTRING
-        Rate: 200000
+        Rate: 1000000
       - Mob: MARIN
         Rate: 1000000
       - Mob: ARCHANGELING
-        Rate: 200000
+        Rate: 1000000
       - Mob: DEVILING
-        Rate: 200000
+        Rate: 1000000
       - Mob: METALING
         Rate: 1000000
       - Mob: STAPO
         Rate: 1000000
       - Mob: BOTARING
-        Rate: 400000
+        Rate: 2000000
   - Group: RED_POUCH_OF_SURPRISE
     Default: PORING
     Summon:
