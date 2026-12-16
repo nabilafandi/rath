@@ -1,0 +1,101 @@
+//===== rAthena Script =======================================
+//= Rental-to-Permanent Item Converter
+//===== Description: =========================================
+//= Scans inventory for timed/rented items (expire_time > 0)
+//= and converts the selected item into a permanent version
+//= for 250,000 Zeny while keeping refine, cards, and options.
+//============================================================
+
+prontera,155,185,4	script	Rental Unbinder	4_M_ALCHE_C,{
+	.@cost = 250000;
+
+	mes "[Rental Unbinder]";
+	mes "I can strip the expiration magic from any rented item in your bag and make it yours forever.";
+	mes "My fee is ^0000FF" + callfunc("F_InsertComma", .@cost) + " Zeny^000000 per item.";
+	next;
+
+	// Scan player's inventory for items with an expiration timestamp
+	getinventorylist;
+	.@found = 0;
+	.@menu$ = "";
+
+	for (.@i = 0; .@i < @inventorylist_count; .@i++) {
+		if (@inventorylist_expire[.@i] > 0) {
+			.@idx[.@found] = .@i;
+			.@refine_str$ = (@inventorylist_refine[.@i] > 0) ? "+" + @inventorylist_refine[.@i] + " " : "";
+			.@menu$ += .@refine_str$ + getitemname(@inventorylist_id[.@i]) + ":";
+			.@found++;
+		}
+	}
+
+	if (.@found == 0) {
+		mes "[Rental Unbinder]";
+		mes "You don't have any rented items in your inventory right now.";
+		mes "If you have one equipped, please unequip it first.";
+		close;
+	}
+
+	mes "[Rental Unbinder]";
+	mes "Which rented item would you like to make permanent?";
+	next;
+
+	.@sel = select(.@menu$ + "Cancel") - 1;
+	if (.@sel >= .@found) {
+		mes "[Rental Unbinder]";
+		mes "Come back anytime you want to keep a rental.";
+		close;
+	}
+
+	.@inv_i   = .@idx[.@sel];
+	.@id      = @inventorylist_id[.@inv_i];
+	.@amount  = @inventorylist_amount[.@inv_i];
+	.@refine  = @inventorylist_refine[.@inv_i];
+	.@attr    = @inventorylist_attribute[.@inv_i];
+	.@bound   = @inventorylist_bound[.@inv_i];
+	.@grade   = @inventorylist_enchantgrade[.@inv_i];
+	.@c0      = @inventorylist_card1[.@inv_i];
+	.@c1      = @inventorylist_card2[.@inv_i];
+	.@c2      = @inventorylist_card3[.@inv_i];
+	.@c3      = @inventorylist_card4[.@inv_i];
+
+	// Copy Random Options (for Renewal gears)
+	for (.@o = 0; .@o < MAX_ITEM_RDM_OPT; .@o++) {
+		.@opt_id[.@o]    = getd("@inventorylist_option_id" + (.@o + 1) + "[" + .@inv_i + "]");
+		.@opt_val[.@o]   = getd("@inventorylist_option_value" + (.@o + 1) + "[" + .@inv_i + "]");
+		.@opt_param[.@o] = getd("@inventorylist_option_parameter" + (.@o + 1) + "[" + .@inv_i + "]");
+	}
+
+	mes "[Rental Unbinder]";
+	mes "Item: ^0055FF" + ((.@refine > 0) ? "+" + .@refine + " " : "") + getitemname(.@id) + "^000000";
+	mes "Fee: ^FF0000" + callfunc("F_InsertComma", .@cost) + " Zeny^000000";
+	mes "Are you sure you want to make this item permanent?";
+	next;
+
+	if (select("Yes, make it permanent:No, never mind") == 2) {
+		mes "[Rental Unbinder]";
+		mes "Changed your mind? No problem.";
+		close;
+	}
+
+	if (Zeny < .@cost) {
+		mes "[Rental Unbinder]";
+		mes "You don't have enough Zeny. You need " + callfunc("F_InsertComma", .@cost) + " Zeny.";
+		close;
+	}
+
+	// Safety check: ensure the item hasn't expired while the dialog was open
+	if (countitem(.@id) < .@amount) {
+		mes "[Rental Unbinder]";
+		mes "It looks like that item already expired or left your inventory!";
+		close;
+	}
+
+	Zeny -= .@cost;
+	delitemidx .@inv_i, .@amount;
+	getitem3 .@id, .@amount, 1, .@refine, .@attr, .@c0, .@c1, .@c2, .@c3, .@opt_id, .@opt_val, .@opt_param, .@grade;
+
+	specialeffect2 EF_REFINEOK;
+	mes "[Rental Unbinder]";
+	mes "Done! The rental timer is completely gone—this item is now permanently yours.";
+	close;
+}
