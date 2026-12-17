@@ -5553,6 +5553,9 @@ void MobDatabase::loadingFinished() {
 				break;
 		}
 
+		if (status_has_mode(&mob->status, MD_MVP))
+			mob->status.mode = static_cast<e_mode>(mob->status.mode & ~(MD_STATUSIMMUNE | MD_KNOCKBACKIMMUNE));
+
 		if (battle_config.view_range_rate != 100)
 			mob->range2 = max(1, mob->range2 * battle_config.view_range_rate / 100);
 

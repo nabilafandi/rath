@@ -1759,7 +1759,12 @@ ACMD_FUNC(joblevelup)
 		if ((uint32)level > pc_maxjoblv(sd) || (uint32)level > pc_maxjoblv(sd) - sd->status.job_level) // fix positive overflow
 			level = pc_maxjoblv(sd) - sd->status.job_level;
 		sd->status.job_level += (uint32)level;
-		sd->status.skill_point += level;
+		sd->status.skill_point += level * (
+			(
+				sd->status.class_ == JOB_SUPER_NOVICE ||
+				sd->status.class_ == JOB_SUPER_NOVICE_E
+			) ? 3 : 1
+		);
 		clif_misceffect(*sd, NOTIFYEFFECT_JOB_LEVEL_UP);
 		for (uint32 i = sd->status.job_level - level; i <= sd->status.job_level; i++)
 			achievement_update_objective(sd, AG_GOAL_LEVEL, 1, i);
@@ -1773,12 +1778,18 @@ ACMD_FUNC(joblevelup)
 		if ((uint32)level >= sd->status.job_level) // fix negative overflow
 			level = sd->status.job_level-1;
 		sd->status.job_level -= (uint32)level;
-		if (sd->status.skill_point < level)
+		uint32 skill_point_cost = (uint32)level * (
+			(
+				sd->status.class_ == JOB_SUPER_NOVICE ||
+				sd->status.class_ == JOB_SUPER_NOVICE_E
+			) ? 3 : 1
+		);
+		if (sd->status.skill_point < skill_point_cost)
 			pc_resetskill(sd,0);	//Reset skills since we need to subtract more points.
-		if (sd->status.skill_point < level)
+		if (sd->status.skill_point < skill_point_cost)
 			sd->status.skill_point = 0;
 		else
-			sd->status.skill_point -= level;
+			sd->status.skill_point -= skill_point_cost;
 		clif_displaymessage(fd, msg_txt(sd,25)); // Job level lowered.
 		level *=-1;
 	}

@@ -161,6 +161,8 @@ Aegis/rA
 04: 0xC000000 (battlefield class, immune to status changes, completely ignores all skills)
 05: 0x1000000 (event class, ignores all drop rate adjustments)
 
+rAthena clears status and knockback immunity from MVPs after applying class modes.
+
 - Note that the detector bit for Insect/Demon monsters need to be added
   independently.
 

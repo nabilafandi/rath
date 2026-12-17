@@ -1915,6 +1915,8 @@ Body:
     Range: -9
     Hit: Multi_Hit
     HitCount: 2
+    DamageFlags:
+      Critical: true
     Element: Weapon
     CopyFlags:
       Skill:

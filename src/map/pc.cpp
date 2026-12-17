@@ -8332,7 +8332,10 @@ int32 pc_checkjoblevelup(map_session_data *sd)
 			sd->status.job_exp = next-1;
 
 		sd->status.job_level ++;
-		sd->status.skill_point ++;
+		sd->status.skill_point += (
+			sd->status.class_ == JOB_SUPER_NOVICE ||
+			sd->status.class_ == JOB_SUPER_NOVICE_E
+		) ? 3 : 1;
 
 		if( pc_is_maxjoblv(sd) ){
 			sd->status.job_exp = u64min(sd->status.job_exp,MAX_LEVEL_JOB_EXP);
@@ -10439,7 +10442,12 @@ bool pc_setparam(map_session_data *sd,int64 type,int64 val_tmp)
 	case SP_JOBLEVEL:
 		if (val >= sd->status.job_level) {
 			if (val > pc_maxjoblv(sd)) val = pc_maxjoblv(sd);
-			sd->status.skill_point += val - sd->status.job_level;
+			sd->status.skill_point += (val - sd->status.job_level) * (
+				(
+					sd->status.class_ == JOB_SUPER_NOVICE ||
+					sd->status.class_ == JOB_SUPER_NOVICE_E
+				) ? 3 : 1
+			);
 			clif_updatestatus(*sd, SP_SKILLPOINT);
 		}
 		sd->status.job_level = val;
