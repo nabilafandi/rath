@@ -296,7 +296,7 @@ std::unique_ptr<const SkillImpl> SkillFactorySwordman::create(const e_skill skil
 		case SM_BASH:
 			return std::make_unique<SkillBash>();
 		case SM_ENDURE:
-			return std::make_unique<StatusSkillImpl>(skill_id);
+			return std::make_unique<StatusSkillImpl>(skill_id, false, true);
 		case SM_MAGNUM:
 			return std::make_unique<SkillMagnumBreak>();
 		case SM_PROVOKE:

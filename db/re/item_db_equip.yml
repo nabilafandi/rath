@@ -69821,10 +69821,6 @@ Body:
       Blacksmith: true
       Assassin: true
       Rogue: true
-    Classes:
-      Upper: true
-      All_Third: true
-      Fourth: true
     Locations:
       Armor: true
     ArmorLevel: 1

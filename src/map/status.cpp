@@ -10209,19 +10209,20 @@ TIMER_FUNC(status_change_start_timer) {
 	return 0;
 }
 
-static t_tick status_get_acolyte_skill_duration(const block_list* src, t_tick duration) {
+static t_tick status_get_skill_duration(const block_list* src, t_tick duration) {
 	const map_session_data* sd = BL_CAST(BL_PC, src);
 
 	if (sd == nullptr)
 		return duration;
 
 	const uint64 job = sd->class_ & MAPID_SECONDMASK;
-	if (job != MAPID_ACOLYTE && job != MAPID_PRIEST)
-		return duration;
+	const status_data* status = status_get_status_data(*src);
+	int32 stat_value;
 
 	switch (battle_getcurrentskill(src)) {
 		case AL_ANGELUS:
 		case AL_BLESSING:
+		case AL_DECAGI:
 		case AL_INCAGI:
 		case PR_ASPERSIO:
 		case PR_BENEDICTIO:
@@ -10239,6 +10240,36 @@ static t_tick status_get_acolyte_skill_duration(const block_list* src, t_tick du
 		case AB_PRAEFATIO:
 		case AB_RENOVATIO:
 		case AB_SECRAMENT:
+			if (job != MAPID_ACOLYTE && job != MAPID_PRIEST)
+				return duration;
+			stat_value = status->int_;
+			break;
+		case AL_PNEUMA:
+		case MG_SAFETYWALL:
+		case SL_ALCHEMIST:
+		case SL_ASSASIN:
+		case SL_BARDDANCER:
+		case SL_BLACKSMITH:
+		case SL_CRUSADER:
+		case SL_KNIGHT:
+		case SL_MONK:
+		case SL_PRIEST:
+		case SL_ROGUE:
+		case SL_SAGE:
+		case SL_SOULLINKER:
+		case SL_STAR:
+		case SL_SUPERNOVICE:
+		case SL_WIZARD:
+			stat_value = status->int_;
+			break;
+		case SM_ENDURE:
+		case SM_MAGNUM:
+			stat_value = status->str;
+			break;
+		case AC_CONCENTRATION:
+		case SN_SIGHT:
+		case SN_WINDWALK:
+			stat_value = status->luk;
 			break;
 		default:
 			return duration;
@@ -10247,8 +10278,7 @@ static t_tick status_get_acolyte_skill_duration(const block_list* src, t_tick du
 	if (duration <= 0 || duration == INFINITE_TICK)
 		return duration;
 
-	const status_data* status = status_get_status_data(*src);
-	return static_cast<t_tick>(static_cast<int64>(duration) * (100 + 7LL * status->int_) / 100);
+	return static_cast<t_tick>(static_cast<int64>(duration) * (100 + 7LL * stat_value) / 100);
 }
 
 /**
@@ -10296,7 +10326,7 @@ bool status_change_start(block_list* src, block_list* bl, sc_type type, int32 ra
 	if (sc->getSCE(SC_GRAVITYCONTROL))
 		return false; // !TODO: Confirm what statuses/conditions (if not all) are blocked.
 
-	duration = status_get_acolyte_skill_duration(src, duration);
+	duration = status_get_skill_duration(src, duration);
 
 	// Uncomment to prevent status adding hp to gvg mob (like bloodylust=hp*3 etc...
 //	if (bl->type == BL_MOB)

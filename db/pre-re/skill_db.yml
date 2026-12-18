@@ -353,8 +353,10 @@ Body:
     TargetType: Self
     DamageFlags:
       NoDamage: true
+      Splash: true
     Hit: Single
     HitCount: 1
+    SplashArea: 3
     Duration1:
       - Level: 1
         Time: 10000
@@ -10248,8 +10250,10 @@ Body:
     TargetType: Self
     DamageFlags:
       NoDamage: true
+      Splash: true
     Hit: Single
     HitCount: 1
+    SplashArea: 3
     Duration1: 30000
     Requires:
       SpCost:

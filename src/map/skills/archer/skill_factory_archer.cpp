@@ -295,7 +295,7 @@ std::unique_ptr<const SkillImpl> SkillFactoryArcher::create(const e_skill skill_
 		case SN_SHARPSHOOTING:
 			return std::make_unique<SkillFocusedArrowStrike>();
 		case SN_SIGHT:
-			return std::make_unique<StatusSkillImpl>(skill_id);
+			return std::make_unique<StatusSkillImpl>(skill_id, false, true);
 		case SN_WINDWALK:
 			return std::make_unique<SkillWindWalker>();
 		case TR_AIN_RHAPSODY:

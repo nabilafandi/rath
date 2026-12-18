@@ -4,6 +4,8 @@
 #include "skill_impl.hpp"
 
 #include "map/clif.hpp"
+#include "map/party.hpp"
+#include "map/pc.hpp"
 #include "map/status.hpp"
 
 SkillImpl::SkillImpl(e_skill skill_id){
@@ -50,12 +52,20 @@ void SkillImpl::modifyElement(const Damage&, const block_list&, const block_list
 	// no-op
 }
 
-StatusSkillImpl::StatusSkillImpl(e_skill skillId, bool end_if_running) : SkillImpl(skillId) {
+StatusSkillImpl::StatusSkillImpl(e_skill skillId, bool end_if_running, bool party_area) : SkillImpl(skillId) {
 	this->end_if_running = end_if_running;
+	this->party_area = party_area;
 };
 
 void StatusSkillImpl::castendNoDamageId(block_list *src, block_list *target, uint16 skill_lv, t_tick tick, int32& flag) const
 {
+	map_session_data* sd = BL_CAST(BL_PC, src);
+
+	if (this->party_area && sd != nullptr && sd->status.party_id != 0 && !(flag & 1)) {
+		party_foreachsamemap(skill_area_sub, sd, skill_get_splash(getSkillId(), skill_lv), src, getSkillId(), skill_lv, tick, flag | BCT_PARTY | 1, skill_castend_nodamage_id);
+		return;
+	}
+
 	sc_type type = skill_get_sc(getSkillId());
 
 	if (type == SC_NONE) {

@@ -287,6 +287,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 15
             Bonus: 3600
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -303,6 +304,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 16
             Bonus: 4000
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -320,6 +322,7 @@ Body:
           - Level: 17
             Bonus: 4500
             BroadcastSuccess: true
+            BlacksmithBlessingAmount: 1
             BroadcastFailure: true
             Chances:
               - Type: Normal
@@ -335,6 +338,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 18
             Bonus: 5000
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -350,6 +354,7 @@ Body:
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 19
+            BlacksmithBlessingAmount: 1
             Bonus: 5500
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -366,6 +371,7 @@ Body:
                 Material: HD_Elunium
                 DowngradeAmount: 1
           - Level: 20
+            BlacksmithBlessingAmount: 1
             Bonus: 6000
             BroadcastSuccess: true
             BroadcastFailure: true

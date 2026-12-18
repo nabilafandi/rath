@@ -43090,7 +43090,7 @@ Body:
     Type: Card
     SubType: Enchant
     Script: |
-      bonus bAgi,3;
+      bonus bAgi,6;
       bonus bLuk,-3;
   - Id: 29023
     AegisName: AGI3STR
@@ -43098,7 +43098,7 @@ Body:
     Type: Card
     SubType: Enchant
     Script: |
-      bonus bAgi,3;
+      bonus bAgi,6;
       bonus bStr,-3;
   - Id: 29024
     AegisName: LUK3STR
