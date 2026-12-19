@@ -1,4 +1,4 @@
-izlude,123,149,4	script	VIPStorage	113,{
+izlude,117,158,4	script	VIPStorage	2_POSTBOX,{
 		openstorage2 1,STOR_MODE_GET|STOR_MODE_PUT;
 	}
 

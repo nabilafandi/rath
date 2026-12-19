@@ -14546,19 +14546,13 @@ Body:
       Acolyte: true
       Monk: true
       Priest: true
+      Novice: true
+      SuperNovice: true
     Locations:
       Right_Hand: true
     WeaponLevel: 3
     EquipLevelMin: 1
-    Trade:
-      NoDrop: true
-      NoTrade: true
-      NoSell: true
-      NoCart: true
-      NoStorage: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
+    Refineable: true
     Script: |
       bonus bAtkEle,Ele_Holy;
       bonus bHealPower,18;
@@ -111196,14 +111190,6 @@ Body:
       Costume_Garment: true
     ArmorLevel: 1
     View: 198
-    Trade:
-      NoDrop: true
-      NoTrade: true
-      NoSell: true
-      NoCart: true
-      NoGuildStorage: true
-      NoMail: true
-      NoAuction: true
     Script: |
       hateffect HAT_EF_C_ROS2023_CAPE_2,true;
     UnEquipScript: |

@@ -1,0 +1,35 @@
+prontera,199,162,4	script	resetta	4_M_SIT_NOVICE,{
+	mes "[Resetta]";
+	mes "What would you like to reset?";
+	next;
+
+	switch (select("Reset Skills (1 Neuralizer):Reset Stats (1 Premium Reset Stone):Cancel")) {
+	case 1:
+		if (countitem(12213) < 1) {
+			mes "[Resetta]";
+			mes "You need a Neuralizer to reset your skills.";
+			close;
+		}
+		delitem 12213,1;
+		sc_end_class;
+		ResetSkill;
+		mes "[Resetta]";
+		mes "Your skills have been reset.";
+		close;
+
+	case 2:
+		if (countitem(6320) < 1) {
+			mes "[Resetta]";
+			mes "You need a Premium Reset Stone to reset your stats.";
+			close;
+		}
+		delitem 6320,1;
+		ResetStatus;
+		mes "[Resetta]";
+		mes "Your stats have been reset.";
+		close;
+
+	default:
+		close;
+	}
+}

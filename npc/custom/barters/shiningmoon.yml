@@ -137,8 +137,8 @@ Body:
                   Amount: 2
     - Name: Stylist Mireille
       Map: izlude
-      X: 122
-      Y: 114
+      X: 106
+      Y: 120
       Direction: SouthEast
       Sprite: 4_F_ANNIVERSARY
       Items:
@@ -164,8 +164,8 @@ Body:
                   Amount: 5
     - Name: Fisherman Jack
       Map: izlude
-      X: 125
-      Y: 114
+      X: 108
+      Y: 120
       Direction: South
       Sprite: 4_M_BRZ_INDIAN
       Items:
@@ -191,8 +191,8 @@ Body:
                   Amount: 10
     - Name: Elder Thalric
       Map: izlude
-      X: 128
-      Y: 114
+      X: 110
+      Y: 120
       Direction: South
       Sprite: 4_F_BRZ_INDOLD
       Items:
@@ -251,8 +251,8 @@ Body:
                   Amount: 10
     - Name: Tailor Genevieve
       Map: prontera
-      X: 146
-      Y: 173
+      X: 188
+      Y: 153
       Direction: SouthEast
       Sprite: 4_ELEPHANT
       Items:
@@ -318,8 +318,8 @@ Body:
                   Amount: 1
     - Name: Knight Commander
       Map: prontera
-      X: 149
-      Y: 173
+      X: 190
+      Y: 153
       Direction: SouthEast
       Sprite: 4_M_KY_KIYOM
       Items:
@@ -522,8 +522,8 @@ Body:
                   Amount: 2
     - Name: Royal Mage Sarah
       Map: prontera
-      X: 152
-      Y: 173
+      X: 192
+      Y: 153
       Direction: South
       Sprite: 4_F_FAIRY1
       Items:

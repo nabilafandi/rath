@@ -487,7 +487,7 @@ Body:
                   Amount: 10
     - Name: Rogue Isabella
       Map: izlude
-      X: 134
+      X: 112
       Y: 120
       Direction: SouthEast
       Sprite: 4_F_JP_CYNTHIA
@@ -893,8 +893,8 @@ Body:
                   Amount: 15
     - Name: Alchemist Paracels
       Map: prontera
-      X: 156
-      Y: 183
+      X: 192
+      Y: 170
       Direction: SouthEast
       Sprite: 4_M_POORSCHOLAR
       Items:
@@ -1047,8 +1047,8 @@ Body:
                   Amount: 1
     - Name: Alchemist Faust
       Map: prontera
-      X: 159
-      Y: 183
+      X: 195
+      Y: 170
       Direction: SouthWest
       Sprite: 4_F_CHILD
       Items:
@@ -1075,8 +1075,8 @@ Body:
                   Amount: 25
     - Name: Sage Thales
       Map: prontera
-      X: 162
-      Y: 183
+      X: 196
+      Y: 170
       Direction: SouthEast
       Sprite: 4_F_CHNDOCTOR
       Items:
@@ -1089,8 +1089,8 @@ Body:
                   Amount: 50
     - Name: Alchemist Galen
       Map: prontera
-      X: 165
-      Y: 183
+      X: 199
+      Y: 170
       Direction: SouthEast
       Sprite: 4_M_SE_STAR
       Items:
@@ -1110,7 +1110,7 @@ Body:
                   Amount: 25
     - Name: Sister Seraphina
       Map: prontera
-      X: 168
+      X: 202
       Y: 183
       Direction: East
       Sprite: 4_F_SLOPPY_WOMAN

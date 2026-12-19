@@ -4,8 +4,8 @@ Header:
 Body:
 - Name: OCP Supply Quartermaster
   Map: izlude
-  X: 132
-  Y: 148
+  X: 103
+  Y: 120
   Direction: SouthEast
   Sprite: 4_M_ALCHE_A
   Items:

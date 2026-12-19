@@ -18,7 +18,7 @@
 //= http://irowiki.org/wiki/God_Items_Quest_3
 //============================================================ 
 
-prontera,147,171,5	script	Lenneth	811,{
+prontera,183,160,5	script	Lenneth	811,{
 	mes "[Lenneth]";
 	mes "I come from Valhalla to aid you.";
 	mes "I can transmute for you many of the Valhallen items,";

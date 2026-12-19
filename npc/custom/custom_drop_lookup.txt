@@ -1,4 +1,4 @@
-prontera,150,185,4	script	Custom Drop Index	4_M_SAGE_C,{
+prontera,139,172,4	script	Custom Drop Index	4_M_SAGE_C,{
 	callsub L_MainMenu;
 	end;
 

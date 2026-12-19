@@ -2993,6 +2993,21 @@ REFINE_MATERIAL_ID     - Material Item ID
 This function will return -1 on failure. The function fails if the cost type
 is invalid or if there is no item in the equipment slot.
 
+*getinventoryrefinechance(<inventory index>,<type>{,<refine level>})
+
+Returns the refine success chance (0-100) for an unequipped item in the
+inventory. If <refine level> is specified, it returns the chance for the
+attempt that would produce that refine level; otherwise it returns the chance
+for the item's next refine attempt. Returns -1 if the item or refine level is
+invalid or no matching cost exists.
+
+*getinventoryrefinecost(<inventory index>,<type>,<information>{,<refine level>})
+
+Returns the refine cost for an unequipped item in the inventory. It accepts
+the same cost types and information values as 'getequiprefinecost'. If
+<refine level> is specified, the cost is returned for the attempt that would
+produce that refine level. Returns -1 if no matching refine cost exists.
+
 ---------------------------------------
 
 *getareadropitem("<map name>",<x1>,<y1>,<x2>,<y2>,<item>)
@@ -5790,6 +5805,19 @@ This command will fail to refine an item in the specified equipment slot of the
 invoking character. The item will be destroyed. This will also display a 'refine
 failure' effect on the character and put appropriate messages into their chat
 window.
+
+*refineinventoryitem <inventory index>,<type>
+
+Attempts to refine one unequipped, identified, unbroken, non-rental equipment
+item at the specified inventory index. The item must have an amount of 1.
+The selected cost type determines the chance, material, Zeny cost, break rate,
+and downgrade amount from the refine database. The material and Zeny are
+consumed for each attempt.
+
+Returns 1 on success, 0 on refine failure, -1 if the item cannot be refined,
+or -2 if the required material or Zeny is unavailable.
+
+Use 'getinventorylist' to obtain an inventory index. Equipped items are rejected.
 
 ---------------------------------------
 

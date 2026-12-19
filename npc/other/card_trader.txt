@@ -22,8 +22,29 @@ izlude,117,126,0	script	Putty	4_F_01,{
 	mes "Hi, "+strcharinfo(0)+"!";
 	mes "What can I do for you?";
 	next;
-	switch(select(" > Information: > Trade in cards: > Point shop (^0055FF"+getd(.Points$)+"^000000): > Leave")) {
+	switch(select("> Trade in cards: > Point shop (^0055FF"+getd(.Points$)+"^000000):> Information:  > Leave")) {
+
 	case 1:
+		mes "[Card Trader]";
+		mes "Select the cards you";
+		mes "want to trade in.";
+		if (.Level) {
+			mes " ";
+			mes "They must be dropped";
+			mes "by monsters of level";
+			mes .Level+" and above.";
+		}
+		deletearray @sold_nameid[0],getarraysize(@sold_nameid);
+		callshop "card_shop",2;
+		npcshopattach "card_shop";
+		end;
+	case 2:
+		mes "[Card Trader]";
+		mes "You have ^0055FF"+getd(.Points$)+"^000000 Point"+((getd(.Points$) == 1)?".":"s.");
+		callshop "card_shop",1;
+		npcshopattach "card_shop";
+		end;
+	case 3:
 		mes "[Card Trader]";
 		mes "Do you find that you've got";
 		mes "useless cards lying around?";
@@ -38,26 +59,6 @@ izlude,117,126,0	script	Putty	4_F_01,{
 		mes "for items later on.";
 		mes "How does that sound?";
 		close;
-	case 2:
-		mes "[Card Trader]";
-		mes "Select the cards you";
-		mes "want to trade in.";
-		if (.Level) {
-			mes " ";
-			mes "They must be dropped";
-			mes "by monsters of level";
-			mes .Level+" and above.";
-		}
-		deletearray @sold_nameid[0],getarraysize(@sold_nameid);
-		callshop "card_shop",2;
-		npcshopattach "card_shop";
-		end;
-	case 3:
-		mes "[Card Trader]";
-		mes "You have ^0055FF"+getd(.Points$)+"^000000 Point"+((getd(.Points$) == 1)?".":"s.");
-		callshop "card_shop",1;
-		npcshopattach "card_shop";
-		end;
 	case 4:
 		mes "[Card Trader]";
 		mes "*yawn*";

@@ -6,7 +6,7 @@
 //= for 250,000 Zeny while keeping refine, cards, and options.
 //============================================================
 
-prontera,155,185,4	script	Rental Unbinder	4_M_ALCHE_C,{
+prontera,142,172,4	script	Rental Unbinder	4_M_ALCHE_C,{
 	.@cost = 250000;
 
 	mes "[Rental Unbinder]";

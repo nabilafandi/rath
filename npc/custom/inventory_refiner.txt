@@ -1,0 +1,134 @@
+prontera,159,187,4	script	Inventory Refiner	4_M_BLACKSMITH,{
+	mes "[Inventory Refiner]";
+	mes "I can refine unequipped equipment in your inventory using the normal refine rates and materials.";
+	next;
+
+	.@mode = select("Refine to the safe limit:Choose a custom refine level:Cancel");
+	if (.@mode == 3)
+		close;
+
+	if (.@mode == 2) {
+		mes "[Inventory Refiner]";
+		mes "What refine level should I aim for? Items that cannot reach that level will be skipped.";
+		input .@target, 1, MAX_REFINE;
+	}
+
+	getinventorylist;
+	.@count = 0;
+	.@risk = 0;
+
+	for (.@i = 0; .@i < @inventorylist_count; ++.@i) {
+		if (@inventorylist_equip[.@i] != 0 || @inventorylist_expire[.@i] > 0 || @inventorylist_favorite[.@i] || @inventorylist_amount[.@i] != 1)
+			continue;
+
+		.@type = getiteminfo(@inventorylist_id[.@i], ITEMINFO_TYPE);
+		if (.@type != IT_WEAPON && .@type != IT_ARMOR && .@type != IT_SHADOWGEAR)
+			continue;
+
+		.@index = @inventorylist_idx[.@i];
+		.@refine = @inventorylist_refine[.@i];
+		.@max = .@refine;
+		.@safe = .@refine;
+		.@safe_open = 1;
+
+		for (.@level = .@refine + 1; .@level <= MAX_REFINE; ++.@level) {
+			.@chance = getinventoryrefinechance(.@index, REFINE_COST_NORMAL, .@level);
+			if (.@chance < 0)
+				break;
+
+			.@max = .@level;
+			if (.@safe_open) {
+				if (.@chance >= 100)
+					.@safe = .@level;
+				else
+					.@safe_open = 0;
+			}
+		}
+
+		if (.@mode == 1)
+			.@item_target = .@safe;
+		else
+			.@item_target = .@target;
+
+		if (.@item_target <= .@refine || .@item_target > .@max)
+			continue;
+
+		if (.@mode == 2) {
+			for (.@level = .@refine + 1; .@level <= .@item_target; ++.@level) {
+				if (getinventoryrefinechance(.@index, REFINE_COST_NORMAL, .@level) < 100) {
+					.@risk = 1;
+					break;
+				}
+			}
+		}
+
+		.@indices[.@count] = .@index;
+		.@targets[.@count] = .@item_target;
+		.@count++;
+	}
+
+	if (.@count == 0) {
+		mes "[Inventory Refiner]";
+		mes "I couldn't find any unequipped inventory equipment that can be refined to that level.";
+		close;
+	}
+
+	mes "[Inventory Refiner]";
+	mes "I found " + .@count + " unequipped item(s) to refine.";
+	mes "I will use the normal refine materials and Zeny costs.";
+	if (.@risk)
+		mes "^FF0000Refining may fail, downgrade, or destroy an item.^000000";
+	mes "Do you want me to continue?";
+	next;
+	if (select("Refine:Cancel") == 2)
+		close;
+
+	.@success = 0;
+	.@failed = 0;
+	.@resources = 0;
+	.@skipped = 0;
+
+	for (.@i = 0; .@i < .@count; ++.@i) {
+		.@refine = 0;
+		.@found = 0;
+		getinventorylist;
+		for (.@j = 0; .@j < @inventorylist_count; ++.@j) {
+			if (@inventorylist_idx[.@j] == .@indices[.@i]) {
+				.@refine = @inventorylist_refine[.@j];
+				.@found = 1;
+				break;
+			}
+		}
+
+		if (!.@found) {
+			.@skipped++;
+			continue;
+		}
+
+		while (.@refine < .@targets[.@i]) {
+			.@result = refineinventoryitem(.@indices[.@i], REFINE_COST_NORMAL);
+			if (.@result == 1) {
+				.@success++;
+				.@refine++;
+			} else if (.@result == 0) {
+				.@failed++;
+				break;
+			} else if (.@result == -2) {
+				.@resources++;
+				break;
+			} else {
+				.@skipped++;
+				break;
+			}
+		}
+	}
+
+	mes "[Inventory Refiner]";
+	mes "Successful attempts: " + .@success;
+	mes "Failed attempts: " + .@failed;
+	if (.@resources)
+		mes "Stopped for missing materials or Zeny: " + .@resources;
+	if (.@skipped)
+		mes "Items skipped because they were no longer refinable: " + .@skipped;
+	close;
+}

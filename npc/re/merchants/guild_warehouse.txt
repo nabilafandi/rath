@@ -95,7 +95,7 @@ geffen,128,68,3	duplicate(GuildWarehouse)	Guild Warehouse Manager#geffen	896
 gonryun,164,127,5	duplicate(GuildWarehouse)	Guild Warehouse Manager#gonryun	896
 harboro1,288,212,5	duplicate(GuildWarehouse)	Guild Warehouse Manager#harboro1	896
 hugel,91,158,5	duplicate(GuildWarehouse)	Guild Warehouse Manager#hugel	896
-izlude,133,149,3	duplicate(GuildWarehouse)	Guild Warehouse Manager#izlude	896
+izlude,135,156,3	duplicate(GuildWarehouse)	Guild Warehouse Manager#izlude	896
 lighthalzen,162,102,3	duplicate(GuildWarehouse)	Guild Warehouse Manager#lighthalzen	896
 louyang,210,111,5	duplicate(GuildWarehouse)	Guild Warehouse Manager#louyang	896
 malaya,238,206,3	duplicate(GuildWarehouse)	Guild Warehouse Manager#malaya	896
