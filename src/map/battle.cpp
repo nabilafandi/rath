@@ -7268,25 +7268,6 @@ enum damage_lv battle_weapon_attack(block_list* src, block_list* target, t_tick 
 		}
 	}
 
-	if(sd && (skillv = pc_checkskill(sd,MO_TRIPLEATTACK)) > 0) {
-#ifdef RENEWAL
-		int32 triple_rate = 30; //Base Rate
-#else
-		int32 triple_rate = 30 - skillv; //Base Rate
-#endif
-
-		if (sc && sc->getSCE(SC_SKILLRATE_UP) && sc->getSCE(SC_SKILLRATE_UP)->val1 == MO_TRIPLEATTACK) {
-			triple_rate+= triple_rate*(sc->getSCE(SC_SKILLRATE_UP)->val2)/100;
-			status_change_end(src, SC_SKILLRATE_UP);
-		}
-		if (rnd()%100 < triple_rate) {
-			//Need to apply canact_tick here because it doesn't go through skill_castend_id
-			sd->ud.canact_tick = i64max(tick + skill_delayfix(src, MO_TRIPLEATTACK, skillv), sd->ud.canact_tick);
-			if( skill_attack(BF_WEAPON,src,src,target,MO_TRIPLEATTACK,skillv,tick,0) )
-				return ATK_DEF;
-			return ATK_MISS;
-		}
-	}
 
 	if (sc) {
 		if (sc->getSCE(SC_SACRIFICE)) {
@@ -7342,6 +7323,23 @@ enum damage_lv battle_weapon_attack(block_list* src, block_list* target, t_tick 
 	}
 
 	wd = battle_calc_attack(BF_WEAPON, src, target, 0, 0, flag);
+
+	if(sd && (skillv = pc_checkskill(sd,MO_TRIPLEATTACK)) > 0) {
+		#ifdef RENEWAL
+				int32 triple_rate = 30; //Base Rate
+		#else
+				int32 triple_rate = 30 - skillv; //Base Rate
+		#endif
+
+		if (sc && sc->getSCE(SC_SKILLRATE_UP) && sc->getSCE(SC_SKILLRATE_UP)->val1 == MO_TRIPLEATTACK) {
+			triple_rate+= triple_rate*(sc->getSCE(SC_SKILLRATE_UP)->val2)/100;
+			status_change_end(src, SC_SKILLRATE_UP);
+		}
+		if (rnd() % 100 < triple_rate) {
+			wd.div_ = 3;
+			wd.damage = wd.damage * (100 + 20 * skillv) / 100;
+		}
+	}
 
 	if (sd && wd.damage + wd.damage2 > 0 && battle_vellum_damage(sd, target, &wd))
 		vellum_damage = true;
