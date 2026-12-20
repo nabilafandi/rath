@@ -5146,7 +5146,7 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus bAgi,1;
+      bonus bAgi,5;
       bonus bFlee,10;
       bonus2 bSkillAtk,"AC_DOUBLE",5;
       bonus2 bSkillAtk,"AC_SHOWER",5;
@@ -5941,7 +5941,8 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus3 bAutoSpellWhenHit,"AC_CONCENTRATION",1+9*(getskilllv("AC_CONCENTRATION") == 10),30;
+      bonus3 bAutoSpell,"AC_DOUBLE",1+9*(getskilllv("AC_DOUBLE") == 10),30;
+      bonus bLuk,3;
   - Id: 4235
     AegisName: Cookie_XMAS_Card
     Name: Christmas Cookie Card
@@ -6203,6 +6204,7 @@ Body:
       DropEffect: CLIENT
     Script: |
       bonus bLongAtkDef,5;
+      bonus bLongAtkRate,5;
   - Id: 4253
     AegisName: Alice_Card
     Name: Alice Card
@@ -6797,7 +6799,7 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus bLuk,2;
+      bonus bLuk,8;
       bonus2 bSkillAtk,"AL_HOLYLIGHT",10;
   - Id: 4294
     AegisName: Quve_Card
@@ -6840,7 +6842,7 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus2 bGetZenyNum,500,3;
+      bonus2 bGetZenyNum,5000,3;
   - Id: 4297
     AegisName: Cruiser_Card
     Name: Cruiser Card
@@ -8096,7 +8098,7 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus bVit,1;
+      bonus bAgi,4;
       bonus bMaxHPrate,10;
   - Id: 4382
     AegisName: Novus__Card

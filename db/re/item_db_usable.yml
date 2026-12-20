@@ -1568,7 +1568,7 @@ Body:
     Name: Gift Box
     Type: Usable
     Buy: 1000
-    Weight: 200
+    Weight: 0
     Flags:
       BuyingStore: true
       Container: true

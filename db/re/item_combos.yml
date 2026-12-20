@@ -4905,8 +4905,7 @@ Body:
       bonus2 bSkillAtk,"CG_ARROWVULCAN",5;
       bonus2 bSkillAtk,"DC_THROWARROW",10;
       bonus2 bSkillAtk,"BA_MUSICALSTRIKE",10;
-      if (BaseJob == Job_Bard || BaseJob == Job_Dancer)
-         bonus3 bAutoSpellWhenHit,"CG_TAROTCARD",2,50;
+      bonus3 bAutoSpellWhenHit,"CG_TAROTCARD",2   ,50;
   - Combos:
       - Combo:
           - Rideword_Card    # 4185
