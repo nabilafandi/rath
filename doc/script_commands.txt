@@ -5808,8 +5808,9 @@ window.
 
 *refineinventoryitem <inventory index>,<type>
 
-Attempts to refine one unequipped, identified, unbroken, non-rental equipment
-item at the specified inventory index. The item must have an amount of 1.
+Attempts to refine one unequipped, identified, unbroken equipment item at the
+specified inventory index. Rental items are allowed, but favorited items are
+rejected. The item must have an amount of 1.
 The selected cost type determines the chance, material, Zeny cost, break rate,
 and downgrade amount from the refine database. The material and Zeny are
 consumed for each attempt.

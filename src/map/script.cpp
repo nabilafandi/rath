@@ -9681,6 +9681,26 @@ BUILDIN_FUNC(getequiparmorlv){
  *	0 : false (max refine level or unequip..)
  * getequippercentrefinery(<equipment slot>{,<enriched>,<char_id>})
  *------------------------------------------*/
+static std::shared_ptr<s_refine_level_info> script_get_inventory_refine_info( map_session_data *sd, int32 index, int32 refine_level = -1 ){
+	if( index < 0 || index >= static_cast<int32>( MAX_INVENTORY ) || sd->inventory.u.items_inventory[index].nameid == 0 || sd->inventory.u.items_inventory[index].amount != 1 ||
+		sd->inventory.u.items_inventory[index].equip != 0 || !sd->inventory.u.items_inventory[index].identify || sd->inventory.u.items_inventory[index].attribute ||
+		sd->inventory.u.items_inventory[index].favorite || sd->inventory_data[index] == nullptr ){
+		return nullptr;
+	}
+
+	struct item refine_item = sd->inventory.u.items_inventory[index];
+
+	if( refine_level >= 0 ){
+		if( refine_level < 1 || refine_level > MAX_REFINE ){
+			return nullptr;
+		}
+
+		refine_item.refine = static_cast<uint8>( refine_level - 1 );
+	}
+
+	return refine_db.findLevelInfo( *sd->inventory_data[index], refine_item );
+}
+
 BUILDIN_FUNC(getequippercentrefinery)
 {
 	int32 i = -1,num;
@@ -9827,6 +9847,129 @@ BUILDIN_FUNC(failedrefitem) {
 	ShowError("buildin_failedrefitem: No item equipped at pos %d (CID=%d/AID=%d).\n", pos, sd->status.char_id, sd->status.account_id);
 	script_pushint(st, 0);
 	return SCRIPT_CMD_FAILURE;
+}
+
+/*==========================================
+ * Refine an unequipped inventory item using refine database rates and costs
+ * refineinventoryitem <inventory index>,<cost type>
+ * Returns 1 on success, 0 on refine failure, -1 if invalid, -2 if resources are insufficient
+ *------------------------------------------*/
+BUILDIN_FUNC(refineinventoryitem) {
+	TBL_PC* sd;
+	int32 index = script_getnum( st, 2 );
+	int32 type = script_getnum( st, 3 );
+
+	if( !script_charid2sd( 4, sd ) ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_FAILURE;
+	}
+
+	if( type < 0 || type >= REFINE_COST_MAX ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	std::shared_ptr<s_refine_level_info> info = script_get_inventory_refine_info( sd, index );
+
+	if( info == nullptr ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	std::shared_ptr<s_refine_cost> cost = util::umap_find( info->costs, static_cast<uint16>( type ) );
+
+	if( cost == nullptr ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	int16 material_index = -1;
+
+	if( cost->nameid != 0 ){
+		material_index = pc_search_inventory( sd, cost->nameid );
+
+		if( material_index < 0 ){
+			script_pushint( st, -2 );
+			return SCRIPT_CMD_SUCCESS;
+		}
+	}
+
+	if( static_cast<int64>( sd->status.zeny ) < cost->zeny ){
+		script_pushint( st, -2 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	if( pc_payzeny( sd, cost->zeny, LOG_TYPE_CONSUME ) ){
+		script_pushint( st, -2 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	if( material_index >= 0 && pc_delitem( sd, material_index, 1, 0, 0, LOG_TYPE_CONSUME ) ){
+		script_pushint( st, -2 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	struct item *item = &sd->inventory.u.items_inventory[index];
+	struct item_data *id = sd->inventory_data[index];
+
+	if( cost->chance >= ( rnd() % 10000 ) ){
+		log_pick_pc( sd, LOG_TYPE_SCRIPT, -1, item );
+		item->refine = cap_value( item->refine + 1, 0, MAX_REFINE );
+		clif_refine( *sd, index, ITEMREFINING_SUCCESS );
+		clif_delitem( *sd, index, 1, 3 );
+		log_pick_pc( sd, LOG_TYPE_SCRIPT, 1, item );
+		clif_additem( sd, index, 1, 0 );
+		clif_misceffect( *sd, NOTIFYEFFECT_REFINE_SUCCESS );
+
+		if( info->broadcast_success ){
+			clif_broadcast_refine_result( *sd, item->nameid, item->refine, true );
+		}
+
+		if( id->type == IT_WEAPON ){
+			achievement_update_objective( sd, AG_ENCHANT_SUCCESS, 2, id->weapon_level, item->refine );
+		}
+
+		if( item->refine == battle_config.blacksmith_fame_refine_threshold && item->card[0] == CARD0_FORGE &&
+			sd->status.char_id == static_cast<int32>( MakeDWord( item->card[2], item->card[3] ) ) && id->type == IT_WEAPON ){
+			switch( id->weapon_level ){
+				case 1:
+					pc_addfame( *sd, battle_config.fame_refine_lv1 );
+					break;
+				case 2:
+					pc_addfame( *sd, battle_config.fame_refine_lv2 );
+					break;
+				case 3:
+					pc_addfame( *sd, battle_config.fame_refine_lv3 );
+					break;
+			}
+		}
+
+		script_pushint( st, 1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	if( info->broadcast_failure ){
+		clif_broadcast_refine_result( *sd, item->nameid, item->refine, false );
+	}
+
+	if( cost->breaking_rate > 0 && ( rnd() % 10000 ) < cost->breaking_rate ){
+		clif_refine( *sd, index, ITEMREFINING_FAILURE );
+		pc_delitem( sd, index, 1, 0, 2, LOG_TYPE_CONSUME );
+	}else if( cost->downgrade_amount > 0 ){
+		log_pick_pc( sd, LOG_TYPE_SCRIPT, -1, item );
+		item->refine = cap_value( item->refine - cost->downgrade_amount, 0, MAX_REFINE );
+		clif_refine( *sd, index, ITEMREFINING_DOWNGRADE );
+		clif_delitem( *sd, index, 1, 3 );
+		log_pick_pc( sd, LOG_TYPE_SCRIPT, 1, item );
+		clif_additem( sd, index, 1, 0 );
+	}else{
+		clif_refine( *sd, index, ITEMREFINING_FAILURE2 );
+	}
+
+	clif_misceffect( *sd, NOTIFYEFFECT_REFINE_FAILURE );
+	achievement_update_objective( sd, AG_ENCHANT_FAIL, 1, 1 );
+	script_pushint( st, 0 );
+	return SCRIPT_CMD_SUCCESS;
 }
 
 /*==========================================
@@ -26095,6 +26238,94 @@ BUILDIN_FUNC(getequiprefinecost) {
 }
 
 /**
+ * Get refine chance for an unequipped inventory item
+ * getinventoryrefinechance(<inventory index>,<type>{,<refine level>})
+ */
+BUILDIN_FUNC(getinventoryrefinechance) {
+	int32 index = script_getnum( st, 2 );
+	int32 type = script_getnum( st, 3 );
+	int32 refine_level = script_hasdata( st, 4 ) ? script_getnum( st, 4 ) : -1;
+	map_session_data* sd;
+
+	if( !script_charid2sd( 5, sd ) ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_FAILURE;
+	}
+
+	if( type < 0 || type >= REFINE_COST_MAX ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	std::shared_ptr<s_refine_level_info> level_info = script_get_inventory_refine_info( sd, index, refine_level );
+
+	if( level_info == nullptr ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	std::shared_ptr<s_refine_cost> cost = util::umap_find( level_info->costs, static_cast<uint16>( type ) );
+
+	if( cost == nullptr ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	script_pushint( st, cost->chance / 100 );
+	return SCRIPT_CMD_SUCCESS;
+}
+
+/**
+ * Get refine cost for an unequipped inventory item
+ * getinventoryrefinecost(<inventory index>,<type>,<information>{,<refine level>})
+ */
+BUILDIN_FUNC(getinventoryrefinecost) {
+	int32 index = script_getnum( st, 2 );
+	int32 type = script_getnum( st, 3 );
+	int32 info = script_getnum( st, 4 );
+	int32 refine_level = script_hasdata( st, 5 ) ? script_getnum( st, 5 ) : -1;
+	map_session_data* sd;
+
+	if( !script_charid2sd( 6, sd ) ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_FAILURE;
+	}
+
+	if( type < 0 || type >= REFINE_COST_MAX ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	std::shared_ptr<s_refine_level_info> level_info = script_get_inventory_refine_info( sd, index, refine_level );
+
+	if( level_info == nullptr ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	std::shared_ptr<s_refine_cost> cost = util::umap_find( level_info->costs, static_cast<uint16>( type ) );
+
+	if( cost == nullptr ){
+		script_pushint( st, -1 );
+		return SCRIPT_CMD_SUCCESS;
+	}
+
+	switch( info ){
+		case REFINE_MATERIAL_ID:
+			script_pushint( st, cost->nameid );
+			break;
+		case REFINE_ZENY_COST:
+			script_pushint( st, cost->zeny );
+			break;
+		default:
+			script_pushint( st, -1 );
+			return SCRIPT_CMD_FAILURE;
+	}
+
+	return SCRIPT_CMD_SUCCESS;
+}
+
+/**
  * Round, floor, ceiling a number to arbitrary integer precision.
  * round(<number>,<precision>);
  * ceil(<number>,<precision>);
@@ -28025,6 +28256,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(getequippercentrefinery,"i?"),
 	BUILDIN_DEF(successrefitem,"i??"),
 	BUILDIN_DEF(failedrefitem,"i?"),
+	BUILDIN_DEF(refineinventoryitem,"ii"),
 	BUILDIN_DEF(downrefitem,"i??"),
 	BUILDIN_DEF(statusup,"i?"),
 	BUILDIN_DEF(statusup2,"ii?"),
@@ -28578,6 +28810,8 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(achievementupdate,"iii?"),
 
 	BUILDIN_DEF(getequiprefinecost,"iii?"),
+	BUILDIN_DEF(getinventoryrefinechance,"ii?"),
+	BUILDIN_DEF(getinventoryrefinecost,"iii?"),
 	BUILDIN_DEF(refineui,"?"),
 
 	BUILDIN_DEF2(round, "round", "ii"),

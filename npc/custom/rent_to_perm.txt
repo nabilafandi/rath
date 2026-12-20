@@ -84,15 +84,15 @@ prontera,142,172,4	script	Rental Unbinder	4_M_ALCHE_C,{
 	}
 
 	// Safety check: ensure the item hasn't expired while the dialog was open
-	if (countitem(.@id) < .@amount) {
-		mes "[Rental Unbinder]";
-		mes "It looks like that item already expired or left your inventory!";
-		close;
-	}
+	// if (countitem(.@id) < .@amount) {
+	// 	mes "[Rental Unbinder]";
+	// 	mes "It looks like that item already expired or left your inventory!";
+	// 	close;
+	// }
 
 	Zeny -= .@cost;
-	delitemidx .@inv_i, .@amount;
-	getitem3 .@id, .@amount, 1, .@refine, .@attr, .@c0, .@c1, .@c2, .@c3, .@opt_id, .@opt_val, .@opt_param, .@grade;
+	delitemidx @inventorylist_idx[.@inv_i], .@amount;
+	getitem4 .@id, .@amount, 1, .@refine, .@attr, .@c0, .@c1, .@c2, .@c3, .@grade, .@opt_id, .@opt_val, .@opt_param;
 
 	specialeffect2 EF_REFINEOK;
 	mes "[Rental Unbinder]";
