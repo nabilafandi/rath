@@ -51809,14 +51809,18 @@ Body:
       NoMail: true
       NoAuction: true
     Script: |
-      bonus bAllStats,3;
+      bonus2 bResEff,Eff_Blind,10000;
+      bonus2 bResEff,Eff_Stun,10000;
+      bonus2 bResEff,Eff_Curse,10000;
+      bonus bUnbreakableHelm;
+      bonus bAllStats,7;
+      bonus bMdef,5;
       bonus bAspdRate,10;
       bonus bFixedCast,-500;
       bonus2 bAddRace,RC_DemiHuman,10;
       bonus2 bMagicAddRace,RC_DemiHuman,10;
       bonus2 bAddRace,RC_Player_Human,10;
       bonus2 bMagicAddRace,RC_Player_Human,10;
-      bonus bUnbreakableHelm;
   - Id: 5604
     AegisName: RTC_Second_Best
     Name: RTC Second Place
@@ -114231,7 +114235,6 @@ Body:
     Locations:
       Garment: true
     ArmorLevel: 1
-    EquipLevelMin: 70
     Refineable: true
     Script: |
       .@r = getrefine();

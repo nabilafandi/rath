@@ -9210,7 +9210,7 @@ Body:
         Rate: 30
       - Item: Wind_Arrow_Container
         Rate: 30
-      - Item: Orc_Archer_Bow
+      - Item: Orc_Archer_Bow_
         Rate: 1
       - Item: Red_Herb
         Rate: 700

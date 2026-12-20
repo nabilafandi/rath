@@ -1001,8 +1001,8 @@ Body:
             Zeny: 450000
             RequiredItems:
                 - Index: 0
-                  Item: Gold
-                  Amount: 5
+                  Item: RWC_Champ_Crown_Red
+                  Amount: 1
           - Index: 15
             Item: F_Pecopeco_Hairband
             Zeny: 300000
@@ -1022,8 +1022,8 @@ Body:
             Zeny: 350000
             RequiredItems:
                 - Index: 0
-                  Item: Red_Gemstone
-                  Amount: 10
+                  Item: RWC_Champ_Crown_Blue
+                  Amount: 1
           - Index: 18
             Item: C_Flying_Helmet
             Zeny: 200000

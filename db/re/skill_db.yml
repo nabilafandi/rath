@@ -7322,6 +7322,8 @@ Body:
     Hit: Multi_Hit
     HitCount: -3
     Element: Weapon
+    DamageFlags:
+      Critical: true
     CopyFlags:
       Skill:
         Plagiarism: true
