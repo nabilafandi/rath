@@ -2724,11 +2724,13 @@ Body:
     Buy: 20
     Weight: 10
     Locations:
-      Garment: true
+      Head_Top: true
+      Head_Mid: true
+      Head_Low: true
     Flags:
       BuyingStore: true
     Script: |
-      bonus bFlee,10;
+      bonus bLuk,4;
   - Id: 4016
     AegisName: Thief_Bug_Card
     Name: Thief Bug Card
@@ -4622,14 +4624,15 @@ Body:
     Buy: 20
     Weight: 10
     Locations:
-      Right_Hand: true
+      Head_Top: true
+      Head_Mid: true
+      Head_Low: true
     Flags:
       BuyingStore: true
     Script: |
       bonus bFlee,2;
       bonus bCritical,7;
-      if (BaseClass == Job_Swordman)
-         bonus3 bAutoSpell,"KN_BOWLINGBASH",5,10;
+      bonus3 bAutoSpell,"KN_BOWLINGBASH",5,10;
   - Id: 4164
     AegisName: Gullinbursti_Card
     Name: Gullinbursti Card

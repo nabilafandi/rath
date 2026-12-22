@@ -16372,7 +16372,7 @@ Body:
     Weight: 1500
     Attack: 125
     Range: 5
-    Slots: 1
+    Slots: 2
     Jobs:
       Hunter: true
     Locations:
@@ -26531,10 +26531,12 @@ Body:
     Locations:
       Head_Top: true
     ArmorLevel: 1
+    Slots: 1
     View: 76
     Script: |
       bonus2 bSubRace,RC_DemiHuman,10;
       bonus2 bSubRace,RC_Player_Human,10;
+      bonus bLuk,8;
   - Id: 2290
     AegisName: Funeral_Costume
     Name: Funeral Hat
@@ -38102,12 +38104,11 @@ Body:
     Buy: 1
     Jobs:
       All: true
-      Novice: false
-      SuperNovice: false
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
     EquipLevelMin: 1
+    Slots: 1
     Script: |
       bonus bLuk,4;
       bonus bMdef,5;
@@ -38301,6 +38302,7 @@ Body:
       SuperNovice: false
     Locations:
       Both_Accessory: true
+    Slots: 1
     ArmorLevel: 1
     EquipLevelMin: 1
     Script: |
@@ -57957,9 +57959,10 @@ Body:
     Type: Armor
     Weight: 500
     Locations:
-      Head_Low: true
+      Head_Mid: true
+    Slots: 4
     ArmorLevel: 1
-    EquipLevelMin: 110
+    EquipLevelMin: 40
     View: 1358
     Script: |
       set .@bblvl,max(getskilllv("HT_BLITZBEAT"),1);
@@ -86909,12 +86912,12 @@ Body:
     Weight: 200
     Jobs:
       All: true
-      Novice: false
-      SuperNovice: false
     Locations:
       Head_Low: true
     ArmorLevel: 1
     EquipLevelMin: 20
+    Script: |
+      bonus bLuk,5;
     View: 797
   - Id: 18645
     AegisName: Sailor_Hat
@@ -88296,7 +88299,7 @@ Body:
     Defense: 2
     Slots: 1
     Locations:
-      Head_Top: true
+      Head_Mid: true
     ArmorLevel: 1
     Refineable: true
     View: 872
@@ -92782,7 +92785,7 @@ Body:
     Locations:
       Head_Low: true
     ArmorLevel: 1
-    EquipLevelMin: 75
+    EquipLevelMin: 40
     View: 1143
     Script: |
       set .@bblvl,max(getskilllv("HT_BLITZBEAT"),1);
@@ -144506,9 +144509,10 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 80
+    EquipLevelMin: 40
     Script: |
       bonus bDex,1;
+      bonus bLuk,1;
       bonus2 bSkillAtk,"HT_BLITZBEAT",getskilllv("HT_STEELCROW")*10;
   - Id: 28322
     AegisName: Falconer_Glove
@@ -144522,9 +144526,9 @@ Body:
     Locations:
       Both_Accessory: true
     ArmorLevel: 1
-    EquipLevelMin: 80
+    EquipLevelMin: 40
     Script: |
-      bonus bDex,1;
+      bonus bLuk,1;
       bonus bUseSPrate,-5;
   - Id: 28323
     AegisName: Exorcist_Gloves

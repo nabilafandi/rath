@@ -48254,7 +48254,7 @@ Body:
     Ai: 04
     Drops:
       - Item: Cendrawasih_F
-        Rate: 4500
+        Rate: 1
       - Item: Soft_Feather
         Rate: 4000
       - Item: Feather_Of_Birds

@@ -307,7 +307,6 @@
 							mes "My god, I guess we had the worst kind of luck...";
 							mes "What should we do? ...This is why";
 							mes "I didn't want to do in the first place!";
-							delitem 5022,1; //Helm_Of_Sun
 							delitem 969,2; //Gold
 							set Zeny, Zeny - 200000000;
 							next;
@@ -450,10 +449,6 @@ function	script	Func_Socket2	{
 					mes "This is your luck, and it is destined by god, okay?";
 					mes "Don't be so disappointed,";
 					mes "and try next time.";
-					delitem .@item_id,1;
-					delitem .@item_req[0],.@req_amount[0];
-					if (.@item_req[1] != 0 && .@req_amount[1] != 0)
-						delitem .@item_req[1],.@req_amount[1];
 					Zeny = Zeny - .@zeny_req *1000;
 					next;
 					mes "[Leablem]";

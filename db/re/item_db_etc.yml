@@ -560,7 +560,7 @@ Body:
     Name: Rough Oridecon
     Type: Etc
     Buy: 550
-    Weight: 200
+    Weight: 1
     Flags:
       BuyingStore: true
       DropEffect: CLIENT
@@ -569,7 +569,7 @@ Body:
     Name: Rough Elunium
     Type: Etc
     Buy: 650
-    Weight: 200
+    Weight: 1
     Flags:
       BuyingStore: true
       DropEffect: CLIENT
@@ -1256,7 +1256,7 @@ Body:
     Name: Oridecon
     Type: Etc
     Buy: 1100
-    Weight: 200
+    Weight: 1
     Flags:
       BuyingStore: true
       DropEffect: CLIENT
@@ -1265,7 +1265,7 @@ Body:
     Name: Elunium
     Type: Etc
     Buy: 1100
-    Weight: 200
+    Weight: 1
     Flags:
       BuyingStore: true
       DropEffect: CLIENT
@@ -4915,16 +4915,18 @@ Body:
     Type: Card
     Buy: 20
     Weight: 10
-    Locations:
-      Right_Hand: true
     Flags:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
+    Locations:
+      Head_Top: true
+      Head_Mid: true
+      Head_Low: true
+    Script: |
       bonus bFlee,2;
       bonus bCritical,7;
-      if (BaseClass == Job_Swordman)
-         bonus3 bAutoSpell,"KN_BOWLINGBASH",5,10;
+      bonus3 bAutoSpell,"KN_BOWLINGBASH",5,10;
   - Id: 4164
     AegisName: Gullinbursti_Card
     Name: Gullinbursti Card
@@ -5147,6 +5149,7 @@ Body:
       DropEffect: CLIENT
     Script: |
       bonus bAgi,5;
+      bonus bLuk,5;
       bonus bFlee,10;
       bonus2 bSkillAtk,"AC_DOUBLE",5;
       bonus2 bSkillAtk,"AC_SHOWER",5;
@@ -5416,7 +5419,7 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus bLuk,1;
+      bonus bLuk,9;
   - Id: 4198
     AegisName: Maya_Puple_Card
     Name: Maya Purple Card
@@ -5444,6 +5447,7 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
+      bonus bLuk,4;
       bonus bHPrecovRate,10;
       bonus bSPrecovRate,10;
   - Id: 4200
@@ -6203,6 +6207,7 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
+      bonus bAgi,3;
       bonus bLongAtkDef,5;
       bonus bLongAtkRate,5;
   - Id: 4253
@@ -6856,6 +6861,7 @@ Body:
       DropEffect: CLIENT
     Script: |
       bonus bCritAtkRate,10;
+      bonus bLuk,4;
       bonus2 bCriticalAddRace,RC_Brute,7;
       bonus2 bCriticalAddRace,RC_Player_Doram,7;
   - Id: 4298
@@ -8099,6 +8105,7 @@ Body:
       DropEffect: CLIENT
     Script: |
       bonus bAgi,4;
+      bonus bLuk,4;
       bonus bMaxHPrate,10;
   - Id: 4382
     AegisName: Novus__Card
@@ -10132,10 +10139,8 @@ Body:
       BuyingStore: true
       DropEffect: CLIENT
     Script: |
-      bonus bInt,2;
-      if (BaseClass == Job_Mage) {
-         bonus bInt,getrefine()/3;
-      }
+      bonus bLuk,2;
+      bonus bLuk,getrefine()/3;
   - Id: 4518
     AegisName: Banaspaty_Card
     Name: Banaspaty Card
@@ -10329,8 +10334,7 @@ Body:
       DropEffect: CLIENT
     Script: |
       bonus bLuk,2;
-      if (BaseClass == Job_Merchant)
-         bonus bLuk,getrefine()/3;
+      bonus bLuk,getrefine()/3;
   - Id: 4531
     AegisName: Red_Eruma_Card
     Name: Red Eruma Card

@@ -1579,7 +1579,7 @@ Body:
     Name: Concentration Potion
     Type: Usable
     Buy: 1200
-    Weight: 100
+    Weight: 1
     Flags:
       BuyingStore: true
     Script: |
@@ -1589,7 +1589,7 @@ Body:
     Name: Awakening Potion
     Type: Usable
     Buy: 2200
-    Weight: 150
+    Weight: 1
     Jobs:
       Alchemist: true
       Archer: true
@@ -1627,7 +1627,7 @@ Body:
     Name: Berserk Potion
     Type: Usable
     Buy: 4500
-    Weight: 200
+    Weight: 1
     Jobs:
       Alchemist: true
       Blacksmith: true

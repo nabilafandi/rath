@@ -1794,7 +1794,7 @@ Body:
   X: 52
   Y: 50
   Direction: South
-  Sprite: 4_M_DRAGONHAT
+  Sprite: 4_M_CRU_KNT
   Items:
   - Index: 0
     Item: Cute_Frog_Raincoat

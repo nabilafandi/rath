@@ -906,6 +906,7 @@ Body:
           - Level: 15
             Bonus: 3000
             RandomBonus: 2400
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -923,6 +924,7 @@ Body:
           - Level: 16
             Bonus: 4800
             RandomBonus: 2700
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -940,6 +942,7 @@ Body:
           - Level: 17
             Bonus: 5100
             RandomBonus: 3000
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -957,6 +960,7 @@ Body:
           - Level: 18
             Bonus: 5400
             RandomBonus: 3300
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -974,6 +978,7 @@ Body:
           - Level: 19
             Bonus: 5700
             RandomBonus: 3600
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -990,6 +995,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 20
             Bonus: 6000
+            BlacksmithBlessingAmount: 1
             RandomBonus: 3900
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -1023,6 +1029,7 @@ Body:
                 Price: 2000
                 Material: Enriched_Oridecon
           - Level: 2
+            BlacksmithBlessingAmount: 1
             Bonus: 400
             Chances:
               - Type: Normal
@@ -1038,6 +1045,7 @@ Body:
                 Price: 2000
                 Material: Enriched_Oridecon
           - Level: 3
+            BlacksmithBlessingAmount: 1
             Bonus: 600
             Chances:
               - Type: Normal
@@ -1053,6 +1061,7 @@ Body:
                 Price: 2000
                 Material: Enriched_Oridecon
           - Level: 4
+            BlacksmithBlessingAmount: 1
             Bonus: 800
             Chances:
               - Type: Normal
@@ -1068,6 +1077,7 @@ Body:
                 Price: 2000
                 Material: Enriched_Oridecon
           - Level: 5
+            BlacksmithBlessingAmount: 1
             Bonus: 1000
             Chances:
               - Type: Normal
@@ -1083,6 +1093,7 @@ Body:
                 Price: 2000
                 Material: Enriched_Oridecon
           - Level: 6
+            BlacksmithBlessingAmount: 1
             Bonus: 1200
             Chances:
               - Type: Normal
@@ -1098,6 +1109,7 @@ Body:
                 Price: 2000
                 Material: Enriched_Oridecon
           - Level: 7
+            BlacksmithBlessingAmount: 1
             Bonus: 1400
             Chances:
               - Type: Normal
@@ -1243,6 +1255,7 @@ Body:
           - Level: 15
             Bonus: 3000
             RandomBonus: 2400
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1260,6 +1273,7 @@ Body:
           - Level: 16
             Bonus: 4800
             RandomBonus: 2700
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1277,6 +1291,7 @@ Body:
           - Level: 17
             Bonus: 5100
             RandomBonus: 3000
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1294,6 +1309,7 @@ Body:
           - Level: 18
             Bonus: 5400
             RandomBonus: 3300
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1311,6 +1327,7 @@ Body:
           - Level: 19
             Bonus: 5700
             RandomBonus: 3600
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1328,6 +1345,7 @@ Body:
           - Level: 20
             Bonus: 6000
             RandomBonus: 3900
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1580,6 +1598,7 @@ Body:
           - Level: 15
             Bonus: 3000
             RandomBonus: 2400
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1596,6 +1615,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 16
             Bonus: 4800
+            BlacksmithBlessingAmount: 1
             RandomBonus: 2700
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -1614,6 +1634,7 @@ Body:
           - Level: 17
             Bonus: 5100
             RandomBonus: 3000
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1631,6 +1652,7 @@ Body:
           - Level: 18
             Bonus: 5400
             RandomBonus: 3300
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1647,6 +1669,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 19
             Bonus: 5700
+            BlacksmithBlessingAmount: 1
             RandomBonus: 3600
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -1664,6 +1687,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 20
             Bonus: 6000
+            BlacksmithBlessingAmount: 1
             RandomBonus: 3900
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -1917,6 +1941,7 @@ Body:
           - Level: 15
             Bonus: 3000
             RandomBonus: 2400
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1934,6 +1959,7 @@ Body:
           - Level: 16
             Bonus: 4800
             RandomBonus: 2700
+            BlacksmithBlessingAmount: 1
             BroadcastSuccess: true
             BroadcastFailure: true
             Chances:
@@ -1950,6 +1976,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 17
             Bonus: 5100
+            BlacksmithBlessingAmount: 1
             RandomBonus: 3000
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -1967,6 +1994,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 18
             Bonus: 5400
+            BlacksmithBlessingAmount: 1
             RandomBonus: 3300
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -1984,6 +2012,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 19
             Bonus: 5700
+            BlacksmithBlessingAmount: 1
             RandomBonus: 3600
             BroadcastSuccess: true
             BroadcastFailure: true
@@ -2001,6 +2030,7 @@ Body:
                 DowngradeAmount: 1
           - Level: 20
             Bonus: 6000
+            BlacksmithBlessingAmount: 1
             RandomBonus: 3900
             BroadcastSuccess: true
             BroadcastFailure: true

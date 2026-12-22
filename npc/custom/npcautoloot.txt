@@ -1,0 +1,321 @@
+// --- Helper functions (must be declared above the NPC) ---
+function	script	F_CountItems	{
+	.@str$ = getarg(0);
+	if (.@str$ == "")
+		return 0;
+	explode(.@arr$, .@str$, ",");
+	return getarraysize(.@arr$);
+}
+
+function	script	F_HasItem	{
+	.@target = getarg(1);
+	.@sz = getarraysize(getarg(0));
+	for (.@i = 0; .@i < .@sz; .@i++) {
+		if (atoi(getelementofarray(getarg(0), .@i)) == .@target)
+			return 1;
+	}
+	return 0;
+}
+
+function	script	F_FormatTypes	{
+	.@mask = getarg(0);
+	if (.@mask == 0)
+		return "None";
+	setarray .@lbl$[0], "Healing", "Usable", "Etc", "Weapon", "Armor", "Card", "Pet Egg", "Pet Armor", "Ammo";
+	.@out$ = "";
+	for (.@i = 0; .@i < 9; .@i++) {
+		if (.@mask & (1 << .@i))
+			.@out$ += ((.@out$ == "") ? "" : ", ") + .@lbl$[.@i];
+	}
+	return .@out$;
+}
+
+izlude,155,180,4	script	Autoloot Config#F_Autoloot	4_M_SAGE_C,{
+Onlootconfig:
+OnList:
+	mes "[Autoloot Config]";
+	mes "You can configure up to ^0000FF" + .alootset + " preset sets^000000.";
+	mes "Quick swap: ^0000FF@lootset <1-" + .alootset + ">^000000";
+	mes "Turn all off: ^0000FF@lootset 0^000000";
+	mes "Open menu: ^0000FF@lootconfig^000000";
+
+	.@menu$ = "Cancel";
+	for (.@i = 1; .@i <= .alootset; .@i++) {
+		.@count = F_CountItems(#aloot_set$[.@i]);
+		.@rate = #aloot_rate[.@i];
+		.@rate_str$ = (.@rate > 0) ? (.@rate + "%") : "Off";
+		.@menu$ += ":Set #" + .@i + " (" + .@count + " items | " + .@rate_str$ + ")";
+	}
+
+	.@set = select(.@menu$) - 1;
+	if (.@set == 0)
+		close;
+
+OnSetMenu:
+	clear;
+	.@count = F_CountItems(#aloot_set$[.@set]);
+	.@rate = #aloot_rate[.@set];
+	.@mask = #aloot_type[.@set];
+
+	mes "[Autoloot Set #" + .@set + "]";
+	mes "Drop Rate: ^0000FF" + ((.@rate > 0) ? (.@rate + "% and below") : "Off") + "^000000";
+	mes "Item IDs: ^0000FF" + .@count + " / " + .alootsize + "^000000";
+	mes "Item Types: ^0000FF" + F_FormatTypes(.@mask) + "^000000";
+
+	switch (select(
+		"Back",
+		"Apply this set now",
+		"Manage Item IDs",
+		"Manage Item Types (@aloottype)",
+		"Set Drop Rate % (@autoloot)",
+		"^FF0000Reset entire set^000000"
+	)) {
+		case 1:
+			clear;
+			goto OnList;
+		case 2:
+			callsub S_ApplySet, .@set;
+			close;
+		case 3:
+			goto OnEditItems;
+		case 4:
+			goto OnEditTypes;
+		case 5:
+			goto OnEditRate;
+		case 6:
+			#aloot_set$[.@set] = "";
+			#aloot_type[.@set] = 0;
+			#aloot_rate[.@set] = 0;
+			mes " ";
+			mes "^FF0000Set #" + .@set + " has been completely reset.^000000";
+			next;
+			goto OnSetMenu;
+	}
+	end;
+
+OnEditItems:
+	clear;
+	deletearray .@aloot_set$[0], getarraysize(.@aloot_set$);
+	if (#aloot_set$[.@set] != "")
+		explode(.@aloot_set$, #aloot_set$[.@set], ",");
+
+	.@size = getarraysize(.@aloot_set$);
+	mes "[Set #" + .@set + " - Item IDs]";
+	mes "Total items: ^0000FF" + .@size + " / " + .alootsize + "^000000";
+
+	.@submenu$ = "Back";
+	deletearray .@act_type[0], getarraysize(.@act_type);
+	deletearray .@act_idx[0], getarraysize(.@act_idx);
+	.@m = 1;
+
+	if (.@size < .alootsize) {
+		.@submenu$ += ":^0000FF+ Add item^000000";
+		.@act_type[.@m] = 1;
+		.@m++;
+	}
+
+	for (.@k = 0; .@k < .@size; .@k++) {
+		.@id = atoi(.@aloot_set$[.@k]);
+		if (.@id > 0) {
+			.@submenu$ += ":" + (.@k + 1) + ") " + getitemname(.@id) + " (" + .@id + ")";
+			.@act_type[.@m] = 2;
+			.@act_idx[.@m] = .@k;
+			.@m++;
+		}
+	}
+
+	if (.@size > 0) {
+		.@submenu$ += ":^FF0000Remove all items^000000";
+		.@act_type[.@m] = 3;
+		.@m++;
+	}
+
+	.@choice = select(.@submenu$) - 1;
+	if (.@choice == 0)
+		goto OnSetMenu;
+
+	if (.@act_type[.@choice] == 1) {
+		mes "Input Item ID (0 to cancel):";
+		input .@itemid;
+		if (.@itemid == 0)
+			goto OnEditItems;
+		if (getiteminfo(.@itemid, ITEMINFO_ID) == -1) {
+			mes "^FF0000Item not found.^000000";
+		} else if (F_HasItem(.@aloot_set$, .@itemid)) {
+			mes "^FF0000Item is already in this set.^000000";
+		} else {
+			.@aloot_set$[.@size] = "" + .@itemid;
+			#aloot_set$[.@set] = implode(.@aloot_set$, ",");
+			mes "Added: ^0000FF" + getitemname(.@itemid) + "^000000";
+		}
+		next;
+		goto OnEditItems;
+	}
+
+	if (.@act_type[.@choice] == 3) {
+		#aloot_set$[.@set] = "";
+		mes "All items in Set #" + .@set + " cleared.";
+		next;
+		goto OnEditItems;
+	}
+
+	.@slot = .@act_idx[.@choice];
+	.@cur_id = atoi(.@aloot_set$[.@slot]);
+	clear;
+	mes "[Set #" + .@set + " - Slot #" + (.@slot + 1) + "]";
+	mes "Item: ^0000FF" + getitemname(.@cur_id) + " (" + .@cur_id + ")^000000";
+	switch (select("Back:Edit Item ID:^FF0000Remove Item^000000")) {
+		case 1:
+			goto OnEditItems;
+		case 2:
+			mes "Input new Item ID (0 to cancel):";
+			input .@itemid;
+			if (.@itemid == 0)
+				goto OnEditItems;
+			if (getiteminfo(.@itemid, ITEMINFO_ID) == -1) {
+				mes "^FF0000Item not found.^000000";
+			} else if (.@itemid != .@cur_id && F_HasItem(.@aloot_set$, .@itemid)) {
+				mes "^FF0000Item is already in this set.^000000";
+			} else {
+				.@aloot_set$[.@slot] = "" + .@itemid;
+				#aloot_set$[.@set] = implode(.@aloot_set$, ",");
+				mes "Changed to: ^0000FF" + getitemname(.@itemid) + "^000000";
+			}
+			next;
+			goto OnEditItems;
+		case 3:
+			deletearray .@aloot_set$[.@slot], 1;
+			#aloot_set$[.@set] = implode(.@aloot_set$, ",");
+			mes "Removed: ^FF0000" + getitemname(.@cur_id) + "^000000";
+			next;
+			goto OnEditItems;
+	}
+	end;
+
+OnEditTypes:
+	clear;
+	.@mask = #aloot_type[.@set];
+	mes "[Set #" + .@set + " - Item Types]";
+	mes "Select a type to toggle ON/OFF:";
+
+	.@tmenu$ = "Back";
+	for (.@i = 0; .@i < .type_count; .@i++) {
+		.@bit = 1 << .@i;
+		.@state$ = (.@mask & .@bit) ? "^00AA00[ON]^000000 " : "^888888[OFF]^000000 ";
+		.@tmenu$ += ":" + .@state$ + .type_label$[.@i];
+	}
+	.@tmenu$ += ":^FF0000Clear all types^000000";
+
+	.@sel = select(.@tmenu$) - 1;
+	if (.@sel == 0)
+		goto OnSetMenu;
+
+	if (.@sel == .type_count + 1) {
+		#aloot_type[.@set] = 0;
+		goto OnEditTypes;
+	}
+
+	#aloot_type[.@set] = .@mask ^ (1 << (.@sel - 1));
+	goto OnEditTypes;
+
+OnEditRate:
+	clear;
+	.@rate = #aloot_rate[.@set];
+	mes "[Set #" + .@set + " - Drop Rate %]";
+	mes "Current: ^0000FF" + ((.@rate > 0) ? (.@rate + "%") : "Off") + "^000000";
+	mes "Items with a drop rate at or below this percentage will be autolooted.";
+
+	switch (select("Back:Off (0%):10%:20%:50%:100% (All):Custom (1-100%)")) {
+		case 1:
+			goto OnSetMenu;
+		case 2:
+			#aloot_rate[.@set] = 0;
+			break;
+		case 3:
+			#aloot_rate[.@set] = 10;
+			break;
+		case 4:
+			#aloot_rate[.@set] = 20;
+			break;
+		case 5:
+			#aloot_rate[.@set] = 50;
+			break;
+		case 6:
+			#aloot_rate[.@set] = 100;
+			break;
+		case 7:
+			mes "Enter percentage (1 - 100, or 0 to turn off):";
+			input .@custom, 0, 100;
+			#aloot_rate[.@set] = .@custom;
+			break;
+	}
+	goto OnSetMenu;
+
+Onlootset:
+	if (.@atcmd_numparameters < 1) {
+		dispbottom "Usage: @lootset <1-" + .alootset + "> or @lootset 0 / off";
+		end;
+	}
+
+	if (strtolower(.@atcmd_parameters$[0]) == "off" || .@atcmd_parameters$[0] == "0") {
+		atcommand "@autoloot 0";
+		atcommand "@alootid reset";
+		atcommand "@aloottype reset";
+		dispbottom "=== Autoloot Disabled & Reset ===";
+		end;
+	}
+
+	.@set = atoi(.@atcmd_parameters$[0]);
+	if (.@set < 1 || .@set > .alootset) {
+		dispbottom "Invalid set ID. Use 1-" + .alootset + " (or 0/off to disable).";
+		end;
+	}
+
+	callsub S_ApplySet, .@set;
+	end;
+
+S_ApplySet:
+	.@set = getarg(0);
+	.@rate = #aloot_rate[.@set];
+	.@mask = #aloot_type[.@set];
+	#aloot_active = .@set;
+
+	atcommand "@autoloot " + .@rate;
+	atcommand "@alootid reset";
+	atcommand "@aloottype reset";
+
+	if (#aloot_set$[.@set] != "") {
+		deletearray .@aloot_set$[0], getarraysize(.@aloot_set$);
+		explode(.@aloot_set$, #aloot_set$[.@set], ",");
+		.@size = getarraysize(.@aloot_set$);
+		for (.@i = 0; .@i < .@size; .@i++) {
+			.@id = atoi(.@aloot_set$[.@i]);
+			if (.@id > 0)
+				atcommand "@alootid +" + .@id;
+		}
+	}
+
+	for (.@i = 0; .@i < .type_count; .@i++) {
+		if (.@mask & (1 << .@i))
+			atcommand "@aloottype +" + .type_cmd$[.@i];
+	}
+
+	dispbottom "=== Autoloot Set #" + .@set + " applied | Rate: " + ((.@rate > 0) ? (.@rate + "%") : "Off") + " | Types: " + F_FormatTypes(.@mask) + " ===";
+	return;
+
+OnPCLoginEvent:
+	if (#aloot_active >= 1 && #aloot_active <= .alootset)
+		callsub S_ApplySet, #aloot_active;
+	end;
+OnInit:
+	.alootset = 10;
+	.alootsize = 10;
+
+	setarray .type_cmd$[0], "0", "2", "3", "4", "5", "6", "7", "8", "10";
+	setarray .type_label$[0], "Healing", "Usable", "Etc", "Weapon", "Armor", "Card", "Pet Egg", "Pet Armor", "Ammo";
+	.type_count = getarraysize(.type_cmd$);
+
+	bindatcmd("lootset", strnpcinfo(3) + "::Onlootset");
+	bindatcmd("lootconfig", strnpcinfo(3) + "::Onlootconfig");
+	end;
+}

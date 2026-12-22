@@ -4902,7 +4902,16 @@ Body:
           - Ferus__Card    # 4381
     Script: |
       bonus bDex,5;
+      bonus bAgi,5;
+      bonus bLuk,5;
+      bonus bLongAtkRate,20;
+      bonus bPerfectHitAddRate,20;
+      bonus3 bAutoSpell,"AC_DOUBLE",max(getskilllv("AC_DOUBLE"),3),20;
+      bonus3 bAutoSpell,"CG_ARROWVULCAN",max(getskilllv("AC_DOUBLE"),3),20;
+      bonus3 bAutoSpell,"DC_THROWARROW",max(getskilllv("AC_DOUBLE"),3),20;
+      bonus3 bAutoSpell,"BA_MUSICALSTRIKE",max(getskilllv("AC_DOUBLE"),3),20;
       bonus2 bSkillAtk,"CG_ARROWVULCAN",5;
+      bonus2 bSkillAtk,"AC_DOUBLE",10;
       bonus2 bSkillAtk,"DC_THROWARROW",10;
       bonus2 bSkillAtk,"BA_MUSICALSTRIKE",10;
       bonus3 bAutoSpellWhenHit,"CG_TAROTCARD",2   ,50;
@@ -5310,7 +5319,7 @@ Body:
           - Cendrawasih_Card    # 4517
           - FlyingGalapago    # 5967
     Script: |
-      bonus bInt,1;
+      bonus bLuk,3;
       bonus bCritAtkRate,5 + (BaseClass == Job_Archer ? 15 : 0);
   - Combos:
       - Combo:
@@ -5319,6 +5328,7 @@ Body:
     Script: |
       bonus bMatk,5;
       bonus bBaseAtk,5;
+      bonus bLuk,4;
   - Combos:
       - Combo:
           - UndeadKnightM_Card    # 4605
@@ -7920,7 +7930,7 @@ Body:
           - FlyingGalapago    # 5967
           - Falconer_Claw    # 28321
     Script: |
-        bonus2 bSubSkill,"HT_BLITZBEAT",200;
+        bonus bLuk,7;
   - Combos:
       - Combo:
           - Gambler_Seal    # 5918

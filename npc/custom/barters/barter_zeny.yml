@@ -444,12 +444,33 @@ Body:
       Sprite: 4_F_MADAME
       Items:
           - Index: 0
-            Item: Racing_C_Chaser
+            Item: Falconer_Flute
             Zeny: 1500000
             RequiredItems:
                 - Index: 0
-                  Item: Steel
-                  Amount: 15
+                  Item: Cendrawasih_F
+                  Amount: 30
+          - Index: 1
+            Item: Falconer_Claw
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Pole_Axe
+                  Amount: 1
+          - Index: 2
+            Item: Falconer_Glove
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Falcon_Robe
+                  Amount: 1
+          - Index: 3
+            Item: FlyingGalapago
+            Zeny: 1500000
+            RequiredItems:
+                - Index: 0
+                  Item: Hat_of_drowsy_cat
+                  Amount: 1
     - Name: Sage Phineas
       Map: iz_dun00
       X: 168
